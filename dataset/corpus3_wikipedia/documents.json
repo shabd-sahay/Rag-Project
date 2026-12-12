@@ -1,0 +1,902 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "Order of the British Empire",
+    "source": "squad",
+    "source_id": "Order_of_the_British_Empire",
+    "position": 1,
+    "added_at_scale": 20,
+    "words": 1414
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "Greeks",
+    "source": "squad",
+    "source_id": "Greeks",
+    "position": 2,
+    "added_at_scale": 20,
+    "words": 5955
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "North Carolina",
+    "source": "squad",
+    "source_id": "North_Carolina",
+    "position": 3,
+    "added_at_scale": 20,
+    "words": 7418
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "Zinc",
+    "source": "squad",
+    "source_id": "Zinc",
+    "position": 4,
+    "added_at_scale": 20,
+    "words": 4208
+  },
+  {
+    "doc_id": "doc_005",
+    "title": "Muammar Gaddafi",
+    "source": "squad",
+    "source_id": "Muammar_Gaddafi",
+    "position": 5,
+    "added_at_scale": 20,
+    "words": 10960
+  },
+  {
+    "doc_id": "doc_006",
+    "title": "Gregorian calendar",
+    "source": "squad",
+    "source_id": "Gregorian_calendar",
+    "position": 6,
+    "added_at_scale": 20,
+    "words": 2721
+  },
+  {
+    "doc_id": "doc_007",
+    "title": "Old English",
+    "source": "squad",
+    "source_id": "Old_English",
+    "position": 7,
+    "added_at_scale": 20,
+    "words": 2626
+  },
+  {
+    "doc_id": "doc_008",
+    "title": "Tibet",
+    "source": "squad",
+    "source_id": "Tibet",
+    "position": 8,
+    "added_at_scale": 20,
+    "words": 4276
+  },
+  {
+    "doc_id": "doc_009",
+    "title": "Digestion",
+    "source": "squad",
+    "source_id": "Digestion",
+    "position": 9,
+    "added_at_scale": 20,
+    "words": 2104
+  },
+  {
+    "doc_id": "doc_010",
+    "title": "Aspirated consonant",
+    "source": "squad",
+    "source_id": "Aspirated_consonant",
+    "position": 10,
+    "added_at_scale": 20,
+    "words": 1646
+  },
+  {
+    "doc_id": "doc_011",
+    "title": "United Nations Population Fund",
+    "source": "squad",
+    "source_id": "United_Nations_Population_Fund",
+    "position": 11,
+    "added_at_scale": 20,
+    "words": 1418
+  },
+  {
+    "doc_id": "doc_012",
+    "title": "Architecture",
+    "source": "squad",
+    "source_id": "Architecture",
+    "position": 12,
+    "added_at_scale": 20,
+    "words": 2764
+  },
+  {
+    "doc_id": "doc_013",
+    "title": "Heian period",
+    "source": "squad",
+    "source_id": "Heian_period",
+    "position": 13,
+    "added_at_scale": 20,
+    "words": 3091
+  },
+  {
+    "doc_id": "doc_014",
+    "title": "Sino-Tibetan relations during the Ming dynasty",
+    "source": "squad",
+    "source_id": "Sino-Tibetan_relations_during_the_Ming_dynasty",
+    "position": 14,
+    "added_at_scale": 20,
+    "words": 9598
+  },
+  {
+    "doc_id": "doc_015",
+    "title": "Orthodox Judaism",
+    "source": "squad",
+    "source_id": "Orthodox_Judaism",
+    "position": 15,
+    "added_at_scale": 20,
+    "words": 3201
+  },
+  {
+    "doc_id": "doc_016",
+    "title": "Unicode",
+    "source": "squad",
+    "source_id": "Unicode",
+    "position": 16,
+    "added_at_scale": 20,
+    "words": 3775
+  },
+  {
+    "doc_id": "doc_017",
+    "title": "Religion in ancient Rome",
+    "source": "squad",
+    "source_id": "Religion_in_ancient_Rome",
+    "position": 17,
+    "added_at_scale": 20,
+    "words": 11232
+  },
+  {
+    "doc_id": "doc_018",
+    "title": "Energy",
+    "source": "squad",
+    "source_id": "Energy",
+    "position": 18,
+    "added_at_scale": 20,
+    "words": 4202
+  },
+  {
+    "doc_id": "doc_019",
+    "title": "Queen Victoria",
+    "source": "squad",
+    "source_id": "Queen_Victoria",
+    "position": 19,
+    "added_at_scale": 20,
+    "words": 5894
+  },
+  {
+    "doc_id": "doc_020",
+    "title": "Hokkien",
+    "source": "squad",
+    "source_id": "Hokkien",
+    "position": 20,
+    "added_at_scale": 20,
+    "words": 2437
+  },
+  {
+    "doc_id": "doc_021",
+    "title": "Central African Republic",
+    "source": "squad",
+    "source_id": "Central_African_Republic",
+    "position": 21,
+    "added_at_scale": 30,
+    "words": 2399
+  },
+  {
+    "doc_id": "doc_022",
+    "title": "Baptists",
+    "source": "squad",
+    "source_id": "Baptists",
+    "position": 22,
+    "added_at_scale": 30,
+    "words": 2538
+  },
+  {
+    "doc_id": "doc_023",
+    "title": "PlayStation 3",
+    "source": "squad",
+    "source_id": "PlayStation_3",
+    "position": 23,
+    "added_at_scale": 30,
+    "words": 6099
+  },
+  {
+    "doc_id": "doc_024",
+    "title": "Josip Broz Tito",
+    "source": "squad",
+    "source_id": "Josip_Broz_Tito",
+    "position": 24,
+    "added_at_scale": 30,
+    "words": 7675
+  },
+  {
+    "doc_id": "doc_025",
+    "title": "Intergovernmental Panel on Climate Change",
+    "source": "squad",
+    "source_id": "Intergovernmental_Panel_on_Climate_Change",
+    "position": 25,
+    "added_at_scale": 30,
+    "words": 2969
+  },
+  {
+    "doc_id": "doc_026",
+    "title": "Presbyterianism",
+    "source": "squad",
+    "source_id": "Presbyterianism",
+    "position": 26,
+    "added_at_scale": 30,
+    "words": 4881
+  },
+  {
+    "doc_id": "doc_027",
+    "title": "Islamism",
+    "source": "squad",
+    "source_id": "Islamism",
+    "position": 27,
+    "added_at_scale": 30,
+    "words": 4222
+  },
+  {
+    "doc_id": "doc_028",
+    "title": "Black people",
+    "source": "squad",
+    "source_id": "Black_people",
+    "position": 28,
+    "added_at_scale": 30,
+    "words": 5917
+  },
+  {
+    "doc_id": "doc_029",
+    "title": "Department store",
+    "source": "squad",
+    "source_id": "Department_store",
+    "position": 29,
+    "added_at_scale": 30,
+    "words": 5263
+  },
+  {
+    "doc_id": "doc_030",
+    "title": "Raleigh, North Carolina",
+    "source": "squad",
+    "source_id": "Raleigh,_North_Carolina",
+    "position": 30,
+    "added_at_scale": 30,
+    "words": 3697
+  },
+  {
+    "doc_id": "doc_031",
+    "title": "Dominican Order",
+    "source": "squad",
+    "source_id": "Dominican_Order",
+    "position": 31,
+    "added_at_scale": 40,
+    "words": 5304
+  },
+  {
+    "doc_id": "doc_032",
+    "title": "Beyoncé",
+    "source": "squad",
+    "source_id": "Beyoncé",
+    "position": 32,
+    "added_at_scale": 40,
+    "words": 9101
+  },
+  {
+    "doc_id": "doc_033",
+    "title": "European Union law",
+    "source": "squad",
+    "source_id": "European_Union_law",
+    "position": 33,
+    "added_at_scale": 40,
+    "words": 11155
+  },
+  {
+    "doc_id": "doc_034",
+    "title": "Miami",
+    "source": "squad",
+    "source_id": "Miami",
+    "position": 34,
+    "added_at_scale": 40,
+    "words": 5497
+  },
+  {
+    "doc_id": "doc_035",
+    "title": "Film speed",
+    "source": "squad",
+    "source_id": "Film_speed",
+    "position": 35,
+    "added_at_scale": 40,
+    "words": 2846
+  },
+  {
+    "doc_id": "doc_036",
+    "title": "Royal assent",
+    "source": "squad",
+    "source_id": "Royal_assent",
+    "position": 36,
+    "added_at_scale": 40,
+    "words": 5373
+  },
+  {
+    "doc_id": "doc_037",
+    "title": "Elizabeth II",
+    "source": "squad",
+    "source_id": "Elizabeth_II",
+    "position": 37,
+    "added_at_scale": 40,
+    "words": 5727
+  },
+  {
+    "doc_id": "doc_038",
+    "title": "Dwight D. Eisenhower",
+    "source": "squad",
+    "source_id": "Dwight_D._Eisenhower",
+    "position": 38,
+    "added_at_scale": 40,
+    "words": 10619
+  },
+  {
+    "doc_id": "doc_039",
+    "title": "Huguenot",
+    "source": "squad",
+    "source_id": "Huguenot",
+    "position": 39,
+    "added_at_scale": 40,
+    "words": 5437
+  },
+  {
+    "doc_id": "doc_040",
+    "title": "Edmund Burke",
+    "source": "squad",
+    "source_id": "Edmund_Burke",
+    "position": 40,
+    "added_at_scale": 40,
+    "words": 6066
+  },
+  {
+    "doc_id": "doc_041",
+    "title": "Melbourne",
+    "source": "squad",
+    "source_id": "Melbourne",
+    "position": 41,
+    "added_at_scale": 50,
+    "words": 8159
+  },
+  {
+    "doc_id": "doc_042",
+    "title": "Spanish language in the United States",
+    "source": "squad",
+    "source_id": "Spanish_language_in_the_United_States",
+    "position": 42,
+    "added_at_scale": 50,
+    "words": 2241
+  },
+  {
+    "doc_id": "doc_043",
+    "title": "LaserDisc",
+    "source": "squad",
+    "source_id": "LaserDisc",
+    "position": 43,
+    "added_at_scale": 50,
+    "words": 6728
+  },
+  {
+    "doc_id": "doc_044",
+    "title": "Philadelphia",
+    "source": "squad",
+    "source_id": "Philadelphia",
+    "position": 44,
+    "added_at_scale": 50,
+    "words": 7328
+  },
+  {
+    "doc_id": "doc_045",
+    "title": "Insect",
+    "source": "squad",
+    "source_id": "Insect",
+    "position": 45,
+    "added_at_scale": 50,
+    "words": 8061
+  },
+  {
+    "doc_id": "doc_046",
+    "title": "Israel",
+    "source": "squad",
+    "source_id": "Israel",
+    "position": 46,
+    "added_at_scale": 50,
+    "words": 13295
+  },
+  {
+    "doc_id": "doc_047",
+    "title": "Punjab, Pakistan",
+    "source": "squad",
+    "source_id": "Punjab,_Pakistan",
+    "position": 47,
+    "added_at_scale": 50,
+    "words": 3163
+  },
+  {
+    "doc_id": "doc_048",
+    "title": "Saint Helena",
+    "source": "squad",
+    "source_id": "Saint_Helena",
+    "position": 48,
+    "added_at_scale": 50,
+    "words": 5904
+  },
+  {
+    "doc_id": "doc_049",
+    "title": "Richard Feynman",
+    "source": "squad",
+    "source_id": "Richard_Feynman",
+    "position": 49,
+    "added_at_scale": 50,
+    "words": 4030
+  },
+  {
+    "doc_id": "doc_050",
+    "title": "East Prussia",
+    "source": "squad",
+    "source_id": "East_Prussia",
+    "position": 50,
+    "added_at_scale": 50,
+    "words": 3171
+  },
+  {
+    "doc_id": "doc_051",
+    "title": "ASCII",
+    "source": "squad",
+    "source_id": "ASCII",
+    "position": 51,
+    "added_at_scale": 60,
+    "words": 3276
+  },
+  {
+    "doc_id": "doc_052",
+    "title": "Mandolin",
+    "source": "squad",
+    "source_id": "Mandolin",
+    "position": 52,
+    "added_at_scale": 60,
+    "words": 5913
+  },
+  {
+    "doc_id": "doc_053",
+    "title": "Tucson, Arizona",
+    "source": "squad",
+    "source_id": "Tucson,_Arizona",
+    "position": 53,
+    "added_at_scale": 60,
+    "words": 6367
+  },
+  {
+    "doc_id": "doc_054",
+    "title": "Pitch (music)",
+    "source": "squad",
+    "source_id": "Pitch_(music)",
+    "position": 54,
+    "added_at_scale": 60,
+    "words": 1285
+  },
+  {
+    "doc_id": "doc_055",
+    "title": "British Empire",
+    "source": "squad",
+    "source_id": "British_Empire",
+    "position": 55,
+    "added_at_scale": 60,
+    "words": 8926
+  },
+  {
+    "doc_id": "doc_056",
+    "title": "Comics",
+    "source": "squad",
+    "source_id": "Comics",
+    "position": 56,
+    "added_at_scale": 60,
+    "words": 3483
+  },
+  {
+    "doc_id": "doc_057",
+    "title": "Warsaw Pact",
+    "source": "squad",
+    "source_id": "Warsaw_Pact",
+    "position": 57,
+    "added_at_scale": 60,
+    "words": 2045
+  },
+  {
+    "doc_id": "doc_058",
+    "title": "Premier League",
+    "source": "squad",
+    "source_id": "Premier_League",
+    "position": 58,
+    "added_at_scale": 60,
+    "words": 4961
+  },
+  {
+    "doc_id": "doc_059",
+    "title": "French and Indian War",
+    "source": "squad",
+    "source_id": "French_and_Indian_War",
+    "position": 59,
+    "added_at_scale": 60,
+    "words": 5785
+  },
+  {
+    "doc_id": "doc_060",
+    "title": "Guinea-Bissau",
+    "source": "squad",
+    "source_id": "Guinea-Bissau",
+    "position": 60,
+    "added_at_scale": 60,
+    "words": 3010
+  },
+  {
+    "doc_id": "doc_061",
+    "title": "Russian Soviet Federative Socialist Republic",
+    "source": "squad",
+    "source_id": "Russian_Soviet_Federative_Socialist_Republic",
+    "position": 61,
+    "added_at_scale": 70,
+    "words": 2305
+  },
+  {
+    "doc_id": "doc_062",
+    "title": "Professional wrestling",
+    "source": "squad",
+    "source_id": "Professional_wrestling",
+    "position": 62,
+    "added_at_scale": 70,
+    "words": 7814
+  },
+  {
+    "doc_id": "doc_063",
+    "title": "Predation",
+    "source": "squad",
+    "source_id": "Predation",
+    "position": 63,
+    "added_at_scale": 70,
+    "words": 3724
+  },
+  {
+    "doc_id": "doc_064",
+    "title": "Genome",
+    "source": "squad",
+    "source_id": "Genome",
+    "position": 64,
+    "added_at_scale": 70,
+    "words": 1773
+  },
+  {
+    "doc_id": "doc_065",
+    "title": "Capacitor",
+    "source": "squad",
+    "source_id": "Capacitor",
+    "position": 65,
+    "added_at_scale": 70,
+    "words": 4454
+  },
+  {
+    "doc_id": "doc_066",
+    "title": "Steam engine",
+    "source": "squad",
+    "source_id": "Steam_engine",
+    "position": 66,
+    "added_at_scale": 70,
+    "words": 5439
+  },
+  {
+    "doc_id": "doc_067",
+    "title": "USB",
+    "source": "squad",
+    "source_id": "USB",
+    "position": 67,
+    "added_at_scale": 70,
+    "words": 6796
+  },
+  {
+    "doc_id": "doc_068",
+    "title": "Imperial College London",
+    "source": "squad",
+    "source_id": "Imperial_College_London",
+    "position": 68,
+    "added_at_scale": 70,
+    "words": 2791
+  },
+  {
+    "doc_id": "doc_069",
+    "title": "Appalachian Mountains",
+    "source": "squad",
+    "source_id": "Appalachian_Mountains",
+    "position": 69,
+    "added_at_scale": 70,
+    "words": 1824
+  },
+  {
+    "doc_id": "doc_070",
+    "title": "United States Air Force",
+    "source": "squad",
+    "source_id": "United_States_Air_Force",
+    "position": 70,
+    "added_at_scale": 70,
+    "words": 6683
+  },
+  {
+    "doc_id": "doc_071",
+    "title": "Anthropology",
+    "source": "squad",
+    "source_id": "Anthropology",
+    "position": 71,
+    "added_at_scale": 80,
+    "words": 4707
+  },
+  {
+    "doc_id": "doc_072",
+    "title": "John, King of England",
+    "source": "squad",
+    "source_id": "John,_King_of_England",
+    "position": 72,
+    "added_at_scale": 80,
+    "words": 12617
+  },
+  {
+    "doc_id": "doc_073",
+    "title": "Printed circuit board",
+    "source": "squad",
+    "source_id": "Printed_circuit_board",
+    "position": 73,
+    "added_at_scale": 80,
+    "words": 3989
+  },
+  {
+    "doc_id": "doc_074",
+    "title": "Swaziland",
+    "source": "squad",
+    "source_id": "Swaziland",
+    "position": 74,
+    "added_at_scale": 80,
+    "words": 2593
+  },
+  {
+    "doc_id": "doc_075",
+    "title": "Financial crisis of 2007%E2%80%9308",
+    "source": "squad",
+    "source_id": "Financial_crisis_of_2007%E2%80%9308",
+    "position": 75,
+    "added_at_scale": 80,
+    "words": 9748
+  },
+  {
+    "doc_id": "doc_076",
+    "title": "Emotion",
+    "source": "squad",
+    "source_id": "Emotion",
+    "position": 76,
+    "added_at_scale": 80,
+    "words": 5831
+  },
+  {
+    "doc_id": "doc_077",
+    "title": "Hindu philosophy",
+    "source": "squad",
+    "source_id": "Hindu_philosophy",
+    "position": 77,
+    "added_at_scale": 80,
+    "words": 2724
+  },
+  {
+    "doc_id": "doc_078",
+    "title": "East India Company",
+    "source": "squad",
+    "source_id": "East_India_Company",
+    "position": 78,
+    "added_at_scale": 80,
+    "words": 3289
+  },
+  {
+    "doc_id": "doc_079",
+    "title": "Computer security",
+    "source": "squad",
+    "source_id": "Computer_security",
+    "position": 79,
+    "added_at_scale": 80,
+    "words": 2740
+  },
+  {
+    "doc_id": "doc_080",
+    "title": "Alsace",
+    "source": "squad",
+    "source_id": "Alsace",
+    "position": 80,
+    "added_at_scale": 80,
+    "words": 4066
+  },
+  {
+    "doc_id": "doc_081",
+    "title": "Gramophone record",
+    "source": "squad",
+    "source_id": "Gramophone_record",
+    "position": 81,
+    "added_at_scale": 90,
+    "words": 11656
+  },
+  {
+    "doc_id": "doc_082",
+    "title": "Apollo program",
+    "source": "squad",
+    "source_id": "Apollo_program",
+    "position": 82,
+    "added_at_scale": 90,
+    "words": 6652
+  },
+  {
+    "doc_id": "doc_083",
+    "title": "Rajasthan",
+    "source": "squad",
+    "source_id": "Rajasthan",
+    "position": 83,
+    "added_at_scale": 90,
+    "words": 3224
+  },
+  {
+    "doc_id": "doc_084",
+    "title": "Separation of church and state in the United States",
+    "source": "squad",
+    "source_id": "Separation_of_church_and_state_in_the_United_States",
+    "position": 84,
+    "added_at_scale": 90,
+    "words": 5045
+  },
+  {
+    "doc_id": "doc_085",
+    "title": "Age of Enlightenment",
+    "source": "squad",
+    "source_id": "Age_of_Enlightenment",
+    "position": 85,
+    "added_at_scale": 90,
+    "words": 11178
+  },
+  {
+    "doc_id": "doc_086",
+    "title": "Glass",
+    "source": "squad",
+    "source_id": "Glass",
+    "position": 86,
+    "added_at_scale": 90,
+    "words": 3557
+  },
+  {
+    "doc_id": "doc_087",
+    "title": "Computer",
+    "source": "squad",
+    "source_id": "Computer",
+    "position": 87,
+    "added_at_scale": 90,
+    "words": 6720
+  },
+  {
+    "doc_id": "doc_088",
+    "title": "Mexico City",
+    "source": "squad",
+    "source_id": "Mexico_City",
+    "position": 88,
+    "added_at_scale": 90,
+    "words": 10129
+  },
+  {
+    "doc_id": "doc_089",
+    "title": "Antarctica",
+    "source": "squad",
+    "source_id": "Antarctica",
+    "position": 89,
+    "added_at_scale": 90,
+    "words": 5507
+  },
+  {
+    "doc_id": "doc_090",
+    "title": "Internet service provider",
+    "source": "squad",
+    "source_id": "Internet_service_provider",
+    "position": 90,
+    "added_at_scale": 90,
+    "words": 1328
+  },
+  {
+    "doc_id": "doc_091",
+    "title": "Late Middle Ages",
+    "source": "squad",
+    "source_id": "Late_Middle_Ages",
+    "position": 91,
+    "added_at_scale": 100,
+    "words": 4287
+  },
+  {
+    "doc_id": "doc_092",
+    "title": "Crucifixion of Jesus",
+    "source": "squad",
+    "source_id": "Crucifixion_of_Jesus",
+    "position": 92,
+    "added_at_scale": 100,
+    "words": 3954
+  },
+  {
+    "doc_id": "doc_093",
+    "title": "New Delhi",
+    "source": "squad",
+    "source_id": "New_Delhi",
+    "position": 93,
+    "added_at_scale": 100,
+    "words": 4418
+  },
+  {
+    "doc_id": "doc_094",
+    "title": "Phonology",
+    "source": "squad",
+    "source_id": "Phonology",
+    "position": 94,
+    "added_at_scale": 100,
+    "words": 1922
+  },
+  {
+    "doc_id": "doc_095",
+    "title": "Iran",
+    "source": "squad",
+    "source_id": "Iran",
+    "position": 95,
+    "added_at_scale": 100,
+    "words": 6735
+  },
+  {
+    "doc_id": "doc_096",
+    "title": "Christian",
+    "source": "squad",
+    "source_id": "Christian",
+    "position": 96,
+    "added_at_scale": 100,
+    "words": 1860
+  },
+  {
+    "doc_id": "doc_097",
+    "title": "Zhejiang",
+    "source": "squad",
+    "source_id": "Zhejiang",
+    "position": 97,
+    "added_at_scale": 100,
+    "words": 4004
+  },
+  {
+    "doc_id": "doc_098",
+    "title": "Elevator",
+    "source": "squad",
+    "source_id": "Elevator",
+    "position": 98,
+    "added_at_scale": 100,
+    "words": 6618
+  },
+  {
+    "doc_id": "doc_099",
+    "title": "Mesozoic",
+    "source": "squad",
+    "source_id": "Mesozoic",
+    "position": 99,
+    "added_at_scale": 100,
+    "words": 1851
+  },
+  {
+    "doc_id": "doc_100",
+    "title": "Planck constant",
+    "source": "squad",
+    "source_id": "Planck_constant",
+    "position": 100,
+    "added_at_scale": 100,
+    "words": 2830
+  }
+]

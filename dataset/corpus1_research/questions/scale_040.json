@@ -1,0 +1,562 @@
+[
+  {
+    "qid": "corpus1_q0002",
+    "doc_id": "doc_001",
+    "question": "About the paper \"Contextual Recurrent Units for Cloze-style Reading Comprehension\": Are there some results better than state of the art on these tasks?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0003",
+    "doc_id": "doc_001",
+    "question": "About the paper \"Contextual Recurrent Units for Cloze-style Reading Comprehension\": Do experiment results show consistent significant improvement of new approach over traditional CNN and RNN models?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0005",
+    "doc_id": "doc_002",
+    "question": "About the paper \"Neural Cross-Lingual Relation Extraction Based on Bilingual Word Embedding Mapping\": What languages do they experiment on?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0006",
+    "doc_id": "doc_002",
+    "question": "About the paper \"Neural Cross-Lingual Relation Extraction Based on Bilingual Word Embedding Mapping\": What datasets are used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0008",
+    "doc_id": "doc_003",
+    "question": "About the paper \"A Novel ILP Framework for Summarizing Content with High Lexical Variety\": Do they evaluate their framework on content of low lexical variety?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0009",
+    "doc_id": "doc_003",
+    "question": "About the paper \"A Novel ILP Framework for Summarizing Content with High Lexical Variety\": Do they build one model per topic or on all topics?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0011",
+    "doc_id": "doc_004",
+    "question": "About the paper \"Fine-Grained Named Entity Recognition using ELMo and Wikidata\": How do they combine a deep learning model with a knowledge base?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0012",
+    "doc_id": "doc_004",
+    "question": "About the paper \"Fine-Grained Named Entity Recognition using ELMo and Wikidata\": Which other approaches do they compare their model with?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0014",
+    "doc_id": "doc_005",
+    "question": "About the paper \"To Tune or Not To Tune? How About the Best of Both Worlds?\": did they test with other pretrained models besides bert?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0015",
+    "doc_id": "doc_005",
+    "question": "About the paper \"To Tune or Not To Tune? How About the Best of Both Worlds?\": what datasets were used for testing?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0017",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Reducing Gender Bias in Abusive Language Detection\": What model architectures are used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0018",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Reducing Gender Bias in Abusive Language Detection\": What other scenarios can the bias mitigation methods be applied to?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0020",
+    "doc_id": "doc_007",
+    "question": "About the paper \"Feature-Dependent Confusion Matrices for Low-Resource NER Labeling with Noisy Labels\": Did they evaluate against baseline?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0021",
+    "doc_id": "doc_007",
+    "question": "About the paper \"Feature-Dependent Confusion Matrices for Low-Resource NER Labeling with Noisy Labels\": How they evaluate their approach?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0023",
+    "doc_id": "doc_008",
+    "question": "About the paper \"Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\": What inference models are used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0024",
+    "doc_id": "doc_008",
+    "question": "About the paper \"Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\": What baseline model is used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0026",
+    "doc_id": "doc_009",
+    "question": "About the paper \"SocialNLP EmotionX 2019 Challenge Overview: Predicting Emotions in Spoken Dialogues and Chats\": Who was the top-scoring team?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0027",
+    "doc_id": "doc_009",
+    "question": "About the paper \"SocialNLP EmotionX 2019 Challenge Overview: Predicting Emotions in Spoken Dialogues and Chats\": How large is the first dataset?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0029",
+    "doc_id": "doc_010",
+    "question": "About the paper \"Unsupervised Question Decomposition for Question Answering\": How large is the improvement over the baseline?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0030",
+    "doc_id": "doc_010",
+    "question": "About the paper \"Unsupervised Question Decomposition for Question Answering\": What off-the-shelf QA model was used to answer sub-questions?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0032",
+    "doc_id": "doc_011",
+    "question": "About the paper \"Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification\": What agreement measure is used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0033",
+    "doc_id": "doc_011",
+    "question": "About the paper \"Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification\": What social-network features are used?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0035",
+    "doc_id": "doc_012",
+    "question": "About the paper \"Sentiment Analysis of Code-Mixed Indian Languages: An Overview of SAIL_Code-Mixed Shared Task @ICON-2017\": what datasets did they use?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0036",
+    "doc_id": "doc_012",
+    "question": "About the paper \"Sentiment Analysis of Code-Mixed Indian Languages: An Overview of SAIL_Code-Mixed Shared Task @ICON-2017\": how many data pairs were there for each dataset?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0038",
+    "doc_id": "doc_013",
+    "question": "About the paper \"A Focus on Neural Machine Translation for African Languages\": What NMT techniques did they explore?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0039",
+    "doc_id": "doc_013",
+    "question": "About the paper \"A Focus on Neural Machine Translation for African Languages\": What was their best performing model?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0041",
+    "doc_id": "doc_014",
+    "question": "About the paper \"Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets\": Is datasets for sentiment analysis balanced?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0042",
+    "doc_id": "doc_014",
+    "question": "About the paper \"Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets\": Which toolkits do they use?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0044",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Different Absorption from the Same Sharing: Sifted Multi-task Learning for Fake News Detection\": What architecture does the rest of the multi-task learning setup use?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0045",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Different Absorption from the Same Sharing: Sifted Multi-task Learning for Fake News Detection\": How is the selected sharing layer trained?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0047",
+    "doc_id": "doc_016",
+    "question": "About the paper \"Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder\": what are the previous state of the art for sentiment categorization?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0048",
+    "doc_id": "doc_016",
+    "question": "About the paper \"Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder\": did they experiment with other languages?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0050",
+    "doc_id": "doc_017",
+    "question": "About the paper \"A Hierarchical Model for Data-to-Text Generation\": What future possible improvements are listed?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0051",
+    "doc_id": "doc_017",
+    "question": "About the paper \"A Hierarchical Model for Data-to-Text Generation\": What is quantitative improvement of proposed method (the best variant) w.r.t. baseline (the best variant)?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0053",
+    "doc_id": "doc_018",
+    "question": "About the paper \"TLT-school: a Corpus of Non Native Children Speech\": How many utterances are in the corpus?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0054",
+    "doc_id": "doc_018",
+    "question": "About the paper \"TLT-school: a Corpus of Non Native Children Speech\": How is the speech recognition system evaluated?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0056",
+    "doc_id": "doc_019",
+    "question": "About the paper \"A Lost Croatian Cybernetic Machine Translation Program\": What were the usual logical approaches of the time period?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0057",
+    "doc_id": "doc_019",
+    "question": "About the paper \"A Lost Croatian Cybernetic Machine Translation Program\": What is included in the cybernetic methods mentioned?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0059",
+    "doc_id": "doc_020",
+    "question": "About the paper \"Event Outcome Prediction using Sentiment Analysis and Crowd Wisdom in Microblog Feeds\": Who are the experts?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0060",
+    "doc_id": "doc_020",
+    "question": "About the paper \"Event Outcome Prediction using Sentiment Analysis and Crowd Wisdom in Microblog Feeds\": Who is the crowd in these experiments?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0062",
+    "doc_id": "doc_021",
+    "question": "About the paper \"Semantic Web for Machine Translation: Challenges and Directions\": What are the opportunities presented by the use of Semantic Web technologies in Machine Translation?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0063",
+    "doc_id": "doc_021",
+    "question": "About the paper \"Semantic Web for Machine Translation: Challenges and Directions\": What are the other obstacles to automatic translations which are not mentioned in the abstract?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0065",
+    "doc_id": "doc_022",
+    "question": "About the paper \"How Language-Neutral is Multilingual BERT?\": What challenges this work presents that must be solved to build better language-neutral representations?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0066",
+    "doc_id": "doc_022",
+    "question": "About the paper \"How Language-Neutral is Multilingual BERT?\": Are language-specific and language-neutral components disjunctive?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0068",
+    "doc_id": "doc_023",
+    "question": "About the paper \"A Deep Learning Architecture for De-identification of Patient Notes: Implementation and Evaluation\": What evaluation metrics do they use?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0069",
+    "doc_id": "doc_023",
+    "question": "About the paper \"A Deep Learning Architecture for De-identification of Patient Notes: Implementation and Evaluation\": What is their baseline?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0071",
+    "doc_id": "doc_024",
+    "question": "About the paper \"Text Summarization using Abstract Meaning Representation\": How are sentences selected from the summary graph?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0072",
+    "doc_id": "doc_024",
+    "question": "About the paper \"Text Summarization using Abstract Meaning Representation\": Which evaluation methods are used?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0074",
+    "doc_id": "doc_025",
+    "question": "About the paper \"Automatic Judgment Prediction via Legal Reading Comprehension\": what are their results on the constructed dataset?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0075",
+    "doc_id": "doc_025",
+    "question": "About the paper \"Automatic Judgment Prediction via Legal Reading Comprehension\": what evaluation metrics are reported?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0077",
+    "doc_id": "doc_026",
+    "question": "About the paper \"A Study on Neural Network Language Modeling\": What directions are suggested to improve language models?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0078",
+    "doc_id": "doc_026",
+    "question": "About the paper \"A Study on Neural Network Language Modeling\": What languages are used for the experiments?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0080",
+    "doc_id": "doc_027",
+    "question": "About the paper \"Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group\": How are prominent topics idenified in Dabiq and Rumiyah?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0081",
+    "doc_id": "doc_027",
+    "question": "About the paper \"Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group\": How are similarities and differences between the texts from violent and non-violent religious groups analyzed?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0083",
+    "doc_id": "doc_028",
+    "question": "About the paper \"Question Answering on Freebase via Relation Extraction and Textual Evidence\": What is the previous state-of-the-art?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0084",
+    "doc_id": "doc_028",
+    "question": "About the paper \"Question Answering on Freebase via Relation Extraction and Textual Evidence\": What baselines is the neural relation extractor compared to?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0086",
+    "doc_id": "doc_029",
+    "question": "About the paper \"Clotho: An Audio Captioning Dataset\": How did they evaluate the quality of annotations?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0087",
+    "doc_id": "doc_029",
+    "question": "About the paper \"Clotho: An Audio Captioning Dataset\": What is their baseline method?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0089",
+    "doc_id": "doc_030",
+    "question": "About the paper \"Humor Detection: A Transformer Gets the Last Laugh\": What is improvement in accuracy for short Jokes in relation other types of jokes?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0090",
+    "doc_id": "doc_030",
+    "question": "About the paper \"Humor Detection: A Transformer Gets the Last Laugh\": What kind of humor they have evaluated?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0092",
+    "doc_id": "doc_031",
+    "question": "About the paper \"e-SNLI-VE-2.0: Corrected Visual-Textual Entailment with Natural Language Explanations\": Is model explanation output evaluated, what metric was used?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0093",
+    "doc_id": "doc_031",
+    "question": "About the paper \"e-SNLI-VE-2.0: Corrected Visual-Textual Entailment with Natural Language Explanations\": How many natural language explanations are human-written?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0095",
+    "doc_id": "doc_032",
+    "question": "About the paper \"\"Wait, I'm Still Talking!\"Predicting the Dialogue Interaction Behavior Using Imagine-Then-Arbitrate Model\": By how much does their model outperform the baseline?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0096",
+    "doc_id": "doc_032",
+    "question": "About the paper \"\"Wait, I'm Still Talking!\"Predicting the Dialogue Interaction Behavior Using Imagine-Then-Arbitrate Model\": Which models did they compare with?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0098",
+    "doc_id": "doc_033",
+    "question": "About the paper \"Transformer Transducer: A Streamable Speech Recognition Model with Transformer Encoders and RNN-T Loss\": What was previous state of the art model?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0099",
+    "doc_id": "doc_033",
+    "question": "About the paper \"Transformer Transducer: A Streamable Speech Recognition Model with Transformer Encoders and RNN-T Loss\": Does model uses pretrained Transformer encoders?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0101",
+    "doc_id": "doc_034",
+    "question": "About the paper \"A Neural Approach to Discourse Relation Signal Detection\": Where does proposed metric overlap with juman judgement?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0102",
+    "doc_id": "doc_034",
+    "question": "About the paper \"A Neural Approach to Discourse Relation Signal Detection\": Where does proposed metric differ from juman judgement?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0104",
+    "doc_id": "doc_035",
+    "question": "About the paper \"Harnessing Cognitive Features for Sarcasm Detection\": What is the best reported system?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0105",
+    "doc_id": "doc_035",
+    "question": "About the paper \"Harnessing Cognitive Features for Sarcasm Detection\": What other evaluation metrics are looked at?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0107",
+    "doc_id": "doc_036",
+    "question": "About the paper \"A multi-layer approach to disinformation detection on Twitter\": What are the global network features which quantify different aspects of the sharing process?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0108",
+    "doc_id": "doc_036",
+    "question": "About the paper \"A multi-layer approach to disinformation detection on Twitter\": What are the two large-scale datasets used?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0110",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Detecting Online Hate Speech Using Context Aware Models\": What is their baseline?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0111",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Detecting Online Hate Speech Using Context Aware Models\": What architecture has the neural network?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0113",
+    "doc_id": "doc_038",
+    "question": "About the paper \"Characterizing Political Fake News in Twitter by its Meta-Data\": How is the ground truth for fake news established?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0114",
+    "doc_id": "doc_038",
+    "question": "About the paper \"Characterizing Political Fake News in Twitter by its Meta-Data\": What were their distribution results?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0116",
+    "doc_id": "doc_039",
+    "question": "About the paper \"A Multi-level Neural Network for Implicit Causality Detection in Web Texts\": How is Relation network used to infer causality at segment level?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0117",
+    "doc_id": "doc_039",
+    "question": "About the paper \"A Multi-level Neural Network for Implicit Causality Detection in Web Texts\": What performance did proposed method achieve, how much better is than previous state-of-the-art?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0119",
+    "doc_id": "doc_040",
+    "question": "About the paper \"A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks\": What are the network's baseline features?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0120",
+    "doc_id": "doc_040",
+    "question": "About the paper \"A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks\": What are the state of the art models?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  }
+]

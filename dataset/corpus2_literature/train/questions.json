@@ -1,0 +1,502 @@
+[
+  {
+    "qid": "corpus2_q0001",
+    "doc_id": "doc_001",
+    "question": "About the book \"Lothair (novel)\": What church does Clare Arundel represent?"
+  },
+  {
+    "qid": "corpus2_q0004",
+    "doc_id": "doc_002",
+    "question": "About the book \"Boon (novel)\": Who is Hallery?"
+  },
+  {
+    "qid": "corpus2_q0007",
+    "doc_id": "doc_003",
+    "question": "About the book \"Thuvia, Maid of Mars\": Who is princess of Ptarth?"
+  },
+  {
+    "qid": "corpus2_q0010",
+    "doc_id": "doc_004",
+    "question": "About the book \"Ruth (novel)\": Who does Ruth meet who is attracted to her at the ball?"
+  },
+  {
+    "qid": "corpus2_q0013",
+    "doc_id": "doc_005",
+    "question": "About the book \"The Playboy of the Western World\": What do the townspeople do instead of praising Christy?"
+  },
+  {
+    "qid": "corpus2_q0016",
+    "doc_id": "doc_006",
+    "question": "About the book \"Moll Flanders\": Where are Moll & her Lancashire husband sent to avoid hanging?"
+  },
+  {
+    "qid": "corpus2_q0019",
+    "doc_id": "doc_007",
+    "question": "About the book \"He Walked Around the Horses\": Who is the Duke of Wellington in the alternate universe?"
+  },
+  {
+    "qid": "corpus2_q0022",
+    "doc_id": "doc_008",
+    "question": "About the book \"Justice (play)\": What does Cokeson discover about the check?"
+  },
+  {
+    "qid": "corpus2_q0025",
+    "doc_id": "doc_009",
+    "question": "About the book \"L'Œuvre\": Why does Sandoz pursue marriage?"
+  },
+  {
+    "qid": "corpus2_q0028",
+    "doc_id": "doc_010",
+    "question": "About the book \"The Man Who Fell to Earth (novel)\": What hardship is occuring on Anthea?"
+  },
+  {
+    "qid": "corpus2_q0031",
+    "doc_id": "doc_011",
+    "question": "About the book \"Romola\": Who informs Tito that Baldassarre has been taken as a slave?"
+  },
+  {
+    "qid": "corpus2_q0034",
+    "doc_id": "doc_012",
+    "question": "About the book \"Tancred (novel)\": What woman does Tancred meet during his trip to the Holy Land?"
+  },
+  {
+    "qid": "corpus2_q0037",
+    "doc_id": "doc_013",
+    "question": "About the book \"Rilla of Ingleside\": Walter was killed in action where?"
+  },
+  {
+    "qid": "corpus2_q0040",
+    "doc_id": "doc_014",
+    "question": "About the book \"The Lady, or the Tiger?\": What choice must an accused person make in the trials?"
+  },
+  {
+    "qid": "corpus2_q0043",
+    "doc_id": "doc_015",
+    "question": "About the book \"The Cossacks (novel)\": What rank is Dmitri Olenin when he joins the army?"
+  },
+  {
+    "qid": "corpus2_q0046",
+    "doc_id": "doc_016",
+    "question": "About the book \"Pellucidar (novel)\": Where is Ja the Mezop from?"
+  },
+  {
+    "qid": "corpus2_q0049",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Spoilers (Beach novel)\": How do the miners react when McNamara lays claim to their land?"
+  },
+  {
+    "qid": "corpus2_q0052",
+    "doc_id": "doc_018",
+    "question": "About the book \"The Pilot and His Wife\": Who does Salve Kristiansen love?"
+  },
+  {
+    "qid": "corpus2_q0055",
+    "doc_id": "doc_019",
+    "question": "About the book \"The Condition of the Working Class in England\": How many adults died on average before the introduction of mills?"
+  },
+  {
+    "qid": "corpus2_q0058",
+    "doc_id": "doc_020",
+    "question": "About the book \"Youth (Conrad short story)\": Why is a new ship brought in from Liverpool?"
+  },
+  {
+    "qid": "corpus2_q0061",
+    "doc_id": "doc_021",
+    "question": "About the book \"The Time Traders\": What did Ross, Ashe and Mcneil steal as they are escaping to the time transporter?"
+  },
+  {
+    "qid": "corpus2_q0064",
+    "doc_id": "doc_022",
+    "question": "About the book \"Anne of Avonlea\": Who moves in with Marilla at Green Gables?"
+  },
+  {
+    "qid": "corpus2_q0067",
+    "doc_id": "doc_023",
+    "question": "About the book \"The Legend of Sleepy Hollow\": Who was Baltus Van Tassel?"
+  },
+  {
+    "qid": "corpus2_q0070",
+    "doc_id": "doc_024",
+    "question": "About the book \"Agricola (book)\": According to rumors, how did Agricola die?"
+  },
+  {
+    "qid": "corpus2_q0073",
+    "doc_id": "doc_025",
+    "question": "About the book \"Mary: A Fiction\": Who do Mary and Ann meet is Lisbon?"
+  },
+  {
+    "qid": "corpus2_q0076",
+    "doc_id": "doc_026",
+    "question": "About the book \"Marianela (novel)\": What does La Nela do after she admits that it is her?"
+  },
+  {
+    "qid": "corpus2_q0079",
+    "doc_id": "doc_027",
+    "question": "About the book \"The Call of the Wild\": Who are the owners who mistreat and nearly starve Buck in the wilderness?"
+  },
+  {
+    "qid": "corpus2_q0082",
+    "doc_id": "doc_028",
+    "question": "About the book \"Goblin Market\": What do the goblins do when they realize Lizzie wants to buy a piece of fruit using a silver coin?"
+  },
+  {
+    "qid": "corpus2_q0085",
+    "doc_id": "doc_029",
+    "question": "About the book \"Venus in Furs\": What word does Severin use to describe being a slave to Wanda?"
+  },
+  {
+    "qid": "corpus2_q0088",
+    "doc_id": "doc_030",
+    "question": "About the book \"The Cask of Amontillado\": What type of rare wine did Montresor tell Fortunato he had?"
+  },
+  {
+    "qid": "corpus2_q0091",
+    "doc_id": "doc_031",
+    "question": "About the book \"Siddhartha (novel)\": How does Govinda finally find enlightenment?"
+  },
+  {
+    "qid": "corpus2_q0094",
+    "doc_id": "doc_032",
+    "question": "About the book \"The House on the Borderland\": When does the diary end all of  a sudden?"
+  },
+  {
+    "qid": "corpus2_q0097",
+    "doc_id": "doc_033",
+    "question": "About the book \"Innocent: Her Fancy and His Fact\": How does Innocent plan to earn a living?"
+  },
+  {
+    "qid": "corpus2_q0100",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Eagle Cliff\": What caused everyone to go searching for Barrett?"
+  },
+  {
+    "qid": "corpus2_q0103",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Way of the World\": Who did Mrs. Fainall have an affair with?"
+  },
+  {
+    "qid": "corpus2_q0106",
+    "doc_id": "doc_036",
+    "question": "About the book \"The New Paul and Virginia\": Why is Virginia famous?"
+  },
+  {
+    "qid": "corpus2_q0109",
+    "doc_id": "doc_037",
+    "question": "About the book \"Desperate Remedies\": Why does Cytherea Graye take on the lady's maid job?"
+  },
+  {
+    "qid": "corpus2_q0112",
+    "doc_id": "doc_038",
+    "question": "About the book \"Mule Bone\": What did Samson use to kill 3,000 men according to the Bible?"
+  },
+  {
+    "qid": "corpus2_q0115",
+    "doc_id": "doc_039",
+    "question": "About the book \"The Shewing-Up of Blanco Posnet\": What did Blanco's brother try to discuss with him?"
+  },
+  {
+    "qid": "corpus2_q0118",
+    "doc_id": "doc_040",
+    "question": "About the book \"Bliss (short story)\": What type of person does Harry, Bertha's husband, appear to be?"
+  },
+  {
+    "qid": "corpus2_q0121",
+    "doc_id": "doc_041",
+    "question": "About the book \"The Kreutzer Sonata\": What weapon does Pozdnyshev use to kill his wife?"
+  },
+  {
+    "qid": "corpus2_q0124",
+    "doc_id": "doc_042",
+    "question": "About the book \"The Sorrows of Satan\": What is the biggest point of irony in the story?"
+  },
+  {
+    "qid": "corpus2_q0127",
+    "doc_id": "doc_043",
+    "question": "About the book \"The Revenge of Bussy D'Ambois\": Whose relationship is viewed with suspicion by the king?"
+  },
+  {
+    "qid": "corpus2_q0130",
+    "doc_id": "doc_044",
+    "question": "About the book \"Crito\": Who persuades Socrates to escape?"
+  },
+  {
+    "qid": "corpus2_q0133",
+    "doc_id": "doc_045",
+    "question": "About the book \"Search the Sky\": Why was the ships technology kept a secret?"
+  },
+  {
+    "qid": "corpus2_q0136",
+    "doc_id": "doc_046",
+    "question": "About the book \"Jack the Giant Killer\": Who does jack marry?"
+  },
+  {
+    "qid": "corpus2_q0139",
+    "doc_id": "doc_047",
+    "question": "About the book \"Seventeen (Tarkington novel)\": How old is Lola?"
+  },
+  {
+    "qid": "corpus2_q0142",
+    "doc_id": "doc_048",
+    "question": "About the book \"The Research Magnificent\": Who become a Cambrdge Don?"
+  },
+  {
+    "qid": "corpus2_q0145",
+    "doc_id": "doc_049",
+    "question": "About the book \"The Wheels of Chance\": What inspired Jessie to run away from her stepmother?"
+  },
+  {
+    "qid": "corpus2_q0148",
+    "doc_id": "doc_050",
+    "question": "About the book \"The Duke's Children\": To Whom did Lady Glencora give her blessing that her daughter could court?"
+  },
+  {
+    "qid": "corpus2_q0151",
+    "doc_id": "doc_051",
+    "question": "About the book \"The Witch of Atlas\": Who is the Witch the daughter of?"
+  },
+  {
+    "qid": "corpus2_q0154",
+    "doc_id": "doc_052",
+    "question": "About the book \"The Hour of the Dragon\": Valerius was supposed to be the next ruler after who?"
+  },
+  {
+    "qid": "corpus2_q0157",
+    "doc_id": "doc_053",
+    "question": "About the book \"Overruled (play)\": Mrs Lunn and and Mrs Juno husband are what?"
+  },
+  {
+    "qid": "corpus2_q0160",
+    "doc_id": "doc_054",
+    "question": "About the book \"Barchester Towers\": Who becomes the new bishop?"
+  },
+  {
+    "qid": "corpus2_q0163",
+    "doc_id": "doc_055",
+    "question": "About the book \"Lisbeth Longfrock\": Jacob goes to Nordrum farm to become what?"
+  },
+  {
+    "qid": "corpus2_q0166",
+    "doc_id": "doc_056",
+    "question": "About the book \"Savrola\": Where does General Molara die?"
+  },
+  {
+    "qid": "corpus2_q0169",
+    "doc_id": "doc_057",
+    "question": "About the book \"The Great Stone Face (Hawthorne)\": What folklore legend surrounds the Great Stone Face?"
+  },
+  {
+    "qid": "corpus2_q0172",
+    "doc_id": "doc_058",
+    "question": "About the book \"Border, Breed nor Birth\": Who sends the assassin thwarted by David?"
+  },
+  {
+    "qid": "corpus2_q0175",
+    "doc_id": "doc_059",
+    "question": "About the book \"The Rivals\": Where does the story take place?"
+  },
+  {
+    "qid": "corpus2_q0178",
+    "doc_id": "doc_060",
+    "question": "About the book \"Beyond the Black River\": Who is  Slasher?"
+  },
+  {
+    "qid": "corpus2_q0181",
+    "doc_id": "doc_061",
+    "question": "About the book \"Felix Holt, the Radical\": What are the final results of the election?"
+  },
+  {
+    "qid": "corpus2_q0184",
+    "doc_id": "doc_062",
+    "question": "About the book \"Rebecca of Sunnybrook Farm\": Who does Rebecca go to live with?"
+  },
+  {
+    "qid": "corpus2_q0187",
+    "doc_id": "doc_063",
+    "question": "About the book \"The Defenders (short story)\": What did the leadys do with the weapons given to them by the humans?"
+  },
+  {
+    "qid": "corpus2_q0190",
+    "doc_id": "doc_064",
+    "question": "About the book \"Tarzan and the Jewels of Opar\": What happens to Tarzan during an earthquake?"
+  },
+  {
+    "qid": "corpus2_q0193",
+    "doc_id": "doc_065",
+    "question": "About the book \"The Great Shadow\": Who are the French defeated by?"
+  },
+  {
+    "qid": "corpus2_q0196",
+    "doc_id": "doc_066",
+    "question": "About the book \"A Voyage to Arcturus\": What happens to the people Maskull meets in his travels to various lands?"
+  },
+  {
+    "qid": "corpus2_q0199",
+    "doc_id": "doc_067",
+    "question": "About the book \"A Sentimental Journey Through France and Italy\": Where does Yorick acquire his passport?"
+  },
+  {
+    "qid": "corpus2_q0202",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Magnificent Ambersons\": What secret is George unaware of that may come between himself and Lucy?"
+  },
+  {
+    "qid": "corpus2_q0205",
+    "doc_id": "doc_069",
+    "question": "About the book \"Rose in Bloom\": How long did Rose promise to try high society for?"
+  },
+  {
+    "qid": "corpus2_q0208",
+    "doc_id": "doc_070",
+    "question": "About the book \"Anne of the Island\": What was Anne's occupation before she went to college?"
+  },
+  {
+    "qid": "corpus2_q0211",
+    "doc_id": "doc_071",
+    "question": "About the book \"Orlando Furioso\": Who is Ruggiero's foster father?"
+  },
+  {
+    "qid": "corpus2_q0214",
+    "doc_id": "doc_072",
+    "question": "About the book \"The Inca of Perusalem\": What title did the Inca expect to hold once his homeland became a republic?"
+  },
+  {
+    "qid": "corpus2_q0217",
+    "doc_id": "doc_073",
+    "question": "About the book \"The Princess and the Goblin\": Who rescues Irene from the Goblins?"
+  },
+  {
+    "qid": "corpus2_q0220",
+    "doc_id": "doc_074",
+    "question": "About the book \"The American Senator\": Whose parents are unofficially separated?"
+  },
+  {
+    "qid": "corpus2_q0223",
+    "doc_id": "doc_075",
+    "question": "About the book \"Coming Attraction\": What rendered midtown Manhattan an uninhabitable waste land?"
+  },
+  {
+    "qid": "corpus2_q0226",
+    "doc_id": "doc_076",
+    "question": "About the book \"Immensee (novella)\": Who gets engaged to Elisabeth?"
+  },
+  {
+    "qid": "corpus2_q0229",
+    "doc_id": "doc_077",
+    "question": "About the book \"The Firm of Girdlestone\": How much money is the daughter of John Girdlestone's friend supposed to inherit?"
+  },
+  {
+    "qid": "corpus2_q0232",
+    "doc_id": "doc_078",
+    "question": "About the book \"Riders to the Sea\": Who is Maurya's brother?"
+  },
+  {
+    "qid": "corpus2_q0235",
+    "doc_id": "doc_079",
+    "question": "About the book \"This Side of Paradise\": Who is Monsignor Darcy in relation to Amory?"
+  },
+  {
+    "qid": "corpus2_q0238",
+    "doc_id": "doc_080",
+    "question": "About the book \"An Ideal Husband\": Whaat happens to the letter?"
+  },
+  {
+    "qid": "corpus2_q0241",
+    "doc_id": "doc_081",
+    "question": "About the book \"Degeneration (Nordau)\": In one sentence, what was the main idea of The Origins of Totalitarianism about?"
+  },
+  {
+    "qid": "corpus2_q0244",
+    "doc_id": "doc_082",
+    "question": "About the book \"Huntingtower (novel)\": In the story, what is the nationality of the imprisoned woman?"
+  },
+  {
+    "qid": "corpus2_q0247",
+    "doc_id": "doc_083",
+    "question": "About the book \"Père Goriot\": Where did Vautrin, Rastignac, and Goriot meet?"
+  },
+  {
+    "qid": "corpus2_q0250",
+    "doc_id": "doc_084",
+    "question": "About the book \"The Variable Man\": Why is Thomas Cole called the Variable Man?"
+  },
+  {
+    "qid": "corpus2_q0253",
+    "doc_id": "doc_085",
+    "question": "About the book \"Comrades: A Story of Social Adventure in California\": What did Col. Worth buy for his son?"
+  },
+  {
+    "qid": "corpus2_q0256",
+    "doc_id": "doc_086",
+    "question": "About the book \"The Gambler (novel)\": What does Grandmother win at the roulette table?"
+  },
+  {
+    "qid": "corpus2_q0259",
+    "doc_id": "doc_087",
+    "question": "About the book \"A Crystal Age\": After getting out of the roots at the start of the story, what does Smith see that inspires him to go for help?"
+  },
+  {
+    "qid": "corpus2_q0262",
+    "doc_id": "doc_088",
+    "question": "About the book \"Out of Time's Abyss\": What animal kills Tippet?"
+  },
+  {
+    "qid": "corpus2_q0265",
+    "doc_id": "doc_089",
+    "question": "About the book \"The Spanish Curate\": What is Ascanio's mother's name?"
+  },
+  {
+    "qid": "corpus2_q0268",
+    "doc_id": "doc_090",
+    "question": "About the book \"Self-Control (novel)\": Why does Laura faint?"
+  },
+  {
+    "qid": "corpus2_q0271",
+    "doc_id": "doc_091",
+    "question": "About the book \"La Faute de l'Abbé Mouret\": What causes Serge's memory to return?"
+  },
+  {
+    "qid": "corpus2_q0274",
+    "doc_id": "doc_092",
+    "question": "About the book \"The Kempton-Wace Letters\": Why did the New York Times give the novel a bad review?"
+  },
+  {
+    "qid": "corpus2_q0277",
+    "doc_id": "doc_093",
+    "question": "About the book \"Agatha Christie\": According to P.D. James, who did Christie often times make the guilty party in her stories?"
+  },
+  {
+    "qid": "corpus2_q0280",
+    "doc_id": "doc_094",
+    "question": "About the book \"The Mystery of a Hansom Cab\": What is the mystery surrounding the Hansom Cab?"
+  },
+  {
+    "qid": "corpus2_q0283",
+    "doc_id": "doc_095",
+    "question": "About the book \"Peter Pan in Kensington Gardens\": How does Peter get down the Serpentine?"
+  },
+  {
+    "qid": "corpus2_q0286",
+    "doc_id": "doc_096",
+    "question": "About the book \"Voodoo Planet\": What is the name of the ship Xecho is preparing for a interstellar ail route?"
+  },
+  {
+    "qid": "corpus2_q0289",
+    "doc_id": "doc_097",
+    "question": "About the book \"Pentamerone\": What happened to the woman who took the tears?"
+  },
+  {
+    "qid": "corpus2_q0292",
+    "doc_id": "doc_098",
+    "question": "About the book \"The Woggle-Bug Book\": What is unique about the animals of the jungle?"
+  },
+  {
+    "qid": "corpus2_q0295",
+    "doc_id": "doc_099",
+    "question": "About the book \"The Metal Monster\": Who controls the Things?"
+  },
+  {
+    "qid": "corpus2_q0298",
+    "doc_id": "doc_100",
+    "question": "About the book \"Le Bal de Sceaux\": Why did Maximilien tend to the store?"
+  }
+]

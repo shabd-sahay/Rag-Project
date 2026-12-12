@@ -1,0 +1,1211 @@
+[
+  {
+    "qid": "corpus3_q0001",
+    "doc_id": "doc_001",
+    "original_question": "What is referred to as the Padma Awards?",
+    "answer": "President of India who holds a republican position some consider similar to that of the monarch in Britain",
+    "aliases": [],
+    "evidence": [
+      "India, while remaining an active member of the Commonwealth, chose as a republic to institute its own set of honours awarded by the President of India who holds a republican position some consider similar to that of the monarch in Britain. These are commonly referred to as the Padma Awards and consist of Padma Vibhushan, Padma Bhushan and Padma Shri in descending order. These do not carry any decoration or insignia that can be worn on the person and may not be used as titles along with individuals' names."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0004",
+    "doc_id": "doc_002",
+    "original_question": "What is the easiest connection between the Greeks of old and those of today ?",
+    "answer": "most obvious link between modern and ancient Greeks is their language",
+    "aliases": [],
+    "evidence": [
+      "The most obvious link between modern and ancient Greeks is their language, which has a documented tradition from at least the 14th century BC to the present day, albeit with a break during the Greek Dark Ages (lasting from the 11th to the 8th century BC). Scholars compare its continuity of tradition to Chinese alone. Since its inception, Hellenism was primarily a matter of common culture and the national continuity of the Greek world is a lot more certain than its demographic. Yet, Hellenism also embodied an ancestral dimension through aspects of Athenian literature that developed and influenced ideas of descent based on autochthony. During the later years of the Eastern Roman Empire, areas such as Ionia and Constantinople experienced a Hellenic revival in language, philosophy, and literature and on classical models of thought and scholarship. This revival provided a powerful impetus to the sense of cultural affinity with ancient Greece and its classical heritage. The cultural changes undergone by the Greeks are, despite a surviving common sense of ethnicity, undeniable. At the same time, the Greeks have retained their language and alphabet, certain values and cultural traditions, customs, a sense of religious and cultural difference and exclusion, (the word barbarian was used by 12th-century historian Anna Komnene to describe non-Greek speakers), a sense of Greek identity and common sense of ethnicity despite the global political and social changes of the past two millennia."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0007",
+    "doc_id": "doc_003",
+    "original_question": "What central North carolina cuty was chosen for the capital in 1788?",
+    "answer": "Raleigh",
+    "aliases": [],
+    "evidence": [
+      "During colonial times, Edenton served as the state capital beginning in 1722, and New Bern was selected as the capital in 1766. Construction of Tryon Palace, which served as the residence and offices of the provincial governor William Tryon, began in 1767 and was completed in 1771. In 1788 Raleigh was chosen as the site of the new capital, as its central location protected it from attacks from the coast. Officially established in 1792 as both county seat and state capital, the city was named after Sir Walter Raleigh, sponsor of Roanoke, the \"lost colony\" on Roanoke Island."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0010",
+    "doc_id": "doc_004",
+    "original_question": "When was the Rasaratna Samuccaya written?",
+    "answer": "13th century AD,",
+    "aliases": [],
+    "evidence": [
+      "The Charaka Samhita, thought to have been written between 300 and 500 AD, mentions a metal which, when oxidized, produces pushpanjan, thought to be zinc oxide. Zinc mines at Zawar, near Udaipur in India, have been active since the Mauryan period. The smelting of metallic zinc here, however, appears to have begun around the 12th century AD. One estimate is that this location produced an estimated million tonnes of metallic zinc and zinc oxide from the 12th to 16th centuries. Another estimate gives a total production of 60,000 tonnes of metallic zinc over this period. The Rasaratna Samuccaya, written in approximately the 13th century AD, mentions two types of zinc-containing ores: one used for metal extraction and another used for medicinal purposes."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0013",
+    "doc_id": "doc_005",
+    "original_question": "What did Gaddafi insist that the coup be referred to as?",
+    "answer": "a revolution",
+    "aliases": [],
+    "evidence": [
+      "Having removed the monarchical government, Gaddafi proclaimed the foundation of the Libyan Arab Republic. Addressing the populace by radio, he proclaimed an end to the \"reactionary and corrupt\" regime, \"the stench of which has sickened and horrified us all.\" Due to the coup's bloodless nature, it was initially labelled the \"White Revolution\", although was later renamed the \"One September Revolution\" after the date on which it occurred. Gaddafi insisted that the Free Officers' coup represented a revolution, marking the start of widespread change in the socio-economic and political nature of Libya. He proclaimed that the revolution meant \"freedom, socialism, and unity\", and over the coming years implemented measures to achieve this."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0016",
+    "doc_id": "doc_006",
+    "original_question": "When does the Gregorian calendar omit 3 leap days?",
+    "answer": "every 400 years",
+    "aliases": [],
+    "evidence": [
+      "The Gregorian calendar is a solar calendar. A regular Gregorian year consists of 365 days, but as in the Julian calendar, in a leap year, a leap day is added to February. In the Julian calendar a leap year occurs every 4 years, but the Gregorian calendar omits 3 leap days every 400 years. In the Julian calendar, this leap day was inserted by doubling 24 February, and the Gregorian reform did not change the date of the leap day. In the modern period, it has become customary to number the days from the beginning of the month, and February 29th is often considered as the leap day. Some churches, notably the Roman Catholic Church, delay February festivals after the 23rd by one day in leap years."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0019",
+    "doc_id": "doc_007",
+    "original_question": "What is another term for the Winchester standard?",
+    "answer": "Late West Saxon",
+    "aliases": [],
+    "evidence": [
+      "A later literary standard, dating from the later 10th century, arose under the influence of Bishop Æthelwold of Winchester, and was followed by such writers as the prolific Ælfric of Eynsham (\"the Grammarian\"). This form of the language is known as the \"Winchester standard\", or more commonly as Late West Saxon. It is considered to represent the \"classical\" form of Old English. It retained its position of prestige until the time of the Norman Conquest, after which English ceased for a time to be of importance as a literary language."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0022",
+    "doc_id": "doc_008",
+    "original_question": "What was divided between warlords and tribes with no dominant centralized authority?",
+    "answer": "political control over Tibet",
+    "aliases": [],
+    "evidence": [
+      "In 821/822 CE Tibet and China signed a peace treaty. A bilingual account of this treaty, including details of the borders between the two countries, is inscribed on a stone pillar which stands outside the Jokhang temple in Lhasa. Tibet continued as a Central Asian empire until the mid-9th century, when a civil war over succession led to the collapse of imperial Tibet. The period that followed is known traditionally as the Era of Fragmentation, when political control over Tibet became divided between regional warlords and tribes with no dominant centralized authority."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0025",
+    "doc_id": "doc_009",
+    "original_question": "What do bacteria use as carbon and energy sources?",
+    "answer": "opines",
+    "aliases": [],
+    "evidence": [
+      "The nitrogen fixing Rhizobia are an interesting case, wherein conjugative elements naturally engage in inter-kingdom conjugation. Such elements as the Agrobacterium Ti or Ri plasmids contain elements that can transfer to plant cells. Transferred genes enter the plant cell nucleus and effectively transform the plant cells into factories for the production of opines, which the bacteria use as carbon and energy sources. Infected plant cells form crown gall or root tumors. The Ti and Ri plasmids are thus endosymbionts of the bacteria, which are in turn endosymbionts (or parasites) of the infected plant."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0028",
+    "doc_id": "doc_010",
+    "original_question": "Which two dialects lost aspiration at times?",
+    "answer": "Ionic and Aeolic",
+    "aliases": [],
+    "evidence": [
+      "The other Ancient Greek dialects, Ionic, Doric, Aeolic, and Arcadocypriot, likely had the same three-way distinction at one point, but Doric seems to have had a fricative in place of /tʰ/ in the Classical period, and the Ionic and Aeolic dialects sometimes lost aspiration (psilosis)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0031",
+    "doc_id": "doc_011",
+    "original_question": "Which U.S. department investigated the allegations?",
+    "answer": "the State Department",
+    "aliases": [],
+    "evidence": [
+      "UNFPA's connection to China's administration of forced abortions was refuted by investigations carried out by various US, UK, and UN teams sent to examine UNFPA activities in China. Specifically, a three-person U.S State Department fact-finding team was sent on a two-week tour throughout China. It wrote in a report to the State Department that it found \"no evidence that UNFPA has supported or participated in the management of a program of coercive abortion or involuntary sterilization in China,\" as has been charged by critics."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0034",
+    "doc_id": "doc_012",
+    "original_question": "What details did Modernists' do away with?",
+    "answer": "historical references and ornament",
+    "aliases": [],
+    "evidence": [
+      "When modern architecture was first practiced, it was an avant-garde movement with moral, philosophical, and aesthetic underpinnings. Immediately after World War I, pioneering modernist architects sought to develop a completely new style appropriate for a new post-war social and economic order, focused on meeting the needs of the middle and working classes. They rejected the architectural practice of the academic refinement of historical styles which served the rapidly declining aristocratic order. The approach of the Modernist architects was to reduce buildings to pure forms, removing historical references and ornament in favor of functionalist details. Buildings displayed their functional and structural elements, exposing steel beams and concrete surfaces instead of hiding them behind decorative forms."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0037",
+    "doc_id": "doc_013",
+    "original_question": "What was the name of the new commander Kanmu appointed in the year 797?",
+    "answer": "Sakanoue no Tamuramaro",
+    "aliases": [],
+    "evidence": [
+      "Although Kammu had abandoned universal conscription in 792, he still waged major military offensives to subjugate the Emishi, possible descendants of the displaced Jōmon, living in northern and eastern Japan. After making temporary gains in 794, in 797 Kammu appointed a new commander, Sakanoue no Tamuramaro, under the title Sei-i Taishōgun (Barbarian-subduing generalissimo). By 801 the shogun had defeated the Emishi and had extended the imperial domains to the eastern end of Honshū. Imperial control over the provinces was tenuous at best, however. In the ninth and tenth centuries, much authority was lost to the great families, who disregarded the Chinese-style land and tax systems imposed by the government in Kyoto. Stability came to Japan, but, even though succession was ensured for the imperial family through heredity, power again concentrated in the hands of one noble family, the Fujiwara which also helped Japan develop more."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0040",
+    "doc_id": "doc_014",
+    "original_question": "Who did the Ming cut off all relations with?",
+    "answer": "the Karmapa hierarchs",
+    "aliases": [],
+    "evidence": [
+      "Despite this glowing message by the Emperor, Chan writes that a year later in 1446, the Ming court cut off all relations with the Karmapa hierarchs. Until then, the court was unaware that Deshin Shekpa had died in 1415. The Ming court had believed that the representatives of the Karma Kagyu who continued to visit the Ming capital were sent by the Karmapa."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0043",
+    "doc_id": "doc_015",
+    "original_question": "What do most Jews consider modern orthodoxy today?",
+    "answer": "traditional",
+    "aliases": [],
+    "evidence": [
+      "Some scholars believe that Modern Orthodoxy arose from the religious and social realities of Western European Jewry. While most Jews consider Modern Orthodoxy traditional today, some (the hareidi and hasidic groups) within the Orthodox community consider some elements to be of questionable validity. The neo-Orthodox movement holds that Hirsch's views are not accurately followed by Modern Orthodoxy. [See Torah im Derech Eretz and Torah Umadda \"Relationship with Torah im Derech Eretz\" for a more extensive listing.]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0046",
+    "doc_id": "doc_016",
+    "original_question": "Why was a surrogate character mechanism implemented?",
+    "answer": "so that Unicode was no longer restricted to 16 bits",
+    "aliases": [],
+    "evidence": [
+      "In 1996, a surrogate character mechanism was implemented in Unicode 2.0, so that Unicode was no longer restricted to 16 bits. This increased the Unicode codespace to over a million code points, which allowed for the encoding of many historic scripts (e.g., Egyptian Hieroglyphs) and thousands of rarely used or obsolete characters that had not been anticipated as needing encoding. Among the characters not originally intended for Unicode are rarely used Kanji or Chinese characters, many of which are part of personal and place names, making them rarely used, but much more essential than envisioned in the original architecture of Unicode."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0049",
+    "doc_id": "doc_017",
+    "original_question": "What act  of provincials brought new gods into the military?",
+    "answer": "conscription",
+    "aliases": [],
+    "evidence": [
+      "Military settlement within the empire and at its borders broadened the context of Romanitas. Rome's citizen-soldiers set up altars to multiple deities, including their traditional gods, the Imperial genius and local deities – sometimes with the usefully open-ended dedication to the diis deabusque omnibus (all the gods and goddesses). They also brought Roman \"domestic\" deities and cult practices with them. By the same token, the later granting of citizenship to provincials and their conscription into the legions brought their new cults into the Roman military."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0052",
+    "doc_id": "doc_018",
+    "original_question": "What describes the space-and-time dependence of a slowly changing wave function of quantum systems?",
+    "answer": "The Schrödinger equation",
+    "aliases": [],
+    "evidence": [
+      "In quantum mechanics, energy is defined in terms of the energy operator as a time derivative of the wave function. The Schrödinger equation equates the energy operator to the full energy of a particle or a system. Its results can be considered as a definition of measurement of energy in quantum mechanics. The Schrödinger equation describes the space- and time-dependence of a slowly changing (non-relativistic) wave function of quantum systems. The solution of this equation for a bound system is discrete (a set of permitted states, each characterized by an energy level) which results in the concept of quanta. In the solution of the Schrödinger equation for any oscillator (vibrator) and for electromagnetic waves in a vacuum, the resulting energy states are related to the frequency by Planck's relation:  (where  is Planck's constant and  the frequency). In the case of an electromagnetic wave these energy states are called quanta of light or photons."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0055",
+    "doc_id": "doc_019",
+    "original_question": "How long did Lord Salisburys government last?",
+    "answer": "a few months",
+    "aliases": [],
+    "evidence": [
+      "Victoria was pleased when Gladstone resigned in 1885 after his budget was defeated. She thought his government was \"the worst I have ever had\", and blamed him for the death of General Gordon at Khartoum. Gladstone was replaced by Lord Salisbury. Salisbury's government only lasted a few months, however, and Victoria was forced to recall Gladstone, whom she referred to as a \"half crazy & really in many ways ridiculous old man\". Gladstone attempted to pass a bill granting Ireland home rule, but to Victoria's glee it was defeated. In the ensuing election, Gladstone's party lost to Salisbury's and the government switched hands again."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0058",
+    "doc_id": "doc_020",
+    "original_question": "What year did the Ministry of Education develope tai-lo?",
+    "answer": "2007",
+    "aliases": [],
+    "evidence": [
+      "In the 1990s, marked by the liberalization of language development and mother tongue movement in Taiwan, Taiwanese Hokkien had undergone a fast pace in its development. In 1993, Taiwan became the first region in the world to implement the teaching of Taiwanese Hokkien in Taiwanese schools. In 2001, the local Taiwanese language program was further extended to all schools in Taiwan, and Taiwanese Hokkien became one of the compulsory local Taiwanese languages to be learned in schools. The mother tongue movement in Taiwan even influenced Xiamen (Amoy) to the point that in 2010, Xiamen also began to implement the teaching of Hokkien dialect in its schools. In 2007, the Ministry of Education in Taiwan also completed the standardization of Chinese characters used for writing Hokkien and developed Tai-lo as the standard Hokkien pronunciation and romanization guide. A number of universities in Taiwan also offer Hokkien degree courses for training Hokkien-fluent talents to work for the Hokkien media industry and education. Taiwan also has its own Hokkien literary and cultural circles whereby Hokkien poets and writers compose poetry or literature in Hokkien on a regular basis."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0061",
+    "doc_id": "doc_021",
+    "original_question": "What caused most of the missionaries to leave the country?",
+    "answer": "when fighting broke out between rebel and government forces",
+    "aliases": [],
+    "evidence": [
+      "There are many missionary groups operating in the country, including Lutherans, Baptists, Catholics, Grace Brethren, and Jehovah's Witnesses. While these missionaries are predominantly from the United States, France, Italy, and Spain, many are also from Nigeria, the Democratic Republic of the Congo, and other African countries. Large numbers of missionaries left the country when fighting broke out between rebel and government forces in 2002–3, but many of them have now returned to continue their work."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0064",
+    "doc_id": "doc_022",
+    "original_question": "Who thought their self-baptism was invalid?",
+    "answer": "Smyth",
+    "aliases": [],
+    "evidence": [
+      "Smyth, convinced that his self-baptism was invalid, applied with the Mennonites for membership. He died while waiting for membership, and some of his followers became Mennonites. Thomas Helwys and others kept their baptism and their Baptist commitments. The modern Baptist denomination is an outgrowth of Smyth's movement. Baptists rejected the name Anabaptist when they were called that by opponents in derision. McBeth writes that as late as the 18th century, many Baptists referred to themselves as \"the Christians commonly—though falsely—called Anabaptists.\""
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0067",
+    "doc_id": "doc_023",
+    "original_question": "How many different PS3s can one user access?",
+    "answer": "2",
+    "aliases": [],
+    "evidence": [
+      "PlayStation 3 console protects certain types of data and uses digital rights management to limit the data's use. Purchased games and content from the PlayStation Network store are governed by PlayStation's Network Digital Rights Management (NDRM). The NDRM allows users to access the data from up to 2 different PlayStation 3's that have been activated using a user's PlayStation Network ID. PlayStation 3 also limits the transfer of copy protected videos downloaded from its store to other machines and states that copy protected video \"may not restore correctly\" following certain actions after making a backup such as downloading a new copy protected movie."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0070",
+    "doc_id": "doc_024",
+    "original_question": "How long was Broz in the hospital?",
+    "answer": "13 months",
+    "aliases": [],
+    "evidence": [
+      "After 13 months at the hospital, Broz was sent to a work camp in the Ural Mountains where prisoners selected him for their camp leader. In February 1917, revolting workers broke into the prison and freed the prisoners. Broz subsequently joined a Bolshevik group. In April 1917, he was arrested again but managed to escape and participate in the July Days demonstrations in Petrograd (St. Petersburg) on 16–17 July 1917. On his way to Finland, Broz was caught and imprisoned in the Peter and Paul Fortress for three weeks. He was again sent to Kungur, but escaped from the train. He hid with a Russian family in Omsk, Siberia where he met his future wife Pelagija Belousova. After the October Revolution, he joined a Red Guard unit in Omsk. Following a White counteroffensive, he fled to Kirgiziya and subsequently returned to Omsk, where he married Belousova. In the spring of 1918, he joined the Yugoslav section of the Russian Communist Party. By June of the same year, Broz left Omsk to find work and support his family, and was employed as a mechanic near Omsk for a year."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0073",
+    "doc_id": "doc_025",
+    "original_question": "What was the source of the mistake?",
+    "answer": "the WWF report",
+    "aliases": [
+      "the IPCC from the WWF report"
+    ],
+    "evidence": [
+      "This projection was not included in the final summary for policymakers. The IPCC has since acknowledged that the date is incorrect, while reaffirming that the conclusion in the final summary was robust. They expressed regret for \"the poor application of well-established IPCC procedures in this instance\". The date of 2035 has been correctly quoted by the IPCC from the WWF report, which has misquoted its own source, an ICSI report \"Variations of Snow and Ice in the past and at present on a Global and Regional Scale\"."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0076",
+    "doc_id": "doc_026",
+    "original_question": "What were churches called before the 19th century?",
+    "answer": "meeting house",
+    "aliases": [],
+    "evidence": [
+      "Early Presbyterians were careful to distinguish between the \"church,\" which referred the members, and the \"meeting house,\" which was the building in which the church met. Until the late 19th century, very few Presbyterians ever referred to their buildings as \"churches.\" Presbyterians believed that meeting-houses (now called churches) are buildings to support the worship of God. The decor in some instances was austere so as not to detract from worship. Early Presbyterian meeting-houses were extremely plain. No stained glass, no elaborate furnishings, and no images were to be found in the meeting-house. The pulpit, often raised so as only to be accessible by a staircase, was the centerpiece of the building."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0079",
+    "doc_id": "doc_027",
+    "original_question": "What status has the Brotherhood obtained in the Islamic world?",
+    "answer": "one of the most influential movements",
+    "aliases": [
+      "one of the most influential"
+    ],
+    "evidence": [
+      "Despite periodic repression, the Brotherhood has become one of the most influential movements in the Islamic world, particularly in the Arab world. For many years it was described as \"semi-legal\" and was the only opposition group in Egypt able to field candidates during elections. In the Egyptian parliamentary election, 2011–2012, the political parties identified as \"Islamist\" (the Brotherhood's Freedom and Justice Party, Salafi Al-Nour Party and liberal Islamist Al-Wasat Party) won 75% of the total seats. Mohamed Morsi, an Islamist democrat of Muslim Brotherhood, was the first democratically elected president of Egypt. He was deposed during the 2013 Egyptian coup d'état."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0082",
+    "doc_id": "doc_028",
+    "original_question": "What else was included in the 1967 referendum?",
+    "answer": "to include Aborigines in the national census.",
+    "aliases": [],
+    "evidence": [
+      "The second half of the 20th century to the present has seen a gradual shift towards improved human rights for Aboriginal people. In a 1967 referendum over 90% of the Australian population voted to end constitutional discrimination and to include Aborigines in the national census. During this period many Aboriginal activists began to embrace the term \"black\" and use their ancestry as a source of pride. Activist Bob Maza said:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0085",
+    "doc_id": "doc_029",
+    "original_question": "Who operates the wide range of department stores in these areas?",
+    "answer": "PT. Mitra Adiperkasa.",
+    "aliases": [],
+    "evidence": [
+      "The middle up segment is mainly occupied by Metro Department Store originated from Singapore and Sogo from Japan. 2007 saw the re-opening of Jakarta's Seibu, poised to be the largest and second most upscale department store in Indonesia after Harvey Nichols, which the latter closed in 2010 and yet plans to return. Other international department stores include Debenhams and Marks & Spencer. Galeries Lafayette also joins the Indonesian market in 2013 inside Pacific Place Mall. This department store is targeting middle up market with price range from affordable to luxury, poised to be the largest upscale department store. Galeries Lafayette, Debenhams, Harvey Nichols, Marks & Spencer, Seibu and Sogo are all operated by PT. Mitra Adiperkasa."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0088",
+    "doc_id": "doc_030",
+    "original_question": "What was Raleigh captured by in the Civil War?",
+    "answer": "Union cavalry",
+    "aliases": [],
+    "evidence": [
+      "After the Civil War began, Governor Zebulon Baird Vance ordered the construction of breastworks around the city as protection from Union troops. During General Sherman's Carolinas Campaign, Raleigh was captured by Union cavalry under the command of General Hugh Judson Kilpatrick on April 13, 1865. As the Confederate cavalry retreated west, the Union soldiers followed, leading to the nearby Battle of Morrisville. The city was spared significant destruction during the War, but due to the economic problems of the post-war period and Reconstruction, with a state economy based on agriculture, it grew little over the next several decades."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0091",
+    "doc_id": "doc_031",
+    "original_question": "What was a discipline of Albert the Great?",
+    "answer": "ecumenist",
+    "aliases": [],
+    "evidence": [
+      "Another who contributed significantly to the spirituality of the order is Albertus Magnus, the only person of the period to be given the appellation \"Great\". His influence on the brotherhood permeated nearly every aspect of Dominican life. Albert was a scientist, philosopher, astrologer, theologian, spiritual writer, ecumenist, and diplomat. Under the auspices of Humbert of Romans, Albert molded the curriculum of studies for all Dominican students, introduced Aristotle to the classroom and probed the work of Neoplatonists, such as Plotinus. Indeed, it was the thirty years of work done by Thomas Aquinas and himself (1245–1274) that allowed for the inclusion of Aristotelian study in the curriculum of Dominican schools."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0094",
+    "doc_id": "doc_032",
+    "original_question": "How old was Beyonce when she went to her first Michael Jackson concert as a kid?",
+    "answer": "five",
+    "aliases": [],
+    "evidence": [
+      "Beyoncé names Michael Jackson as her major musical influence. Aged five, Beyoncé attended her first ever concert where Jackson performed and she claims to have realised her purpose. When she presented him with a tribute award at the World Music Awards in 2006, Beyoncé said, \"if it wasn't for Michael Jackson, I would never ever have performed.\" She admires Diana Ross as an \"all-around entertainer\" and Whitney Houston, who she said \"inspired me to get up there and do what she did.\" She credits Mariah Carey's singing and her song \"Vision of Love\" as influencing her to begin practicing vocal runs as a child. Her other musical influences include Aaliyah, Prince, Lauryn Hill, Sade Adu, Donna Summer, Mary J. Blige, Janet Jackson, Anita Baker and Rachelle Ferrell."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0097",
+    "doc_id": "doc_033",
+    "original_question": "What is the highest court in European Union law?",
+    "answer": "The European Court of Justice",
+    "aliases": [],
+    "evidence": [
+      "European Union law is applied by the courts of member states and the Court of Justice of the European Union. Where the laws of member states provide for lesser rights European Union law can be enforced by the courts of member states. In case of European Union law which should have been transposed into the laws of member states, such as Directives, the European Commission can take proceedings against the member state under the Treaty on the Functioning of the European Union. The European Court of Justice is the highest court able to interpret European Union law. Supplementary sources of European Union law include case law by the Court of Justice, international law and general principles of European Union law."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0100",
+    "doc_id": "doc_034",
+    "original_question": "How many 400+ foot skyscrapers have been built or are in the process of being built in Miami since 2001?",
+    "answer": "50",
+    "aliases": [],
+    "evidence": [
+      "Since 2001, Miami has been undergoing a large building boom with more than 50 skyscrapers rising over 400 feet (122 m) built or currently under construction in the city. Miami's skyline is ranked third-most impressive in the U.S., behind New York City and Chicago, and 19th in the world according to the Almanac of Architecture and Design. The city currently has the eight tallest (as well as thirteen of the fourteen tallest) skyscrapers in the state of Florida, with the tallest being the 789-foot (240 m) Four Seasons Hotel & Tower."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0103",
+    "doc_id": "doc_035",
+    "original_question": "What is denoted when the specified contrast condition is met?",
+    "answer": "The exposure Hm, in lux-s",
+    "aliases": [],
+    "evidence": [
+      "Film speed is found from a plot of optical density vs. log of exposure for the film, known as the D–log H curve or Hurter–Driffield curve. There typically are five regions in the curve: the base + fog, the toe, the linear region, the shoulder, and the overexposed region. For black-and-white negative film, the “speed point” m is the point on the curve where density exceeds the base + fog density by 0.1 when the negative is developed so that a point n where the log of exposure is 1.3 units greater than the exposure at point m has a density 0.8 greater than the density at point m. The exposure Hm, in lux-s, is that for point m when the specified contrast condition is satisfied. The ISO arithmetic speed is determined from:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0106",
+    "doc_id": "doc_036",
+    "original_question": "With what bill in Canada did granting assent by writing become effective?",
+    "answer": "Royal Assent Act 2002",
+    "aliases": [],
+    "evidence": [
+      "In Canada, the traditional ceremony for granting assent in parliament was regularly used until the 21st century, long after it had been discontinued in the United Kingdom and other Commonwealth realms. One result, conceived as part of a string of royal duties intended to demonstrate Canada's status as an independent kingdom, was that King George VI personally assented to nine bills of the Canadian parliament during the 1939 royal tour of Canada—85 years after his great-grandmother, Queen Victoria, had last granted royal assent personally in the United Kingdom. Under the Royal Assent Act 2002, however, the alternative practice of granting assent in writing, with each house being notified separately ( the Speaker of the Senate or a representative reads to the senators the letters from the governor general regarding the written declaration of Royal Assent), was brought into force. As the act also provides, royal assent is to be signified—by the governor general, or, more often, by a deputy, usually a Justice of the Supreme Court, at least twice each calendar year: for the first appropriation measure and for at least one other act, usually the first non-appropriation measure passed. However, the act provides that a grant of royal assent is not rendered invalid by a failure to employ the traditional ceremony where required."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0109",
+    "doc_id": "doc_037",
+    "original_question": "What was retained in the constitution?",
+    "answer": "monarchy",
+    "aliases": [],
+    "evidence": [
+      "According to Paul Martin, Sr., by the end of the 1970s the Queen was worried that the Crown \"had little meaning for\" Pierre Trudeau, the Canadian Prime Minister. Tony Benn said that the Queen found Trudeau \"rather disappointing\". Trudeau's supposed republicanism seemed to be confirmed by his antics, such as sliding down banisters at Buckingham Palace and pirouetting behind the Queen's back in 1977, and the removal of various Canadian royal symbols during his term of office. In 1980, Canadian politicians sent to London to discuss the patriation of the Canadian constitution found the Queen \"better informed ... than any of the British politicians or bureaucrats\". She was particularly interested after the failure of Bill C-60, which would have affected her role as head of state. Patriation removed the role of the British parliament from the Canadian constitution, but the monarchy was retained. Trudeau said in his memoirs that the Queen favoured his attempt to reform the constitution and that he was impressed by \"the grace she displayed in public\" and \"the wisdom she showed in private\"."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0112",
+    "doc_id": "doc_038",
+    "original_question": "Under what president did the Bay of Pigs Invasion take place?",
+    "answer": "John F. Kennedy",
+    "aliases": [],
+    "evidence": [
+      "With Eisenhower's leadership and Dulles' direction, CIA activities increased under the pretense of resisting the spread of communism in poorer countries; the CIA in part deposed the leaders of Iran in Operation Ajax, of Guatemala through Operation Pbsuccess, and possibly the newly independent Republic of the Congo (Léopoldville). In 1954 Eisenhower wanted to increase surveillance inside the Soviet Union. With Dulles' recommendation, he authorized the deployment of thirty Lockheed U-2's at a cost of $35 million. The Eisenhower administration also planned the Bay of Pigs Invasion to overthrow Fidel Castro in Cuba, which John F. Kennedy was left to carry out.\""
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0115",
+    "doc_id": "doc_039",
+    "original_question": "What is located on the site of The Weaving House currently?",
+    "answer": "a restaurant",
+    "aliases": [
+      "restaurant"
+    ],
+    "evidence": [
+      "Other evidence of the Walloons and Huguenots in Canterbury includes a block of houses in Turnagain Lane, where weavers' windows survive on the top floor, as many Huguenots worked as weavers. The Weavers, a half-timbered house by the river, was the site of a weaving school from the late 16th century to about 1830. (It has been adapted as a restaurant—see illustration above. The house derives its name from a weaving school which was moved there in the last years of the 19th century, reviving an earlier use.) Others refugees practised the variety of occupations necessary to sustain the community as distinct from the indigenous population. Such economic separation was the condition of the refugees' initial acceptance in the City. They also settled elsewhere in Kent, particularly Sandwich, Faversham and Maidstone—towns in which there used to be refugee churches."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0118",
+    "doc_id": "doc_040",
+    "original_question": "The Annual Register covered international events of what type?",
+    "answer": "political",
+    "aliases": [],
+    "evidence": [
+      "During the year following that contract, with Dodsley, Burke founded the influential Annual Register, a publication in which various authors evaluated the international political events of the previous year. The extent to which Burke contributed to the Annual Register is unclear: in his biography of Burke, Robert Murray quotes the Register as evidence of Burke's opinions, yet Philip Magnus in his biography does not cite it directly as a reference. Burke remained the chief editor of the publication until at least 1789 and there is no evidence that any other writer contributed to it before 1766."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0121",
+    "doc_id": "doc_041",
+    "original_question": "Which freeway spans the large Bolte Bridge?",
+    "answer": "CityLink",
+    "aliases": [],
+    "evidence": [
+      "Like many Australian cities, Melbourne has a high dependency on the automobile for transport, particularly in the outer suburban areas where the largest number of cars are bought, with a total of 3.6 million private vehicles using 22,320 km (13,870 mi) of road, and one of the highest lengths of road per capita in the world. The early 20th century saw an increase in popularity of automobiles, resulting in large-scale suburban expansion. By the mid 1950s there was just under 200 passenger vehicles per 1000 people by 2013 there was 600 passenger vehicles per 1000 people. Today it has an extensive network of freeways and arterial roadways used by private vehicles including freight as well as public transport systems including bus and taxis. Major highways feeding into the city include the Eastern Freeway, Monash Freeway and West Gate Freeway (which spans the large West Gate Bridge), whilst other freeways circumnavigate the city or lead to other major cities, including CityLink (which spans the large Bolte Bridge), Eastlink, the Western Ring Road, Calder Freeway, Tullamarine Freeway (main airport link) and the Hume Freeway which links Melbourne and Sydney."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0124",
+    "doc_id": "doc_042",
+    "original_question": "Are Arizona and New Mexico residents speaking Spanish or English?",
+    "answer": "the continuous arrival of Mexican settlers increases the number of Spanish-speakers.",
+    "aliases": [],
+    "evidence": [
+      "The state (like its southwestern neighbors) has had close linguistic and cultural ties with Mexico. The state outside the Gadsden Purchase of 1853 was part of the New Mexico Territory until 1863, when the western half was made into the Arizona Territory. The area of the former Gadsden Purchase contained a majority of Spanish-speakers until the 1940s, although the Tucson area had a higher ratio of anglophones (including Mexican Americans who were fluent in English); the continuous arrival of Mexican settlers increases the number of Spanish-speakers."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0127",
+    "doc_id": "doc_043",
+    "original_question": "What company did the early Laserdisc researchers later found?",
+    "answer": "Optical Disc Corporation (now ODC Nimbus)",
+    "aliases": [],
+    "evidence": [
+      "Pioneer Electronics later purchased the majority stake in the format and marketed it as both LaserVision (format name) and LaserDisc (brand name) in 1980, with some releases unofficially referring to the medium as \"Laser Videodisc\". Philips produced the players while MCA produced the discs. The Philips-MCA cooperation was not successful, and discontinued after a few years. Several of the scientists responsible for the early research (Richard Wilkinson, Ray Dakin and John Winslow) founded Optical Disc Corporation (now ODC Nimbus)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0130",
+    "doc_id": "doc_044",
+    "original_question": "What party does the mayor represent?",
+    "answer": "Democratic Party",
+    "aliases": [],
+    "evidence": [
+      "The city uses the strong-mayor version of the mayor-council form of government, which is headed by one mayor, in whom executive authority is vested. Elected at-large, the mayor is limited to two consecutive four-year terms under the city's home rule charter, but can run for the position again after an intervening term. The Mayor is Jim Kenney, who replaced Michael Nutter, who served two terms from 2009 to January 2016. Kenney, as all Philadelphia mayors have been since 1952, is a member of the Democratic Party, which tends to dominate local politics so thoroughly that the Democratic Mayoral primary is often more widely covered than the general election. The legislative branch, the Philadelphia City Council, consists of ten council members representing individual districts and seven members elected at large. Democrats currently hold 14 seats, with Republicans representing two allotted at-large seats for the minority party, as well as the Northeast-based Tenth District. The current council president is Darrell Clarke."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0133",
+    "doc_id": "doc_045",
+    "original_question": "What deep-fried insect is part of the normal diet in some cultures?",
+    "answer": "cicadas",
+    "aliases": [],
+    "evidence": [
+      "In some cultures, insects, especially deep-fried cicadas, are considered to be delicacies, while in other places they form part of the normal diet. Insects have a high protein content for their mass, and some authors suggest their potential as a major source of protein in human nutrition.:10–13 In most first-world countries, however, entomophagy (the eating of insects), is taboo. Since it is impossible to entirely eliminate pest insects from the human food chain, insects are inadvertently present in many foods, especially grains. Food safety laws in many countries do not prohibit insect parts in food, but rather limit their quantity. According to cultural materialist anthropologist Marvin Harris, the eating of insects is taboo in cultures that have other protein sources such as fish or livestock."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0136",
+    "doc_id": "doc_046",
+    "original_question": "What became a symbol of the Zionist reconstruction?",
+    "answer": "Hora circle dance",
+    "aliases": [],
+    "evidence": [
+      "The nation's canonical folk songs, known as \"Songs of the Land of Israel,\" deal with the experiences of the pioneers in building the Jewish homeland. The Hora circle dance introduced by early Jewish settlers was originally popular in the Kibbutzim and outlying communities. It became a symbol of the Zionist reconstruction and of the ability to experience joy amidst austerity. It now plays a significant role in modern Israeli folk dancing and is regularly performed at weddings and other celebrations, and in group dances throughout Israel.[citation needed] Modern dance in Israel is a flourishing field, and several Israeli choreographers such as Ohad Naharin, Rami Beer, Barak Marshall and many others, are considered[by whom?] to be among the most versatile and original international creators working today. Famous Israeli companies include the Batsheva Dance Company and the Kibbutz Contemporary Dance Company.[citation needed]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0139",
+    "doc_id": "doc_047",
+    "original_question": "When did Ranjit Singh die?",
+    "answer": "summer of 1839",
+    "aliases": [],
+    "evidence": [
+      "Maharaja Ranjit Singh's death in the summer of 1839 brought political chaos and the subsequent battles of succession and the bloody infighting between the factions at court weakened the state. Relationships with neighbouring British territories then broke down, starting the First Anglo-Sikh War; this led to a British official being resident in Lahore and the annexation in 1849 of territory south of the Satluj to British India. After the Second Anglo-Sikh War in 1849, the Sikh Empire became the last territory to be merged into British India. In Jhelum 35 British soldiers of HM XXIV regiment were killed by the local resistance during the Indian Rebellion of 1857.[citation needed]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0142",
+    "doc_id": "doc_048",
+    "original_question": "Where were slaves initially brought from to the island?",
+    "answer": "Africa",
+    "aliases": [],
+    "evidence": [
+      "Saint Helena was first settled by the English in 1659, and the island has a population of about 4,250 inhabitants, mainly descended from people from Britain – settlers (\"planters\") and soldiers – and slaves who were brought there from the beginning of settlement – initially from Africa (the Cape Verde Islands, Gold Coast and west coast of Africa are mentioned in early records), then India and Madagascar. Eventually the planters felt there were too many slaves and no more were imported after 1792."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0145",
+    "doc_id": "doc_049",
+    "original_question": "In his book, Feynman was shown playing what instrument?",
+    "answer": "drums",
+    "aliases": [],
+    "evidence": [
+      "Feynman was elected a Foreign Member of the Royal Society (ForMemRS) in 1965. At this time in the early 1960s, Feynman exhausted himself by working on multiple major projects at the same time, including a request, while at Caltech, to \"spruce up\" the teaching of undergraduates. After three years devoted to the task, he produced a series of lectures that eventually became The Feynman Lectures on Physics. He wanted a picture of a drumhead sprinkled with powder to show the modes of vibration at the beginning of the book. Concerned over the connections to drugs and rock and roll that could be made from the image, the publishers changed the cover to plain red, though they included a picture of him playing drums in the foreword. The Feynman Lectures on Physics occupied two physicists, Robert B. Leighton and Matthew Sands, as part-time co-authors for several years. Even though the books were not adopted by most universities as textbooks, they continue to sell well because they provide a deep understanding of physics. Many of his lectures and miscellaneous talks were turned into other books, including The Character of Physical Law, QED: The Strange Theory of Light and Matter, Statistical Mechanics, Lectures on Gravitation, and the Feynman Lectures on Computation."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0148",
+    "doc_id": "doc_050",
+    "original_question": "In what year were the prince electors elect them selves as King?",
+    "answer": "1701",
+    "aliases": [],
+    "evidence": [
+      "Because the duchy was outside of the core Holy Roman Empire, the prince-electors of Brandenburg were able to proclaim themselves King of Prussia beginning in 1701. After the annexation of most of western Royal Prussia in the First Partition of the Polish-Lithuanian Commonwealth in 1772, eastern (ducal) Prussia was connected by land with the rest of the Prussian state and was reorganized as a province the following year (1773). Between 1829 and 1878, the Province of East Prussia was joined with West Prussia to form the Province of Prussia."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0151",
+    "doc_id": "doc_051",
+    "original_question": "What what happening to the words that were sent from programmers?",
+    "answer": "contained \"{, }\" and similar variants in the middle of words",
+    "aliases": [],
+    "evidence": [
+      "C trigraphs were created to solve this problem for ANSI C, although their late introduction and inconsistent implementation in compilers limited their use. Many programmers kept their computers on US-ASCII, so plain-text in Swedish, German etc. (for example, in e-mail or Usenet) contained \"{, }\" and similar variants in the middle of words, something those programmers got used to. For example, a Swedish programmer mailing another programmer asking if they should go for lunch, could get \"N{ jag har sm|rg}sar.\" as the answer, which should be \"Nä jag har smörgåsar.\" meaning \"No I've got sandwiches.\""
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0154",
+    "doc_id": "doc_052",
+    "original_question": "Why is the F-5 mandolin more expensive?",
+    "answer": "complicated woodwork",
+    "aliases": [],
+    "evidence": [
+      "These styles generally have either two f-shaped soundholes like a violin (F-5 and A-5), or an oval sound hole (F-4 and A-4 and lower models) directly under the strings. Much variation exists between makers working from these archetypes, and other variants have become increasingly common. Generally, in the United States, Gibson F-hole F-5 mandolins and mandolins influenced by that design are strongly associated with bluegrass, while the A-style is associated other types of music, although it too is most often used for and associated with bluegrass. The F-5's more complicated woodwork also translates into a more expensive instrument."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0157",
+    "doc_id": "doc_053",
+    "original_question": "How many people per square mile are there in Tucson?",
+    "answer": "2,500.1",
+    "aliases": [],
+    "evidence": [
+      "As of the census of 2010, there were 520,116 people, 229,762 households, and 112,455 families residing in the city. The population density was 2,500.1 inhabitants per square mile (965.3/km²). There were 209,609 housing units at an average density of 1,076.7 per square mile (415.7/km²). The racial makeup of the city was 69.7% White (down from 94.8% in 1970), 5.0% Black or African-American, 2.7% Native American, 2.9% Asian, 0.2% Pacific Islander, 16.9% from other races, and 3.8% from two or more races. Hispanic or Latino of any race were 41.6% of the population. Non-Hispanic Whites were 47.2% of the population in 2010, down from 72.8% in 1970."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0160",
+    "doc_id": "doc_054",
+    "original_question": "Harmonics are an important class of what?",
+    "answer": "overtones",
+    "aliases": [],
+    "evidence": [
+      "A sound generated on any instrument produces many modes of vibration that occur simultaneously. A listener hears numerous frequencies at once. The vibration with the lowest frequency is called the fundamental frequency; the other frequencies are overtones. Harmonics are an important class of overtones with frequencies that are integer multiples of the fundamental. Whether or not the higher frequencies are integer multiples, they are collectively called the partials, referring to the different parts that make up the total spectrum."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0163",
+    "doc_id": "doc_055",
+    "original_question": "What did England rename New Netherland to?",
+    "answer": "New York",
+    "aliases": [],
+    "evidence": [
+      "England's first permanent settlement in the Americas was founded in 1607 in Jamestown, led by Captain John Smith and managed by the Virginia Company. Bermuda was settled and claimed by England as a result of the 1609 shipwreck there of the Virginia Company's flagship, and in 1615 was turned over to the newly formed Somers Isles Company. The Virginia Company's charter was revoked in 1624 and direct control of Virginia was assumed by the crown, thereby founding the Colony of Virginia. The London and Bristol Company was created in 1610 with the aim of creating a permanent settlement on Newfoundland, but was largely unsuccessful. In 1620, Plymouth was founded as a haven for puritan religious separatists, later known as the Pilgrims. Fleeing from religious persecution would become the motive of many English would-be colonists to risk the arduous trans-Atlantic voyage: Maryland was founded as a haven for Roman Catholics (1634), Rhode Island (1636) as a colony tolerant of all religions and Connecticut (1639) for Congregationalists. The Province of Carolina was founded in 1663. With the surrender of Fort Amsterdam in 1664, England gained control of the Dutch colony of New Netherland, renaming it New York. This was formalised in negotiations following the Second Anglo-Dutch War, in exchange for Suriname. In 1681, the colony of Pennsylvania was founded by William Penn. The American colonies were less financially successful than those of the Caribbean, but had large areas of good agricultural land and attracted far larger numbers of English emigrants who preferred their temperate climates."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0166",
+    "doc_id": "doc_056",
+    "original_question": "When did Hosokibara create Nihon Manga-Shi?",
+    "answer": "1924",
+    "aliases": [],
+    "evidence": [
+      "Historical narratives of manga tend to focus either on its recent, post-WWII history, or on attempts to demonstrates deep roots in the past, such as to the Chōjū-jinbutsu-giga picture scroll of the 12th and 13th centuries, or the early 19th-century Hokusai Manga. The first historical overview of Japanese comics was Seiki Hosokibara's Nihon Manga-Shi[i] in 1924. Early post-war Japanese criticism was mostly of a left-wing political nature until the 1986 publication for Tomofusa Kure's Modern Manga: The Complete Picture,[j] which de-emphasized politics in favour of formal aspects, such as structure and a \"grammar\" of comics. The field of manga studies increased rapidly, with numerous books on the subject appearing in the 1990s. Formal theories of manga have focused on developing a \"manga expression theory\",[k] with emphasis on spatial relationships in the structure of images on the page, distinguishing the medium from film or literature, in which the flow of time is the basic organizing element. Comics studies courses have proliferated at Japanese universities, and Japan Society for Studies in Cartoon and Comics (ja)[l] was established in 2001 to promote comics scholarship. The publication of Frederik L. Schodt's Manga! Manga! The World of Japanese Comics in 1983 led to the spread of use of the word manga outside Japan to mean \"Japanese comics\" or \"Japanese-style comics\"."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0169",
+    "doc_id": "doc_057",
+    "original_question": "Who was the president of Czechoslovakia during the dissolution of the Warsaw Pact?",
+    "answer": "Václav Havel",
+    "aliases": [],
+    "evidence": [
+      "On 25 February 1991, the Pact was declared at an end at a meeting of defense and foreign ministers from the remaining member states meeting in Hungary. On 1 July 1991, the Czechoslovak President Václav Havel formally declared an end to the Warsaw Treaty Organization of Friendship, Co-operation, and Mutual Assistance which had been established in 1955. The USSR itself was dissolved in December 1991."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0172",
+    "doc_id": "doc_058",
+    "original_question": "How is the final quarter of the money distributed?",
+    "answer": "the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this.",
+    "aliases": [],
+    "evidence": [
+      "The Premier League sells its television rights on a collective basis. This is in contrast to some other European Leagues, including La Liga, in which each club sells its rights individually, leading to a much higher share of the total income going to the top few clubs. The money is divided into three parts: half is divided equally between the clubs; one quarter is awarded on a merit basis based on final league position, the top club getting twenty times as much as the bottom club, and equal steps all the way down the table; the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this. The income from overseas rights is divided equally between the twenty clubs."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0175",
+    "doc_id": "doc_059",
+    "original_question": "What order did British make of French?",
+    "answer": "expulsion of the Acadians",
+    "aliases": [
+      "deportation",
+      "expulsion"
+    ],
+    "evidence": [
+      "In 1755, six colonial governors in North America met with General Edward Braddock, the newly arrived British Army commander, and planned a four-way attack on the French. None succeeded and the main effort by Braddock was a disaster; he was defeated in the Battle of the Monongahela on July 9, 1755 and died a few days later. British operations in 1755, 1756 and 1757 in the frontier areas of Pennsylvania and New York all failed, due to a combination of poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies. In 1755, the British captured Fort Beauséjour on the border separating Nova Scotia from Acadia; soon afterward they ordered the expulsion of the Acadians. Orders for the deportation were given by William Shirley, Commander-in-Chief, North America, without direction from Great Britain. The Acadians, both those captured in arms and those who had sworn the loyalty oath to His Britannic Majesty, were expelled. Native Americans were likewise driven off their land to make way for settlers from New England."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0178",
+    "doc_id": "doc_060",
+    "original_question": "What percentage of the population continues to hold indigenous beliefs?",
+    "answer": "40%",
+    "aliases": [],
+    "evidence": [
+      "Approximately 10% of the country's population belong to the Christian community, and 40% continue to hold Indigenous beliefs. These statistics can be misleading, however, as many residents practice syncretic forms of Islamic and Christian faiths, combining their practices with traditional African beliefs."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0181",
+    "doc_id": "doc_061",
+    "original_question": "Along with Estonia, what country was taken over by the Russian SFSR in 1944?",
+    "answer": "Latvia",
+    "aliases": [],
+    "evidence": [
+      "After reconquering Estonia and Latvia in 1944, the Russian SFSR annexed their easternmost territories around Ivangorod and within the modern Pechorsky and Pytalovsky Districts in 1944-1945."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0184",
+    "doc_id": "doc_062",
+    "original_question": "In what instance will a match be declared a draw?",
+    "answer": "if not enough falls are scored by the end of the time limit, the match is declared a draw.",
+    "aliases": [],
+    "evidence": [
+      "Most wrestling matches last for a set number of falls, with the first side to achieve the majority number of pinfalls, submissions, or countouts being the winner. Historically, matches were wrestled to 3 falls (\"best 2 out of 3\") or 5 falls (\"best 3 out of 5\"). The standard for modern matches is one fall. However, even though it is now standard, many announcers will explicitly state this (e.g. \"The following contest is set for one fall with a 20-minute time limit\"). These matches are given a time limit; if not enough falls are scored by the end of the time limit, the match is declared a draw. Modern matches are generally given a 10- to 30-minute time limit for standard matches; title matches can go for up to one hour. British wrestling matches held under Admiral-Lord Mountevans rules are 2 out of 3 falls."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0187",
+    "doc_id": "doc_063",
+    "original_question": "Does aposematism benefit only the organism ddirectly, or the entire population as a whole?",
+    "answer": "species as a whole",
+    "aliases": [],
+    "evidence": [
+      "Aposematism, where organisms are brightly colored as a warning to predators, is the antithesis of camouflage. Some organisms pose a threat to their predators—for example they may be poisonous, or able to harm them physically. Aposematic coloring involves bright, easily recognizable and unique colors and patterns. For example, bright coloration in Variable Checkerspot butterflies leads to decreased predation attempts by avian predators. Upon being harmed (e.g., stung) by their prey, the appearance in such an organism will be remembered as something to avoid. While that particular prey organism may be killed, the coloring benefits the prey species as a whole."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0190",
+    "doc_id": "doc_064",
+    "original_question": "What is an example of an organism that has a portion of its genetic material outside of its chromosomes?",
+    "answer": "pathogenic microbe",
+    "aliases": [],
+    "evidence": [
+      "Most biological entities that are more complex than a virus sometimes or always carry additional genetic material besides that which resides in their chromosomes. In some contexts, such as sequencing the genome of a pathogenic microbe, \"genome\" is meant to include information stored on this auxiliary material, which is carried in plasmids. In such circumstances then, \"genome\" describes all of the genes and information on non-coding DNA that have the potential to be present."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0193",
+    "doc_id": "doc_065",
+    "original_question": "What is one value a stiffening capacitor accounts for when used in for car audio purposes?",
+    "answer": "the inductance",
+    "aliases": [],
+    "evidence": [
+      "Capacitors are connected in parallel with the power circuits of most electronic devices and larger systems (such as factories) to shunt away and conceal current fluctuations from the primary power source to provide a \"clean\" power supply for signal or control circuits. Audio equipment, for example, uses several capacitors in this way, to shunt away power line hum before it gets into the signal circuitry. The capacitors act as a local reserve for the DC power source, and bypass AC currents from the power supply. This is used in car audio applications, when a stiffening capacitor compensates for the inductance and resistance of the leads to the lead-acid car battery."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0196",
+    "doc_id": "doc_066",
+    "original_question": "What devices have been credited as the moving force of the Industrial Revolution?",
+    "answer": "Steam engines",
+    "aliases": [],
+    "evidence": [
+      "Steam engines can be said to have been the moving force behind the Industrial Revolution and saw widespread commercial use driving machinery in factories, mills and mines; powering pumping stations; and propelling transport appliances such as railway locomotives, ships, steamboats and road vehicles. Their use in agriculture led to an increase in the land available for cultivation. There have at one time or another been steam-powered farm tractors, motorcycles (without much success) and even automobiles as the Stanley Steamer."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0199",
+    "doc_id": "doc_067",
+    "original_question": "Who was one of the original MoU signers?",
+    "answer": "Apple",
+    "aliases": [],
+    "evidence": [
+      "The European Standardisation Bodies CEN, CENELEC and ETSI (independent of the OMTP/GSMA proposal) defined a common External Power Supply (EPS) for use with smartphones sold in the EU based on micro-USB. 14 of the world's largest mobile phone manufacturers signed the EU's common EPS Memorandum of Understanding (MoU). Apple, one of the original MoU signers, makes micro-USB adapters available – as permitted in the Common EPS MoU – for its iPhones equipped with Apple's proprietary 30-pin dock connector or (later) Lightning connector."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0202",
+    "doc_id": "doc_068",
+    "original_question": "Which award is named after the discoverer of the dye?",
+    "answer": "Perkin Medal",
+    "aliases": [],
+    "evidence": [
+      "William Henry Perkin studied and worked at the college under von Hofmann, but resigned his position after discovering the first synthetic dye, mauveine, in 1856. Perkin's discovery was prompted by his work with von Hofmann on the substance aniline, derived from coal tar, and it was this breakthrough which sparked the synthetic dye industry, a boom which some historians have labelled the second chemical revolution. His contribution led to the creation of the Perkin Medal, an award given annually by the Society of Chemical Industry to a scientist residing in the United States for an \"innovation in applied chemistry resulting in outstanding commercial development\". It is considered the highest honour given in the industrial chemical industry."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0205",
+    "doc_id": "doc_069",
+    "original_question": "Which species is commonly found more in spruce-fir forests?",
+    "answer": "Appalachian northern flying squirrel",
+    "aliases": [],
+    "evidence": [
+      "Animals that characterize the Appalachian forests include five species of tree squirrels. The most commonly seen is the low to moderate elevation eastern gray squirrel (Sciurus carolinensis). Occupying similar habitat is the slightly larger fox squirrel (Sciurus niger) and the much smaller southern flying squirrel (Glaucomys volans). More characteristic of cooler northern and high elevation habitat is the red squirrel (Tamiasciurus hudsonicus), whereas the Appalachian northern flying squirrel (Glaucomys sabrinus fuscus), which closely resembles the southern flying squirrel, is confined to northern hardwood and spruce-fir forests."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0208",
+    "doc_id": "doc_070",
+    "original_question": "Who created the first version of the US Air Force in 1907?",
+    "answer": "U.S. War Department",
+    "aliases": [],
+    "evidence": [
+      "The U.S. War Department created the first antecedent of the U.S. Air Force in 1907, which through a succession of changes of organization, titles, and missions advanced toward eventual separation 40 years later. In World War II, almost 68,000 U.S airmen died helping to win the war; only the infantry suffered more enlisted casualties. In practice, the U.S. Army Air Forces (USAAF) was virtually independent of the Army during World War II, but officials wanted formal independence. The National Security Act of 1947 was signed on on 26 July 1947 by President Harry S Truman, which established the Department of the Air Force, but it was not not until 18 September 1947, when the first secretary of the Air Force, W. Stuart Symington was sworn into office that the Air Force was officially formed."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0211",
+    "doc_id": "doc_071",
+    "original_question": "Who was the Polish-British founder of Anthropology?",
+    "answer": "Bronislaw Malinowski",
+    "aliases": [],
+    "evidence": [
+      "Economic anthropology attempts to explain human economic behavior in its widest historic, geographic and cultural scope. It has a complex relationship with the discipline of economics, of which it is highly critical. Its origins as a sub-field of anthropology begin with the Polish-British founder of Anthropology, Bronislaw Malinowski, and his French compatriot, Marcel Mauss, on the nature of gift-giving exchange (or reciprocity) as an alternative to market exchange. Economic Anthropology remains, for the most part, focused upon exchange. The school of thought derived from Marx and known as Political Economy focuses on production, in contrast. Economic Anthropologists have abandoned the primitivist niche they were relegated to by economists, and have now turned to examine corporations, banks, and the global financial system from an anthropological perspective."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0214",
+    "doc_id": "doc_072",
+    "original_question": "The collapse of the Angevin Empire contributed to the growth in power of what dynasty?",
+    "answer": "Capetian",
+    "aliases": [],
+    "evidence": [
+      "John (24 December 1166 – 19 October 1216), also known as John Lackland (Norman French: Johan sanz Terre), was King of England from 6 April 1199 until his death in 1216. John lost the duchy of Normandy to King Philip II of France, which resulted in the collapse of most of the Angevin Empire and contributed to the subsequent growth in power of the Capetian dynasty during the 13th century. The baronial revolt at the end of John's reign led to the sealing of the Magna Carta, a document sometimes considered to be an early step in the evolution of the constitution of the United Kingdom."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0217",
+    "doc_id": "doc_073",
+    "original_question": "What company developed the first electronic circuit that could be mass produced and was durable enough to be fired from a gun?",
+    "answer": "Globe Union",
+    "aliases": [],
+    "evidence": [
+      "During World War II, the development of the anti-aircraft proximity fuse required an electronic circuit that could withstand being fired from a gun, and could be produced in quantity. The Centralab Division of Globe Union submitted a proposal which met the requirements: a ceramic plate would be screenprinted with metallic paint for conductors and carbon material for resistors, with ceramic disc capacitors and subminiature vacuum tubes soldered in place. The technique proved viable, and the resulting patent on the process, which was classified by the U.S. Army, was assigned to Globe Union. It was not until 1984 that the Institute of Electrical and Electronics Engineers (IEEE) awarded Mr. Harry W. Rubinstein, the former head of Globe Union's Centralab Division, its coveted Cledo Brunetti Award for early key contributions to the development of printed components and conductors on a common insulating substrate. As well, Mr. Rubinstein was honored in 1984 by his alma mater, the University of Wisconsin-Madison, for his innovations in the technology of printed electronic circuits and the fabrication of capacitors."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0220",
+    "doc_id": "doc_074",
+    "original_question": "What has the Real growth in GDP since 2001 in Swaziland in percentage?",
+    "answer": "2.8%",
+    "aliases": [],
+    "evidence": [
+      "Economic growth in Swaziland has lagged behind that of its neighbours. Real GDP growth since 2001 has averaged 2.8%, nearly 2 percentage points lower than growth in other Southern African Customs Union (SACU) member countries. Low agricultural productivity in the SNLs, repeated droughts, the devastating effect of HIV/AIDS and an overly large and inefficient government sector are likely contributing factors. Swaziland's public finances deteriorated in the late 1990s following sizeable surpluses a decade earlier. A combination of declining revenues and increased spending led to significant budget deficits."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0223",
+    "doc_id": "doc_075",
+    "original_question": "What institutions comprise the shadow banking system?",
+    "answer": "investment banks and hedge funds",
+    "aliases": [],
+    "evidence": [
+      "While the housing and credit bubbles were building, a series of factors caused the financial system to both expand and become increasingly fragile, a process called financialization. U.S. Government policy from the 1970s onward has emphasized deregulation to encourage business, which resulted in less oversight of activities and less disclosure of information about new activities undertaken by banks and other evolving financial institutions. Thus, policymakers did not immediately recognize the increasingly important role played by financial institutions such as investment banks and hedge funds, also known as the shadow banking system. Some experts believe these institutions had become as important as commercial (depository) banks in providing credit to the U.S. economy, but they were not subject to the same regulations."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0226",
+    "doc_id": "doc_076",
+    "original_question": "Who published a work in 1937 on the relationship between emotion and the limbic system?",
+    "answer": "Papez",
+    "aliases": [],
+    "evidence": [
+      "Emotions are thought to be related to certain activities in brain areas that direct our attention, motivate our behavior, and determine the significance of what is going on around us. Pioneering work by Broca (1878), Papez (1937), and MacLean (1952) suggested that emotion is related to a group of structures in the center of the brain called the limbic system, which includes the hypothalamus, cingulate cortex, hippocampi, and other structures. More recent research has shown that some of these limbic structures are not as directly related to emotion as others are while some non-limbic structures have been found to be of greater emotional relevance."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0229",
+    "doc_id": "doc_077",
+    "original_question": "On what was dependent for the choice of methods in gaining knowledge?",
+    "answer": "sub-school",
+    "aliases": [],
+    "evidence": [
+      "The Vedānta school built upon the teachings of the Upanishads and Brahma Sutras from the first millennium BCE and is the most developed and well-known of the Hindu schools. The epistemology of the Vedantins included, depending on the sub-school, five or six methods as proper and reliable means of gaining any form of knowledge: pratyakṣa (perception), anumāṇa (inference), upamāṇa (comparison and analogy), arthāpatti (postulation, derivation from circumstances), anupalabdi (non-perception, negative/cognitive proof) and śabda (word, testimony of past or present reliable experts). Each of these have been further categorized in terms of conditionality, completeness, confidence and possibility of error, by each sub-school of Vedanta."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0232",
+    "doc_id": "doc_078",
+    "original_question": "What was the name of EIC headquartes?",
+    "answer": "East India House",
+    "aliases": [],
+    "evidence": [
+      "The Company's headquarters in London, from which much of India was governed, was East India House in Leadenhall Street. After occupying premises in Philpot Lane from 1600 to 1621; in Crosby House, Bishopsgate, from 1621 to 1638; and in Leadenhall Street from 1638 to 1648, the Company moved into Craven House, an Elizabethan mansion in Leadenhall Street. The building had become known as East India House by 1661. It was completely rebuilt and enlarged in 1726–9; and further significantly remodelled and expanded in 1796–1800. It was finally vacated in 1860 and demolished in 1861–62. The site is now occupied by the Lloyd's building."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0235",
+    "doc_id": "doc_079",
+    "original_question": "Where are the clicks meant for the top level page routed?",
+    "answer": "some other irrelevant page",
+    "aliases": [],
+    "evidence": [
+      "Clickjacking, also known as \"UI redress attack or User Interface redress attack\", is a malicious technique in which an attacker tricks a user into clicking on a button or link on another webpage while the user intended to click on the top level page. This is done using multiple transparent or opaque layers. The attacker is basically \"hijacking\" the clicks meant for the top level page and routing them to some other irrelevant page, most likely owned by someone else. A similar technique can be used to hijack keystrokes. Carefully drafting a combination of stylesheets, iframes, buttons and text boxes, a user can be led into believing that they are typing the password or other information on some authentic webpage while it is being channeled into an invisible frame controlled by the attacker."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0238",
+    "doc_id": "doc_080",
+    "original_question": "What were the names of the first two rivers France aggressively went to while expanding eastward?",
+    "answer": "Rhône and Meuse",
+    "aliases": [],
+    "evidence": [
+      "Holy Roman Empire central power had begun to decline following years of imperial adventures in Italian lands, often ceding hegemony in Western Europe to France, which had long since centralized power. France began an aggressive policy of expanding eastward, first to the rivers Rhône and Meuse, and when those borders were reached, aiming for the Rhine. In 1299, the French proposed a marriage alliance between Philip IV of France's sister Blanche and Albert I of Germany's son Rudolf, with Alsace to be the dowry; however, the deal never came off. In 1307, the town of Belfort was first chartered by the Counts of Montbéliard. During the next century, France was to be militarily shattered by the Hundred Years' War, which prevented for a time any further tendencies in this direction. After the conclusion of the war, France was again free to pursue its desire to reach the Rhine and in 1444 a French army appeared in Lorraine and Alsace. It took up winter quarters, demanded the submission of Metz and Strasbourg and launched an attack on Basel."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0241",
+    "doc_id": "doc_081",
+    "original_question": "How did the phonograph differ from the phonautograph?",
+    "answer": "capable of both recording and reproducing sound",
+    "aliases": [],
+    "evidence": [
+      "In 1877, Thomas Edison invented the phonograph. Unlike the phonautograph, it was capable of both recording and reproducing sound. Despite the similarity of name, there is no documentary evidence that Edison's phonograph was based on Scott's phonautograph. Edison first tried recording sound on a wax-impregnated paper tape, with the idea of creating a \"telephone repeater\" analogous to the telegraph repeater he had been working on. Although the visible results made him confident that sound could be physically recorded and reproduced, his notes do not indicate that he actually reproduced sound before his first experiment in which he used tinfoil as a recording medium several months later. The tinfoil was wrapped around a grooved metal cylinder and a sound-vibrated stylus indented the tinfoil while the cylinder was rotated. The recording could be played back immediately. The Scientific American article that introduced the tinfoil phonograph to the public mentioned Marey, Rosapelly and Barlow as well as Scott as creators of devices for recording but, importantly, not reproducing sound. Edison also invented variations of the phonograph that used tape and disc formats. Numerous applications for the phonograph were envisioned, but although it enjoyed a brief vogue as a startling novelty at public demonstrations, the tinfoil phonograph proved too crude to be put to any practical use. A decade later, Edison developed a greatly improved phonograph that used a hollow wax cylinder instead of a foil sheet. This proved to be both a better-sounding and far more useful and durable device. The wax phonograph cylinder created the recorded sound market at the end of the 1880s and dominated it through the early years of the 20th century."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0244",
+    "doc_id": "doc_082",
+    "original_question": "Against what country was Kennedy promising superiority over?",
+    "answer": "Soviet Union",
+    "aliases": [],
+    "evidence": [
+      "In November 1960, John F. Kennedy was elected president after a campaign that promised American superiority over the Soviet Union in the fields of space exploration and missile defense. Up to the election of 1960, Kennedy had been speaking out against the \"missile gap\" that he and many other senators felt had formed between the Soviets and themselves due to the inaction of President Eisenhower. Beyond military power, Kennedy used aerospace technology as a symbol of national prestige, pledging to make the US not \"first but, first and, first if, but first period.\" Despite Kennedy's rhetoric, he did not immediately come to a decision on the status of the Apollo program once he became president. He knew little about the technical details of the space program, and was put off by the massive financial commitment required by a manned Moon landing. When Kennedy's newly appointed NASA Administrator James E. Webb requested a 30 percent budget increase for his agency, Kennedy supported an acceleration of NASA's large booster program but deferred a decision on the broader issue."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0247",
+    "doc_id": "doc_083",
+    "original_question": "How many square miles is Desert National Park?",
+    "answer": "1,221 sq mi",
+    "aliases": [],
+    "evidence": [
+      "The Desert National Park in Jaisalmer is spread over an area of 3,162 square kilometres (1,221 sq mi), is an excellent example of the ecosystem of the Thar Desert and its diverse fauna. Seashells and massive fossilised tree trunks in this park record the geological history of the desert. The region is a haven for migratory and resident birds of the desert. One can see many eagles, harriers, falcons, buzzards, kestrels and vultures. Short-toed eagles (Circaetus gallicus), tawny eagles (Aquila rapax), spotted eagles (Aquila clanga), laggar falcons (Falco jugger) and kestrels are the commonest of these."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0250",
+    "doc_id": "doc_084",
+    "original_question": "How many religious proclamations did Madison issue while President?",
+    "answer": "four",
+    "aliases": [],
+    "evidence": [
+      "Jefferson and James Madison's conceptions of separation have long been debated. Jefferson refused to issue Proclamations of Thanksgiving sent to him by Congress during his presidency, though he did issue a Thanksgiving and Prayer proclamation as Governor of Virginia. Madison issued four religious proclamations while President, but vetoed two bills on the grounds they violated the first amendment. On the other hand, both Jefferson and Madison attended religious services at the Capitol. Years before the ratification of the Constitution, Madison contended \"Because if Religion be exempt from the authority of the Society at large, still less can it be subject to that of the Legislative Body.\" After retiring from the presidency, Madison wrote of \"total separation of the church from the state.\" \" \"Strongly guarded as is the separation between Religion & Govt in the Constitution of the United States,\" Madison wrote, and he declared, \"practical distinction between Religion and Civil Government is essential to the purity of both, and as guaranteed by the Constitution of the United States.\" In a letter to Edward Livingston Madison further expanded, \"We are teaching the world the great truth that Govts. do better without Kings & Nobles than with them. The merit will be doubled by the other lesson that Religion flourishes in greater purity, without than with the aid of Govt.\" Madison's original draft of the Bill of Rights had included provisions binding the States, as well as the Federal Government, from an establishment of religion, but the House did not pass them.[citation needed]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0253",
+    "doc_id": "doc_085",
+    "original_question": "Who popularised Hume's philosophical concepts?",
+    "answer": "Dugald Stewart",
+    "aliases": [],
+    "evidence": [
+      "Hume and other Scottish Enlightenment thinkers developed a 'science of man', which was expressed historically in works by authors including James Burnett, Adam Ferguson, John Millar, and William Robertson, all of whom merged a scientific study of how humans behaved in ancient and primitive cultures with a strong awareness of the determining forces of modernity. Modern sociology largely originated from this movement, and Hume's philosophical concepts that directly influenced James Madison (and thus the U.S. Constitution) and as popularised by Dugald Stewart, would be the basis of classical liberalism."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0256",
+    "doc_id": "doc_086",
+    "original_question": "What were the areas at the center of an old sheet of glass called?",
+    "answer": "bull's-eyes",
+    "aliases": [],
+    "evidence": [
+      "Mass production of glass window panes in the early twentieth century caused a similar effect. In glass factories, molten glass was poured onto a large cooling table and allowed to spread. The resulting glass is thicker at the location of the pour, located at the center of the large sheet. These sheets were cut into smaller window panes with nonuniform thickness, typically with the location of the pour centered in one of the panes (known as \"bull's-eyes\") for decorative effect. Modern glass intended for windows is produced as float glass and is very uniform in thickness."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0259",
+    "doc_id": "doc_087",
+    "original_question": "Where did Geoffrey W.A. Dummer work at?",
+    "answer": "Royal Radar Establishment of the Ministry of Defence",
+    "aliases": [],
+    "evidence": [
+      "The next great advance in computing power came with the advent of the integrated circuit. The idea of the integrated circuit was first conceived by a radar scientist working for the Royal Radar Establishment of the Ministry of Defence, Geoffrey W.A. Dummer. Dummer presented the first public description of an integrated circuit at the Symposium on Progress in Quality Electronic Components in Washington, D.C. on 7 May 1952."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0262",
+    "doc_id": "doc_088",
+    "original_question": "What is the nickname of the city that the government is trying to push now?",
+    "answer": "Capital en Movimiento",
+    "aliases": [],
+    "evidence": [
+      "During Andrés López Obrador's administration a political slogan was introduced: la Ciudad de la Esperanza (\"The City of Hope\"). This motto was quickly adopted as a city nickname, but has faded since the new motto Capital en Movimiento (\"Capital in Movement\") was adopted by the administration headed by Marcelo Ebrard, though the latter is not treated as often as a nickname in media. Since 2013, to refer to the City particularly in relation to government campaigns, the abbreviation CDMX has been used (from Ciudad de México)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0265",
+    "doc_id": "doc_089",
+    "original_question": "How high could the temperatures have risen to cause the melting?",
+    "answer": "5 °C",
+    "aliases": [],
+    "evidence": [
+      "In 2002 the Antarctic Peninsula's Larsen-B ice shelf collapsed. Between 28 February and 8 March 2008, about 570 km2 (220 sq mi) of ice from the Wilkins Ice Shelf on the southwest part of the peninsula collapsed, putting the remaining 15,000 km2 (5,800 sq mi) of the ice shelf at risk. The ice was being held back by a \"thread\" of ice about 6 km (4 mi) wide, prior to its collapse on 5 April 2009. According to NASA, the most widespread Antarctic surface melting of the past 30 years occurred in 2005, when an area of ice comparable in size to California briefly melted and refroze; this may have resulted from temperatures rising to as high as 5 °C (41 °F)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0268",
+    "doc_id": "doc_090",
+    "original_question": "What do ISPs provide?",
+    "answer": "Internet access",
+    "aliases": [],
+    "evidence": [
+      " ISPs provide Internet access, employing a range of technologies to connect users to their network. Available technologies have ranged from computer modems with acoustic couplers to telephone lines, to television cable (CATV), wireless Ethernet (wi-fi), and fiber optics."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0271",
+    "doc_id": "doc_091",
+    "original_question": "Which continents did Vasco da Gama circumnavigate in 1498?",
+    "answer": "Africa and India",
+    "aliases": [],
+    "evidence": [
+      "After the end of the late Middle Ages period, the Renaissance would spread unevenly over continental Europe from the southern European region. The intellectual transformation of the Renaissance is viewed as a bridge between the Middle Ages and the Modern era. Europeans would later begin an era of world discovery. Combined with the influx of classical ideas was the invention of printing which facilitated dissemination of the printed word and democratized learning. These two things would lead to the Protestant Reformation. Europeans also discovered new trading routes, as was the case with Columbus’s travel to the Americas in 1492, and Vasco da Gama’s circumnavigation of Africa and India in 1498. Their discoveries strengthened the economy and power of European nations."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0274",
+    "doc_id": "doc_092",
+    "original_question": "Who considered this topic in the 17th century?",
+    "answer": "Rasmus Bartholin",
+    "aliases": [],
+    "evidence": [
+      "Another issue has been the use of a hypopodium as a standing platform to support the feet, given that the hands may not have been able to support the weight. In the 17th century Rasmus Bartholin considered a number of analytical scenarios of that topic. In the 20th century, forensic pathologist Frederick Zugibe performed a number of crucifixion experiments by using ropes to hang human subjects at various angles and hand positions. His experiments support an angled suspension, and a two-beamed cross, and perhaps some form of foot support, given that in an Aufbinden form of suspension from a straight stake (as used by the Nazis in the Dachau concentration camp during World War II), death comes rather quickly."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0277",
+    "doc_id": "doc_093",
+    "original_question": "Prior to the expansion of the service sector, what sector was the largest employer in New Delhi?",
+    "answer": "Government",
+    "aliases": [],
+    "evidence": [
+      "Connaught Place, one of North India's largest commercial and financial centres, is located in the northern part of New Delhi. Adjoining areas such as Barakhamba Road, ITO are also major commercial centres. Government and quasi government sector was the primary employer in New Delhi. The city's service sector has expanded due in part to the large skilled English-speaking workforce that has attracted many multinational companies. Key service industries include information technology, telecommunications, hotels, banking, media and tourism."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0280",
+    "doc_id": "doc_094",
+    "original_question": "What other types of language have the phonological analysis principles been applied to?",
+    "answer": "sign languages",
+    "aliases": [],
+    "evidence": [
+      "The principles of phonological analysis can be applied independently of modality because they are designed to serve as general analytical tools, not language-specific ones. The same principles have been applied to the analysis of sign languages (see Phonemes in sign languages), even though the sub-lexical units are not instantiated as speech sounds."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0283",
+    "doc_id": "doc_095",
+    "original_question": "ALl of the hostages were completely freed as the result of what treaty?",
+    "answer": "Algiers Accords",
+    "aliases": [],
+    "evidence": [
+      "On November 4, 1979, a group of students seized the United States Embassy and took the embassy with 52 personnel and citizens hostage, after the United States refused to return Mohammad Reza Pahlavi to Iran to face trial in the court of the new regime. Attempts by the Jimmy Carter administration to negotiate for the release of the hostages, and a failed rescue attempt, helped force Carter out of office and brought Ronald Reagan to power. On Jimmy Carter's final day in office, the last hostages were finally set free as a result of the Algiers Accords."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0286",
+    "doc_id": "doc_096",
+    "original_question": "Who wrote The Case Against Christianity?",
+    "answer": "Michael Martin",
+    "aliases": [],
+    "evidence": [
+      "Linda Woodhead attempts to provide a common belief thread for Christians by noting that \"Whatever else they might disagree about, Christians are at least united in believing that Jesus has a unique significance.\" Philosopher Michael Martin, in his book The Case Against Christianity, evaluated three historical Christian creeds (the Apostles' Creed, the Nicene Creed and the Athanasian Creed) to establish a set of basic assumptions which include belief in theism, the historicity of Jesus, the Incarnation, salvation through faith in Jesus, and Jesus as an ethical role model."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0289",
+    "doc_id": "doc_097",
+    "original_question": "When was the Cultural Revolution?",
+    "answer": "1966–76",
+    "aliases": [],
+    "evidence": [
+      "After the People's Republic of China took control of Mainland China in 1949, the Republic of China government based in Taiwan continued to control the Dachen Islands off the coast of Zhejiang until 1955, even establishing a rival Zhejiang provincial government there, creating a situation similar to Fujian province today. During the Cultural Revolution (1966–76), Zhejiang was in chaos and disunity, and its economy was stagnant, especially during the high tide (1966–69) of the revolution. The agricultural policy favoring grain production at the expense of industrial and cash crops intensified economic hardships in the province. Mao’s self-reliance policy and the reduction in maritime trade cut off the lifelines of the port cities of Ningbo and Wenzhou. While Mao invested heavily in railroads in interior China, no major railroads were built in South Zhejiang, where transportation remained poor."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0292",
+    "doc_id": "doc_098",
+    "original_question": "The invention of elevators brought with it questions of social etiquette and formalities, generally referred to as what?",
+    "answer": "social protocols",
+    "aliases": [],
+    "evidence": [
+      "Elevators necessitated new social protocols. When Nicholas II of Russia visited the Hotel Adlon in Berlin, his courtiers panicked about who would enter the elevator first, and who would press the buttons. In Lifted: A Cultural History of the Elevator, author Andreas Bernard documents other social impacts caused by the modern elevator, including thriller movies about stuck elevators, casual encounters and sexual tension on elevators, the reduction of personal space, and concerns about personal hygiene."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0295",
+    "doc_id": "doc_099",
+    "original_question": "From what had the ecosystem had to recover?",
+    "answer": "the Great Dying",
+    "aliases": [],
+    "evidence": [
+      "The Middle Triassic spans from 247 million to 237 million years ago. The Middle Triassic featured the beginnings of the breakup of Pangaea, and the beginning of the Tethys Sea. The ecosystem had recovered from the devastation that was the Great Dying. Phytoplankton, coral, and crustaceans all had recovered, and the reptiles began to get bigger and bigger. New aquatic reptiles evolved such as Ichthyosaurs and Nothosaurs. Meanwhile, on land, Pine forests flourished, bringing along mosquitoes and fruit flies. The first ancient crocodilians evolved, which sparked competition with the large amphibians that had since ruled the freshwater world."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  },
+  {
+    "qid": "corpus3_q0298",
+    "doc_id": "doc_100",
+    "original_question": "Who published the first thorough investigation of the photoelectric effect?",
+    "answer": "Heinrich Hertz",
+    "aliases": [],
+    "evidence": [
+      "The photoelectric effect is the emission of electrons (called \"photoelectrons\") from a surface when light is shone on it. It was first observed by Alexandre Edmond Becquerel in 1839, although credit is usually reserved for Heinrich Hertz, who published the first thorough investigation in 1887. Another particularly thorough investigation was published by Philipp Lenard in 1902. Einstein's 1905 paper discussing the effect in terms of light quanta would earn him the Nobel Prize in 1921, when his predictions had been confirmed by the experimental work of Robert Andrews Millikan. The Nobel committee awarded the prize for his work on the photo-electric effect, rather than relativity, both because of a bias against purely theoretical physics not grounded in discovery or experiment, and dissent amongst its members as to the actual proof that relativity was real."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive"
+  }
+]

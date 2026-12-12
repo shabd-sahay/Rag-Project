@@ -1,0 +1,902 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "AWK 2012 annual report",
+    "source": "finqa",
+    "source_id": "AWK/2012",
+    "position": 1,
+    "added_at_scale": 20,
+    "words": 2109
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "TROW 2009 annual report",
+    "source": "finqa",
+    "source_id": "TROW/2009",
+    "position": 2,
+    "added_at_scale": 20,
+    "words": 1908
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "UPS 2006 annual report",
+    "source": "finqa",
+    "source_id": "UPS/2006",
+    "position": 3,
+    "added_at_scale": 20,
+    "words": 363
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "AMT 2004 annual report",
+    "source": "finqa",
+    "source_id": "AMT/2004",
+    "position": 4,
+    "added_at_scale": 20,
+    "words": 5147
+  },
+  {
+    "doc_id": "doc_005",
+    "title": "CNC 2005 annual report",
+    "source": "finqa",
+    "source_id": "CNC/2005",
+    "position": 5,
+    "added_at_scale": 20,
+    "words": 1003
+  },
+  {
+    "doc_id": "doc_006",
+    "title": "UA 2015 annual report",
+    "source": "finqa",
+    "source_id": "UA/2015",
+    "position": 6,
+    "added_at_scale": 20,
+    "words": 2522
+  },
+  {
+    "doc_id": "doc_007",
+    "title": "MSI 2006 annual report",
+    "source": "finqa",
+    "source_id": "MSI/2006",
+    "position": 7,
+    "added_at_scale": 20,
+    "words": 1678
+  },
+  {
+    "doc_id": "doc_008",
+    "title": "JPM 2004 annual report",
+    "source": "finqa",
+    "source_id": "JPM/2004",
+    "position": 8,
+    "added_at_scale": 20,
+    "words": 940
+  },
+  {
+    "doc_id": "doc_009",
+    "title": "UNP 2013 annual report",
+    "source": "finqa",
+    "source_id": "UNP/2013",
+    "position": 9,
+    "added_at_scale": 20,
+    "words": 7561
+  },
+  {
+    "doc_id": "doc_010",
+    "title": "EMR 2018 annual report",
+    "source": "finqa",
+    "source_id": "EMR/2018",
+    "position": 10,
+    "added_at_scale": 20,
+    "words": 2582
+  },
+  {
+    "doc_id": "doc_011",
+    "title": "DRE 2002 annual report",
+    "source": "finqa",
+    "source_id": "DRE/2002",
+    "position": 11,
+    "added_at_scale": 20,
+    "words": 3778
+  },
+  {
+    "doc_id": "doc_012",
+    "title": "DISCA 2011 annual report",
+    "source": "finqa",
+    "source_id": "DISCA/2011",
+    "position": 12,
+    "added_at_scale": 20,
+    "words": 1156
+  },
+  {
+    "doc_id": "doc_013",
+    "title": "ADBE 2009 annual report",
+    "source": "finqa",
+    "source_id": "ADBE/2009",
+    "position": 13,
+    "added_at_scale": 20,
+    "words": 1525
+  },
+  {
+    "doc_id": "doc_014",
+    "title": "ETFC 2013 annual report",
+    "source": "finqa",
+    "source_id": "ETFC/2013",
+    "position": 14,
+    "added_at_scale": 20,
+    "words": 2650
+  },
+  {
+    "doc_id": "doc_015",
+    "title": "UNP 2014 annual report",
+    "source": "finqa",
+    "source_id": "UNP/2014",
+    "position": 15,
+    "added_at_scale": 20,
+    "words": 8200
+  },
+  {
+    "doc_id": "doc_016",
+    "title": "MMM 2015 annual report",
+    "source": "finqa",
+    "source_id": "MMM/2015",
+    "position": 16,
+    "added_at_scale": 20,
+    "words": 2624
+  },
+  {
+    "doc_id": "doc_017",
+    "title": "PPG 2015 annual report",
+    "source": "finqa",
+    "source_id": "PPG/2015",
+    "position": 17,
+    "added_at_scale": 20,
+    "words": 898
+  },
+  {
+    "doc_id": "doc_018",
+    "title": "ETFC 2014 annual report",
+    "source": "finqa",
+    "source_id": "ETFC/2014",
+    "position": 18,
+    "added_at_scale": 20,
+    "words": 1213
+  },
+  {
+    "doc_id": "doc_019",
+    "title": "AAPL 2005 annual report",
+    "source": "finqa",
+    "source_id": "AAPL/2005",
+    "position": 19,
+    "added_at_scale": 20,
+    "words": 3765
+  },
+  {
+    "doc_id": "doc_020",
+    "title": "SLG 2012 annual report",
+    "source": "finqa",
+    "source_id": "SLG/2012",
+    "position": 20,
+    "added_at_scale": 20,
+    "words": 2230
+  },
+  {
+    "doc_id": "doc_021",
+    "title": "IPG 2012 annual report",
+    "source": "finqa",
+    "source_id": "IPG/2012",
+    "position": 21,
+    "added_at_scale": 30,
+    "words": 2170
+  },
+  {
+    "doc_id": "doc_022",
+    "title": "MKTX 2012 annual report",
+    "source": "finqa",
+    "source_id": "MKTX/2012",
+    "position": 22,
+    "added_at_scale": 30,
+    "words": 453
+  },
+  {
+    "doc_id": "doc_023",
+    "title": "C 2016 annual report",
+    "source": "finqa",
+    "source_id": "C/2016",
+    "position": 23,
+    "added_at_scale": 30,
+    "words": 1519
+  },
+  {
+    "doc_id": "doc_024",
+    "title": "CDW 2015 annual report",
+    "source": "finqa",
+    "source_id": "CDW/2015",
+    "position": 24,
+    "added_at_scale": 30,
+    "words": 5081
+  },
+  {
+    "doc_id": "doc_025",
+    "title": "ILMN 2003 annual report",
+    "source": "finqa",
+    "source_id": "ILMN/2003",
+    "position": 25,
+    "added_at_scale": 30,
+    "words": 2334
+  },
+  {
+    "doc_id": "doc_026",
+    "title": "AAP 2012 annual report",
+    "source": "finqa",
+    "source_id": "AAP/2012",
+    "position": 26,
+    "added_at_scale": 30,
+    "words": 1442
+  },
+  {
+    "doc_id": "doc_027",
+    "title": "JKHY 2009 annual report",
+    "source": "finqa",
+    "source_id": "JKHY/2009",
+    "position": 27,
+    "added_at_scale": 30,
+    "words": 882
+  },
+  {
+    "doc_id": "doc_028",
+    "title": "V 2008 annual report",
+    "source": "finqa",
+    "source_id": "V/2008",
+    "position": 28,
+    "added_at_scale": 30,
+    "words": 5701
+  },
+  {
+    "doc_id": "doc_029",
+    "title": "PKG 2005 annual report",
+    "source": "finqa",
+    "source_id": "PKG/2005",
+    "position": 29,
+    "added_at_scale": 30,
+    "words": 2384
+  },
+  {
+    "doc_id": "doc_030",
+    "title": "TXN 2017 annual report",
+    "source": "finqa",
+    "source_id": "TXN/2017",
+    "position": 30,
+    "added_at_scale": 30,
+    "words": 836
+  },
+  {
+    "doc_id": "doc_031",
+    "title": "AMAT 2016 annual report",
+    "source": "finqa",
+    "source_id": "AMAT/2016",
+    "position": 31,
+    "added_at_scale": 40,
+    "words": 724
+  },
+  {
+    "doc_id": "doc_032",
+    "title": "DRE 2013 annual report",
+    "source": "finqa",
+    "source_id": "DRE/2013",
+    "position": 32,
+    "added_at_scale": 40,
+    "words": 1308
+  },
+  {
+    "doc_id": "doc_033",
+    "title": "IP 2016 annual report",
+    "source": "finqa",
+    "source_id": "IP/2016",
+    "position": 33,
+    "added_at_scale": 40,
+    "words": 2012
+  },
+  {
+    "doc_id": "doc_034",
+    "title": "AAPL 2015 annual report",
+    "source": "finqa",
+    "source_id": "AAPL/2015",
+    "position": 34,
+    "added_at_scale": 40,
+    "words": 2022
+  },
+  {
+    "doc_id": "doc_035",
+    "title": "HII 2014 annual report",
+    "source": "finqa",
+    "source_id": "HII/2014",
+    "position": 35,
+    "added_at_scale": 40,
+    "words": 1288
+  },
+  {
+    "doc_id": "doc_036",
+    "title": "UPS 2009 annual report",
+    "source": "finqa",
+    "source_id": "UPS/2009",
+    "position": 36,
+    "added_at_scale": 40,
+    "words": 1024
+  },
+  {
+    "doc_id": "doc_037",
+    "title": "MO 2017 annual report",
+    "source": "finqa",
+    "source_id": "MO/2017",
+    "position": 37,
+    "added_at_scale": 40,
+    "words": 2749
+  },
+  {
+    "doc_id": "doc_038",
+    "title": "ADI 2010 annual report",
+    "source": "finqa",
+    "source_id": "ADI/2010",
+    "position": 38,
+    "added_at_scale": 40,
+    "words": 3727
+  },
+  {
+    "doc_id": "doc_039",
+    "title": "MSI 2009 annual report",
+    "source": "finqa",
+    "source_id": "MSI/2009",
+    "position": 39,
+    "added_at_scale": 40,
+    "words": 3732
+  },
+  {
+    "doc_id": "doc_040",
+    "title": "APTV 2013 annual report",
+    "source": "finqa",
+    "source_id": "APTV/2013",
+    "position": 40,
+    "added_at_scale": 40,
+    "words": 432
+  },
+  {
+    "doc_id": "doc_041",
+    "title": "LKQ 2012 annual report",
+    "source": "finqa",
+    "source_id": "LKQ/2012",
+    "position": 41,
+    "added_at_scale": 50,
+    "words": 276
+  },
+  {
+    "doc_id": "doc_042",
+    "title": "GS 2014 annual report",
+    "source": "finqa",
+    "source_id": "GS/2014",
+    "position": 42,
+    "added_at_scale": 50,
+    "words": 8647
+  },
+  {
+    "doc_id": "doc_043",
+    "title": "KIM 2014 annual report",
+    "source": "finqa",
+    "source_id": "KIM/2014",
+    "position": 43,
+    "added_at_scale": 50,
+    "words": 3937
+  },
+  {
+    "doc_id": "doc_044",
+    "title": "SNPS 2009 annual report",
+    "source": "finqa",
+    "source_id": "SNPS/2009",
+    "position": 44,
+    "added_at_scale": 50,
+    "words": 1145
+  },
+  {
+    "doc_id": "doc_045",
+    "title": "JPM 2007 annual report",
+    "source": "finqa",
+    "source_id": "JPM/2007",
+    "position": 45,
+    "added_at_scale": 50,
+    "words": 7031
+  },
+  {
+    "doc_id": "doc_046",
+    "title": "SLB 2009 annual report",
+    "source": "finqa",
+    "source_id": "SLB/2009",
+    "position": 46,
+    "added_at_scale": 50,
+    "words": 1468
+  },
+  {
+    "doc_id": "doc_047",
+    "title": "PM 2015 annual report",
+    "source": "finqa",
+    "source_id": "PM/2015",
+    "position": 47,
+    "added_at_scale": 50,
+    "words": 4132
+  },
+  {
+    "doc_id": "doc_048",
+    "title": "AMAT 2015 annual report",
+    "source": "finqa",
+    "source_id": "AMAT/2015",
+    "position": 48,
+    "added_at_scale": 50,
+    "words": 1286
+  },
+  {
+    "doc_id": "doc_049",
+    "title": "BKR 2018 annual report",
+    "source": "finqa",
+    "source_id": "BKR/2018",
+    "position": 49,
+    "added_at_scale": 50,
+    "words": 4734
+  },
+  {
+    "doc_id": "doc_050",
+    "title": "RCL 2006 annual report",
+    "source": "finqa",
+    "source_id": "RCL/2006",
+    "position": 50,
+    "added_at_scale": 50,
+    "words": 1021
+  },
+  {
+    "doc_id": "doc_051",
+    "title": "DISCA 2012 annual report",
+    "source": "finqa",
+    "source_id": "DISCA/2012",
+    "position": 51,
+    "added_at_scale": 60,
+    "words": 1150
+  },
+  {
+    "doc_id": "doc_052",
+    "title": "SNPS 2006 annual report",
+    "source": "finqa",
+    "source_id": "SNPS/2006",
+    "position": 52,
+    "added_at_scale": 60,
+    "words": 3857
+  },
+  {
+    "doc_id": "doc_053",
+    "title": "NCLH 2017 annual report",
+    "source": "finqa",
+    "source_id": "NCLH/2017",
+    "position": 53,
+    "added_at_scale": 60,
+    "words": 786
+  },
+  {
+    "doc_id": "doc_054",
+    "title": "NCLH 2018 annual report",
+    "source": "finqa",
+    "source_id": "NCLH/2018",
+    "position": 54,
+    "added_at_scale": 60,
+    "words": 3388
+  },
+  {
+    "doc_id": "doc_055",
+    "title": "ORLY 2006 annual report",
+    "source": "finqa",
+    "source_id": "ORLY/2006",
+    "position": 55,
+    "added_at_scale": 60,
+    "words": 1216
+  },
+  {
+    "doc_id": "doc_056",
+    "title": "OKE 2007 annual report",
+    "source": "finqa",
+    "source_id": "OKE/2007",
+    "position": 56,
+    "added_at_scale": 60,
+    "words": 1628
+  },
+  {
+    "doc_id": "doc_057",
+    "title": "UNP 2009 annual report",
+    "source": "finqa",
+    "source_id": "UNP/2009",
+    "position": 57,
+    "added_at_scale": 60,
+    "words": 8407
+  },
+  {
+    "doc_id": "doc_058",
+    "title": "HOLX 2003 annual report",
+    "source": "finqa",
+    "source_id": "HOLX/2003",
+    "position": 58,
+    "added_at_scale": 60,
+    "words": 1611
+  },
+  {
+    "doc_id": "doc_059",
+    "title": "CDW 2014 annual report",
+    "source": "finqa",
+    "source_id": "CDW/2014",
+    "position": 59,
+    "added_at_scale": 60,
+    "words": 1432
+  },
+  {
+    "doc_id": "doc_060",
+    "title": "VLO 2012 annual report",
+    "source": "finqa",
+    "source_id": "VLO/2012",
+    "position": 60,
+    "added_at_scale": 60,
+    "words": 1059
+  },
+  {
+    "doc_id": "doc_061",
+    "title": "ZBH 2017 annual report",
+    "source": "finqa",
+    "source_id": "ZBH/2017",
+    "position": 61,
+    "added_at_scale": 70,
+    "words": 3111
+  },
+  {
+    "doc_id": "doc_062",
+    "title": "PPG 2018 annual report",
+    "source": "finqa",
+    "source_id": "PPG/2018",
+    "position": 62,
+    "added_at_scale": 70,
+    "words": 5604
+  },
+  {
+    "doc_id": "doc_063",
+    "title": "IPG 2017 annual report",
+    "source": "finqa",
+    "source_id": "IPG/2017",
+    "position": 63,
+    "added_at_scale": 70,
+    "words": 3712
+  },
+  {
+    "doc_id": "doc_064",
+    "title": "MSI 2008 annual report",
+    "source": "finqa",
+    "source_id": "MSI/2008",
+    "position": 64,
+    "added_at_scale": 70,
+    "words": 3670
+  },
+  {
+    "doc_id": "doc_065",
+    "title": "DISCA 2017 annual report",
+    "source": "finqa",
+    "source_id": "DISCA/2017",
+    "position": 65,
+    "added_at_scale": 70,
+    "words": 2904
+  },
+  {
+    "doc_id": "doc_066",
+    "title": "HIG 2008 annual report",
+    "source": "finqa",
+    "source_id": "HIG/2008",
+    "position": 66,
+    "added_at_scale": 70,
+    "words": 1970
+  },
+  {
+    "doc_id": "doc_067",
+    "title": "ETR 2004 annual report",
+    "source": "finqa",
+    "source_id": "ETR/2004",
+    "position": 67,
+    "added_at_scale": 70,
+    "words": 10568
+  },
+  {
+    "doc_id": "doc_068",
+    "title": "RE 2017 annual report",
+    "source": "finqa",
+    "source_id": "RE/2017",
+    "position": 68,
+    "added_at_scale": 70,
+    "words": 1784
+  },
+  {
+    "doc_id": "doc_069",
+    "title": "KIM 2008 annual report",
+    "source": "finqa",
+    "source_id": "KIM/2008",
+    "position": 69,
+    "added_at_scale": 70,
+    "words": 699
+  },
+  {
+    "doc_id": "doc_070",
+    "title": "JKHY 2011 annual report",
+    "source": "finqa",
+    "source_id": "JKHY/2011",
+    "position": 70,
+    "added_at_scale": 70,
+    "words": 1362
+  },
+  {
+    "doc_id": "doc_071",
+    "title": "DG 2009 annual report",
+    "source": "finqa",
+    "source_id": "DG/2009",
+    "position": 71,
+    "added_at_scale": 80,
+    "words": 1072
+  },
+  {
+    "doc_id": "doc_072",
+    "title": "BDX 2019 annual report",
+    "source": "finqa",
+    "source_id": "BDX/2019",
+    "position": 72,
+    "added_at_scale": 80,
+    "words": 1095
+  },
+  {
+    "doc_id": "doc_073",
+    "title": "INTC 2017 annual report",
+    "source": "finqa",
+    "source_id": "INTC/2017",
+    "position": 73,
+    "added_at_scale": 80,
+    "words": 1847
+  },
+  {
+    "doc_id": "doc_074",
+    "title": "CDNS 2015 annual report",
+    "source": "finqa",
+    "source_id": "CDNS/2015",
+    "position": 74,
+    "added_at_scale": 80,
+    "words": 291
+  },
+  {
+    "doc_id": "doc_075",
+    "title": "UPS 2007 annual report",
+    "source": "finqa",
+    "source_id": "UPS/2007",
+    "position": 75,
+    "added_at_scale": 80,
+    "words": 2437
+  },
+  {
+    "doc_id": "doc_076",
+    "title": "AAPL 2006 annual report",
+    "source": "finqa",
+    "source_id": "AAPL/2006",
+    "position": 76,
+    "added_at_scale": 80,
+    "words": 3081
+  },
+  {
+    "doc_id": "doc_077",
+    "title": "DVN 2007 annual report",
+    "source": "finqa",
+    "source_id": "DVN/2007",
+    "position": 77,
+    "added_at_scale": 80,
+    "words": 1566
+  },
+  {
+    "doc_id": "doc_078",
+    "title": "EMN 2016 annual report",
+    "source": "finqa",
+    "source_id": "EMN/2016",
+    "position": 78,
+    "added_at_scale": 80,
+    "words": 726
+  },
+  {
+    "doc_id": "doc_079",
+    "title": "DVN 2014 annual report",
+    "source": "finqa",
+    "source_id": "DVN/2014",
+    "position": 79,
+    "added_at_scale": 80,
+    "words": 1995
+  },
+  {
+    "doc_id": "doc_080",
+    "title": "GPN 2013 annual report",
+    "source": "finqa",
+    "source_id": "GPN/2013",
+    "position": 80,
+    "added_at_scale": 80,
+    "words": 2527
+  },
+  {
+    "doc_id": "doc_081",
+    "title": "GPN 2014 annual report",
+    "source": "finqa",
+    "source_id": "GPN/2014",
+    "position": 81,
+    "added_at_scale": 90,
+    "words": 1086
+  },
+  {
+    "doc_id": "doc_082",
+    "title": "UAA 2016 annual report",
+    "source": "finqa",
+    "source_id": "UAA/2016",
+    "position": 82,
+    "added_at_scale": 90,
+    "words": 3335
+  },
+  {
+    "doc_id": "doc_083",
+    "title": "MAS 2012 annual report",
+    "source": "finqa",
+    "source_id": "MAS/2012",
+    "position": 83,
+    "added_at_scale": 90,
+    "words": 2637
+  },
+  {
+    "doc_id": "doc_084",
+    "title": "BKNG 2018 annual report",
+    "source": "finqa",
+    "source_id": "BKNG/2018",
+    "position": 84,
+    "added_at_scale": 90,
+    "words": 117
+  },
+  {
+    "doc_id": "doc_085",
+    "title": "TROW 2008 annual report",
+    "source": "finqa",
+    "source_id": "TROW/2008",
+    "position": 85,
+    "added_at_scale": 90,
+    "words": 904
+  },
+  {
+    "doc_id": "doc_086",
+    "title": "AWK 2018 annual report",
+    "source": "finqa",
+    "source_id": "AWK/2018",
+    "position": 86,
+    "added_at_scale": 90,
+    "words": 7615
+  },
+  {
+    "doc_id": "doc_087",
+    "title": "AES 2001 annual report",
+    "source": "finqa",
+    "source_id": "AES/2001",
+    "position": 87,
+    "added_at_scale": 90,
+    "words": 7818
+  },
+  {
+    "doc_id": "doc_088",
+    "title": "HUM 2005 annual report",
+    "source": "finqa",
+    "source_id": "HUM/2005",
+    "position": 88,
+    "added_at_scale": 90,
+    "words": 1428
+  },
+  {
+    "doc_id": "doc_089",
+    "title": "IPG 2006 annual report",
+    "source": "finqa",
+    "source_id": "IPG/2006",
+    "position": 89,
+    "added_at_scale": 90,
+    "words": 1658
+  },
+  {
+    "doc_id": "doc_090",
+    "title": "LKQ 2009 annual report",
+    "source": "finqa",
+    "source_id": "LKQ/2009",
+    "position": 90,
+    "added_at_scale": 90,
+    "words": 1222
+  },
+  {
+    "doc_id": "doc_091",
+    "title": "MAS 2013 annual report",
+    "source": "finqa",
+    "source_id": "MAS/2013",
+    "position": 91,
+    "added_at_scale": 100,
+    "words": 365
+  },
+  {
+    "doc_id": "doc_092",
+    "title": "UNP 2007 annual report",
+    "source": "finqa",
+    "source_id": "UNP/2007",
+    "position": 92,
+    "added_at_scale": 100,
+    "words": 3099
+  },
+  {
+    "doc_id": "doc_093",
+    "title": "DVN 2011 annual report",
+    "source": "finqa",
+    "source_id": "DVN/2011",
+    "position": 93,
+    "added_at_scale": 100,
+    "words": 1813
+  },
+  {
+    "doc_id": "doc_094",
+    "title": "EXPD 2018 annual report",
+    "source": "finqa",
+    "source_id": "EXPD/2018",
+    "position": 94,
+    "added_at_scale": 100,
+    "words": 229
+  },
+  {
+    "doc_id": "doc_095",
+    "title": "LLY 2008 annual report",
+    "source": "finqa",
+    "source_id": "LLY/2008",
+    "position": 95,
+    "added_at_scale": 100,
+    "words": 2440
+  },
+  {
+    "doc_id": "doc_096",
+    "title": "ADI 2009 annual report",
+    "source": "finqa",
+    "source_id": "ADI/2009",
+    "position": 96,
+    "added_at_scale": 100,
+    "words": 3035
+  },
+  {
+    "doc_id": "doc_097",
+    "title": "GPN 2008 annual report",
+    "source": "finqa",
+    "source_id": "GPN/2008",
+    "position": 97,
+    "added_at_scale": 100,
+    "words": 3349
+  },
+  {
+    "doc_id": "doc_098",
+    "title": "EW 2014 annual report",
+    "source": "finqa",
+    "source_id": "EW/2014",
+    "position": 98,
+    "added_at_scale": 100,
+    "words": 1973
+  },
+  {
+    "doc_id": "doc_099",
+    "title": "LMT 2013 annual report",
+    "source": "finqa",
+    "source_id": "LMT/2013",
+    "position": 99,
+    "added_at_scale": 100,
+    "words": 8553
+  },
+  {
+    "doc_id": "doc_100",
+    "title": "NKE 2009 annual report",
+    "source": "finqa",
+    "source_id": "NKE/2009",
+    "position": 100,
+    "added_at_scale": 100,
+    "words": 2252
+  }
+]

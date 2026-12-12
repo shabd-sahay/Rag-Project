@@ -1,0 +1,902 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "Lothair (novel)",
+    "source": "narrativeqa",
+    "source_id": "33d7b5c04cc6220def312952b53737f1173a5936",
+    "position": 1,
+    "added_at_scale": 20,
+    "words": 255
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "Boon (novel)",
+    "source": "narrativeqa",
+    "source_id": "4a796aac281a1ec7280c9cf1bbf199757ad8a6f1",
+    "position": 2,
+    "added_at_scale": 20,
+    "words": 497
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "Thuvia, Maid of Mars",
+    "source": "narrativeqa",
+    "source_id": "331adcaf22f837c92a3c9ec6cc28b5a5c9689373",
+    "position": 3,
+    "added_at_scale": 20,
+    "words": 411
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "Ruth (novel)",
+    "source": "narrativeqa",
+    "source_id": "e524c75271fe0e5c4b1fdbc3c2e297cdecf1b113",
+    "position": 4,
+    "added_at_scale": 20,
+    "words": 903
+  },
+  {
+    "doc_id": "doc_005",
+    "title": "The Playboy of the Western World",
+    "source": "narrativeqa",
+    "source_id": "3015bab88108b574f61356eaa21df5fb52f0c545",
+    "position": 5,
+    "added_at_scale": 20,
+    "words": 274
+  },
+  {
+    "doc_id": "doc_006",
+    "title": "Moll Flanders",
+    "source": "narrativeqa",
+    "source_id": "924b3fef8301b7c25f882fa5b6f8f27a8a906f48",
+    "position": 6,
+    "added_at_scale": 20,
+    "words": 970
+  },
+  {
+    "doc_id": "doc_007",
+    "title": "He Walked Around the Horses",
+    "source": "narrativeqa",
+    "source_id": "1288838955082c83ba4801ea8c7a0b0c157a3e3a",
+    "position": 7,
+    "added_at_scale": 20,
+    "words": 393
+  },
+  {
+    "doc_id": "doc_008",
+    "title": "Justice (play)",
+    "source": "narrativeqa",
+    "source_id": "87bf382f6852f12cd8342a47c813cd51bed992ad",
+    "position": 8,
+    "added_at_scale": 20,
+    "words": 546
+  },
+  {
+    "doc_id": "doc_009",
+    "title": "L'Œuvre",
+    "source": "narrativeqa",
+    "source_id": "56434e4849e679e4089c33a5f5bd3050e71c5ec1",
+    "position": 9,
+    "added_at_scale": 20,
+    "words": 596
+  },
+  {
+    "doc_id": "doc_010",
+    "title": "The Man Who Fell to Earth (novel)",
+    "source": "narrativeqa",
+    "source_id": "f70edecebfabbfaa65fb58ada2a6642453d217a9",
+    "position": 10,
+    "added_at_scale": 20,
+    "words": 482
+  },
+  {
+    "doc_id": "doc_011",
+    "title": "Romola",
+    "source": "narrativeqa",
+    "source_id": "0ac0e7c55534399855675cf41872ae6c5a8a32dd",
+    "position": 11,
+    "added_at_scale": 20,
+    "words": 867
+  },
+  {
+    "doc_id": "doc_012",
+    "title": "Tancred (novel)",
+    "source": "narrativeqa",
+    "source_id": "4ff62e050b4eba11e273a060f0e5b0080746ea79",
+    "position": 12,
+    "added_at_scale": 20,
+    "words": 208
+  },
+  {
+    "doc_id": "doc_013",
+    "title": "Rilla of Ingleside",
+    "source": "narrativeqa",
+    "source_id": "dd2f9e47986fa729eedcfeefed5fdd7128e173f2",
+    "position": 13,
+    "added_at_scale": 20,
+    "words": 985
+  },
+  {
+    "doc_id": "doc_014",
+    "title": "The Lady, or the Tiger?",
+    "source": "narrativeqa",
+    "source_id": "8127b75c8994e66d143f00e64ba75d5ee050ad15",
+    "position": 14,
+    "added_at_scale": 20,
+    "words": 332
+  },
+  {
+    "doc_id": "doc_015",
+    "title": "The Cossacks (novel)",
+    "source": "narrativeqa",
+    "source_id": "31783db2180c4e27c1e7f920ce9433111cc676b2",
+    "position": 15,
+    "added_at_scale": 20,
+    "words": 631
+  },
+  {
+    "doc_id": "doc_016",
+    "title": "Pellucidar (novel)",
+    "source": "narrativeqa",
+    "source_id": "350c0f8265c2d1183fd9a7e2a92c748998ac8775",
+    "position": 16,
+    "added_at_scale": 20,
+    "words": 267
+  },
+  {
+    "doc_id": "doc_017",
+    "title": "The Spoilers (Beach novel)",
+    "source": "narrativeqa",
+    "source_id": "0d0bc01441afbec48663e3b38827e1529a287765",
+    "position": 17,
+    "added_at_scale": 20,
+    "words": 277
+  },
+  {
+    "doc_id": "doc_018",
+    "title": "The Pilot and His Wife",
+    "source": "narrativeqa",
+    "source_id": "e034bde573f14b8bbbbfc19ea55bab96c9c2a2aa",
+    "position": 18,
+    "added_at_scale": 20,
+    "words": 231
+  },
+  {
+    "doc_id": "doc_019",
+    "title": "The Condition of the Working Class in England",
+    "source": "narrativeqa",
+    "source_id": "3c55bc1a4ea2c18df8939f9e849eef88150088dd",
+    "position": 19,
+    "added_at_scale": 20,
+    "words": 317
+  },
+  {
+    "doc_id": "doc_020",
+    "title": "Youth (Conrad short story)",
+    "source": "narrativeqa",
+    "source_id": "4a130666c65fb9435977c7b28ace9f922b224567",
+    "position": 20,
+    "added_at_scale": 20,
+    "words": 721
+  },
+  {
+    "doc_id": "doc_021",
+    "title": "The Time Traders",
+    "source": "narrativeqa",
+    "source_id": "9c05142dcf6d0705d4619800a741d7b337b21116",
+    "position": 21,
+    "added_at_scale": 30,
+    "words": 759
+  },
+  {
+    "doc_id": "doc_022",
+    "title": "Anne of Avonlea",
+    "source": "narrativeqa",
+    "source_id": "ae029461fcf47fb7c4e9e2574c7fb936ca29937b",
+    "position": 22,
+    "added_at_scale": 30,
+    "words": 492
+  },
+  {
+    "doc_id": "doc_023",
+    "title": "The Legend of Sleepy Hollow",
+    "source": "narrativeqa",
+    "source_id": "660773d96215d8a9c1dc486a0a9bfd2b0cd2e5b7",
+    "position": 23,
+    "added_at_scale": 30,
+    "words": 670
+  },
+  {
+    "doc_id": "doc_024",
+    "title": "Agricola (book)",
+    "source": "narrativeqa",
+    "source_id": "c5fbceeedd74bdb32ed744381e7edd65cfd17a8a",
+    "position": 24,
+    "added_at_scale": 30,
+    "words": 282
+  },
+  {
+    "doc_id": "doc_025",
+    "title": "Mary: A Fiction",
+    "source": "narrativeqa",
+    "source_id": "12ec522e344ec19702bc8bc74d85b4e5adf2d229",
+    "position": 25,
+    "added_at_scale": 30,
+    "words": 346
+  },
+  {
+    "doc_id": "doc_026",
+    "title": "Marianela (novel)",
+    "source": "narrativeqa",
+    "source_id": "17f2e2685467b6eebf01d2a643e31f53ea215e91",
+    "position": 26,
+    "added_at_scale": 30,
+    "words": 357
+  },
+  {
+    "doc_id": "doc_027",
+    "title": "The Call of the Wild",
+    "source": "narrativeqa",
+    "source_id": "1fa32a0798f79e13ca92ae84eda9ab3eb12c70a4",
+    "position": 27,
+    "added_at_scale": 30,
+    "words": 670
+  },
+  {
+    "doc_id": "doc_028",
+    "title": "Goblin Market",
+    "source": "narrativeqa",
+    "source_id": "a6dfeb4977cc8ba862878693664d326d7c6049e7",
+    "position": 28,
+    "added_at_scale": 30,
+    "words": 582
+  },
+  {
+    "doc_id": "doc_029",
+    "title": "Venus in Furs",
+    "source": "narrativeqa",
+    "source_id": "8e38d4f70e7ffb5429a5d6a519cdf8864330eca7",
+    "position": 29,
+    "added_at_scale": 30,
+    "words": 287
+  },
+  {
+    "doc_id": "doc_030",
+    "title": "The Cask of Amontillado",
+    "source": "narrativeqa",
+    "source_id": "a9a03a147849d65e6bcaf3cc74c3dd93d0ef88d4",
+    "position": 30,
+    "added_at_scale": 30,
+    "words": 542
+  },
+  {
+    "doc_id": "doc_031",
+    "title": "Siddhartha (novel)",
+    "source": "narrativeqa",
+    "source_id": "926198f64d64f2bf796feddd42a4aa1714ddf5b2",
+    "position": 31,
+    "added_at_scale": 40,
+    "words": 738
+  },
+  {
+    "doc_id": "doc_032",
+    "title": "The House on the Borderland",
+    "source": "narrativeqa",
+    "source_id": "0d306f911ca339bc6ef6f484b29d30a809b08356",
+    "position": 32,
+    "added_at_scale": 40,
+    "words": 687
+  },
+  {
+    "doc_id": "doc_033",
+    "title": "Innocent: Her Fancy and His Fact",
+    "source": "narrativeqa",
+    "source_id": "6cfe7052daf187b667538b2858849a84c1f6b049",
+    "position": 33,
+    "added_at_scale": 40,
+    "words": 295
+  },
+  {
+    "doc_id": "doc_034",
+    "title": "The Eagle Cliff",
+    "source": "narrativeqa",
+    "source_id": "9e20fe2641f5d1c02c834ee6263fd0a53711f4e4",
+    "position": 34,
+    "added_at_scale": 40,
+    "words": 491
+  },
+  {
+    "doc_id": "doc_035",
+    "title": "The Way of the World",
+    "source": "narrativeqa",
+    "source_id": "29b3a0b4e9bd807c59912ec69f4617e1fa5c6a3e",
+    "position": 35,
+    "added_at_scale": 40,
+    "words": 634
+  },
+  {
+    "doc_id": "doc_036",
+    "title": "The New Paul and Virginia",
+    "source": "narrativeqa",
+    "source_id": "6d3020e7252fb731314bad3522cd416af124a3f0",
+    "position": 36,
+    "added_at_scale": 40,
+    "words": 694
+  },
+  {
+    "doc_id": "doc_037",
+    "title": "Desperate Remedies",
+    "source": "narrativeqa",
+    "source_id": "22d1af3e29dc599ec0634fe860359027adea6944",
+    "position": 37,
+    "added_at_scale": 40,
+    "words": 241
+  },
+  {
+    "doc_id": "doc_038",
+    "title": "Mule Bone",
+    "source": "narrativeqa",
+    "source_id": "c49589b75550f66772acbdb86b26b1fd38a3249e",
+    "position": 38,
+    "added_at_scale": 40,
+    "words": 280
+  },
+  {
+    "doc_id": "doc_039",
+    "title": "The Shewing-Up of Blanco Posnet",
+    "source": "narrativeqa",
+    "source_id": "9bb9407d60ce0a2e7b57defe538f8578ea79493b",
+    "position": 39,
+    "added_at_scale": 40,
+    "words": 472
+  },
+  {
+    "doc_id": "doc_040",
+    "title": "Bliss (short story)",
+    "source": "narrativeqa",
+    "source_id": "f6fbb458ad9ae228f23e0903109646020e249761",
+    "position": 40,
+    "added_at_scale": 40,
+    "words": 327
+  },
+  {
+    "doc_id": "doc_041",
+    "title": "The Kreutzer Sonata",
+    "source": "narrativeqa",
+    "source_id": "f94253b4b5f8cfb2afea5f0b9d6bb87de266d11c",
+    "position": 41,
+    "added_at_scale": 50,
+    "words": 316
+  },
+  {
+    "doc_id": "doc_042",
+    "title": "The Sorrows of Satan",
+    "source": "narrativeqa",
+    "source_id": "56dedbff4098a09264f2032bf4242a7196fa0862",
+    "position": 42,
+    "added_at_scale": 50,
+    "words": 263
+  },
+  {
+    "doc_id": "doc_043",
+    "title": "The Revenge of Bussy D'Ambois",
+    "source": "narrativeqa",
+    "source_id": "a7dda57366f6c9e627b4cbd97b89e3645551d258",
+    "position": 43,
+    "added_at_scale": 50,
+    "words": 228
+  },
+  {
+    "doc_id": "doc_044",
+    "title": "Crito",
+    "source": "narrativeqa",
+    "source_id": "8ec2acc82d024a645fe81f51270d6dbba8b7981e",
+    "position": 44,
+    "added_at_scale": 50,
+    "words": 489
+  },
+  {
+    "doc_id": "doc_045",
+    "title": "Search the Sky",
+    "source": "narrativeqa",
+    "source_id": "bf445b279454ae52287f19febc74f258f34c9134",
+    "position": 45,
+    "added_at_scale": 50,
+    "words": 299
+  },
+  {
+    "doc_id": "doc_046",
+    "title": "Jack the Giant Killer",
+    "source": "narrativeqa",
+    "source_id": "fc7187dffd2fe9018b288b0d81c5e049ce0ad716",
+    "position": 46,
+    "added_at_scale": 50,
+    "words": 507
+  },
+  {
+    "doc_id": "doc_047",
+    "title": "Seventeen (Tarkington novel)",
+    "source": "narrativeqa",
+    "source_id": "3e8a859d3d95727497e613f958b06efcc34e839c",
+    "position": 47,
+    "added_at_scale": 50,
+    "words": 279
+  },
+  {
+    "doc_id": "doc_048",
+    "title": "The Research Magnificent",
+    "source": "narrativeqa",
+    "source_id": "16380f54b88ffa64ca4cd82d3dc5481e78ad5118",
+    "position": 48,
+    "added_at_scale": 50,
+    "words": 270
+  },
+  {
+    "doc_id": "doc_049",
+    "title": "The Wheels of Chance",
+    "source": "narrativeqa",
+    "source_id": "2f04b37c2a4ebe847ffe5927168dad8d3102acaf",
+    "position": 49,
+    "added_at_scale": 50,
+    "words": 702
+  },
+  {
+    "doc_id": "doc_050",
+    "title": "The Duke's Children",
+    "source": "narrativeqa",
+    "source_id": "8b5a5e185f5a7d9f240a38d396205831967418ff",
+    "position": 50,
+    "added_at_scale": 50,
+    "words": 298
+  },
+  {
+    "doc_id": "doc_051",
+    "title": "The Witch of Atlas",
+    "source": "narrativeqa",
+    "source_id": "a21137785e9a0e86d9cefd3fda385199fd9da232",
+    "position": 51,
+    "added_at_scale": 60,
+    "words": 597
+  },
+  {
+    "doc_id": "doc_052",
+    "title": "The Hour of the Dragon",
+    "source": "narrativeqa",
+    "source_id": "18a67c48f4afdee5d95afd681e6e1787471b5f30",
+    "position": 52,
+    "added_at_scale": 60,
+    "words": 278
+  },
+  {
+    "doc_id": "doc_053",
+    "title": "Overruled (play)",
+    "source": "narrativeqa",
+    "source_id": "fcc49197e2d0dafd6d09384f4f527969cd409a30",
+    "position": 53,
+    "added_at_scale": 60,
+    "words": 281
+  },
+  {
+    "doc_id": "doc_054",
+    "title": "Barchester Towers",
+    "source": "narrativeqa",
+    "source_id": "a1ddafa4cb19dd13dd41e6c10d81839dcce36ec7",
+    "position": 54,
+    "added_at_scale": 60,
+    "words": 610
+  },
+  {
+    "doc_id": "doc_055",
+    "title": "Lisbeth Longfrock",
+    "source": "narrativeqa",
+    "source_id": "019a9611dd8e1b822bd0a58f075cc4a30bdd0797",
+    "position": 55,
+    "added_at_scale": 60,
+    "words": 204
+  },
+  {
+    "doc_id": "doc_056",
+    "title": "Savrola",
+    "source": "narrativeqa",
+    "source_id": "3f596a5be9de38b6f63b6c4b92021fe78d403e80",
+    "position": 56,
+    "added_at_scale": 60,
+    "words": 437
+  },
+  {
+    "doc_id": "doc_057",
+    "title": "The Great Stone Face (Hawthorne)",
+    "source": "narrativeqa",
+    "source_id": "e3f3a84e789ac0600c47997785bdc710cc3a0445",
+    "position": 57,
+    "added_at_scale": 60,
+    "words": 590
+  },
+  {
+    "doc_id": "doc_058",
+    "title": "Border, Breed nor Birth",
+    "source": "narrativeqa",
+    "source_id": "7ee7a5656b920c8b6e33cc3f970afa9501782393",
+    "position": 58,
+    "added_at_scale": 60,
+    "words": 740
+  },
+  {
+    "doc_id": "doc_059",
+    "title": "The Rivals",
+    "source": "narrativeqa",
+    "source_id": "b61541153e7d52f0238fb8014efbad42728143fa",
+    "position": 59,
+    "added_at_scale": 60,
+    "words": 655
+  },
+  {
+    "doc_id": "doc_060",
+    "title": "Beyond the Black River",
+    "source": "narrativeqa",
+    "source_id": "11c498b404bec5dee6cbf41e54a8b682851fb934",
+    "position": 60,
+    "added_at_scale": 60,
+    "words": 639
+  },
+  {
+    "doc_id": "doc_061",
+    "title": "Felix Holt, the Radical",
+    "source": "narrativeqa",
+    "source_id": "ced259f88228bea5f1d29e0bc784c28ad8b8c4cb",
+    "position": 61,
+    "added_at_scale": 70,
+    "words": 853
+  },
+  {
+    "doc_id": "doc_062",
+    "title": "Rebecca of Sunnybrook Farm",
+    "source": "narrativeqa",
+    "source_id": "e5514678c3a6ac0dad17b96993ea231da4fecd0a",
+    "position": 62,
+    "added_at_scale": 70,
+    "words": 553
+  },
+  {
+    "doc_id": "doc_063",
+    "title": "The Defenders (short story)",
+    "source": "narrativeqa",
+    "source_id": "58b09dbe61c50f921f8d5d4b8c28183a920bf160",
+    "position": 63,
+    "added_at_scale": 70,
+    "words": 403
+  },
+  {
+    "doc_id": "doc_064",
+    "title": "Tarzan and the Jewels of Opar",
+    "source": "narrativeqa",
+    "source_id": "4d9f09db509c6ee9f523b2499ed019af1d762c21",
+    "position": 64,
+    "added_at_scale": 70,
+    "words": 258
+  },
+  {
+    "doc_id": "doc_065",
+    "title": "The Great Shadow",
+    "source": "narrativeqa",
+    "source_id": "fcc0308422461028f07592872b425bc34b50b6e6",
+    "position": 65,
+    "added_at_scale": 70,
+    "words": 478
+  },
+  {
+    "doc_id": "doc_066",
+    "title": "A Voyage to Arcturus",
+    "source": "narrativeqa",
+    "source_id": "014de1a8802c05ff64efa047e9290fb7fccea2b4",
+    "position": 66,
+    "added_at_scale": 70,
+    "words": 209
+  },
+  {
+    "doc_id": "doc_067",
+    "title": "A Sentimental Journey Through France and Italy",
+    "source": "narrativeqa",
+    "source_id": "14fc0de61e9e8044764da1fb9f647d8ceb60e561",
+    "position": 67,
+    "added_at_scale": 70,
+    "words": 394
+  },
+  {
+    "doc_id": "doc_068",
+    "title": "The Magnificent Ambersons",
+    "source": "narrativeqa",
+    "source_id": "c3fe35b1c129aa367e223e6cb1cecaba20a26a37",
+    "position": 68,
+    "added_at_scale": 70,
+    "words": 250
+  },
+  {
+    "doc_id": "doc_069",
+    "title": "Rose in Bloom",
+    "source": "narrativeqa",
+    "source_id": "c216e79f13e6c141b9d83b732e1ca5936d96ee9f",
+    "position": 69,
+    "added_at_scale": 70,
+    "words": 748
+  },
+  {
+    "doc_id": "doc_070",
+    "title": "Anne of the Island",
+    "source": "narrativeqa",
+    "source_id": "542feab28f7513bfe3ec33b941584fa765ca6b8e",
+    "position": 70,
+    "added_at_scale": 70,
+    "words": 471
+  },
+  {
+    "doc_id": "doc_071",
+    "title": "Orlando Furioso",
+    "source": "narrativeqa",
+    "source_id": "b7ea3185c6be5ea8d603fe5c4c54268c8b42605a",
+    "position": 71,
+    "added_at_scale": 80,
+    "words": 415
+  },
+  {
+    "doc_id": "doc_072",
+    "title": "The Inca of Perusalem",
+    "source": "narrativeqa",
+    "source_id": "edb92e9d9fe05242da8ead459d53853c8815716b",
+    "position": 72,
+    "added_at_scale": 80,
+    "words": 382
+  },
+  {
+    "doc_id": "doc_073",
+    "title": "The Princess and the Goblin",
+    "source": "narrativeqa",
+    "source_id": "c6bf28c8adbc7b8fb371bc7cb38d1be353597147",
+    "position": 73,
+    "added_at_scale": 80,
+    "words": 513
+  },
+  {
+    "doc_id": "doc_074",
+    "title": "The American Senator",
+    "source": "narrativeqa",
+    "source_id": "206ee38a1991579ed174f236490a9064e573a878",
+    "position": 74,
+    "added_at_scale": 80,
+    "words": 525
+  },
+  {
+    "doc_id": "doc_075",
+    "title": "Coming Attraction",
+    "source": "narrativeqa",
+    "source_id": "57cc5523770d264c141abd6a01f7acdaf080c633",
+    "position": 75,
+    "added_at_scale": 80,
+    "words": 322
+  },
+  {
+    "doc_id": "doc_076",
+    "title": "Immensee (novella)",
+    "source": "narrativeqa",
+    "source_id": "cee9ed60009c325382f35d5c81a5c22ab3cf9200",
+    "position": 76,
+    "added_at_scale": 80,
+    "words": 725
+  },
+  {
+    "doc_id": "doc_077",
+    "title": "The Firm of Girdlestone",
+    "source": "narrativeqa",
+    "source_id": "f69d861b4aed53f6bd9069c588a641929c840ae5",
+    "position": 77,
+    "added_at_scale": 80,
+    "words": 543
+  },
+  {
+    "doc_id": "doc_078",
+    "title": "Riders to the Sea",
+    "source": "narrativeqa",
+    "source_id": "b2091fab7149af1b52bdd0a2bc28e60a2092a16a",
+    "position": 78,
+    "added_at_scale": 80,
+    "words": 313
+  },
+  {
+    "doc_id": "doc_079",
+    "title": "This Side of Paradise",
+    "source": "narrativeqa",
+    "source_id": "daa54dd9f8daecd7bcc6f01f3b360a272d5d97a4",
+    "position": 79,
+    "added_at_scale": 80,
+    "words": 236
+  },
+  {
+    "doc_id": "doc_080",
+    "title": "An Ideal Husband",
+    "source": "narrativeqa",
+    "source_id": "ed524405685e79384ca61daa883a2c0da21cfc9c",
+    "position": 80,
+    "added_at_scale": 80,
+    "words": 903
+  },
+  {
+    "doc_id": "doc_081",
+    "title": "Degeneration (Nordau)",
+    "source": "narrativeqa",
+    "source_id": "5e34e97ac8ff6cfb0f6e6e2ddcb4c23e55ea1c78",
+    "position": 81,
+    "added_at_scale": 90,
+    "words": 432
+  },
+  {
+    "doc_id": "doc_082",
+    "title": "Huntingtower (novel)",
+    "source": "narrativeqa",
+    "source_id": "6a871d6f5f4bd27168a57272d80b6eaff5a8329a",
+    "position": 82,
+    "added_at_scale": 90,
+    "words": 621
+  },
+  {
+    "doc_id": "doc_083",
+    "title": "Père Goriot",
+    "source": "narrativeqa",
+    "source_id": "e62ba8eff570a51d9e5dd256e45012d4d83bfd5f",
+    "position": 83,
+    "added_at_scale": 90,
+    "words": 411
+  },
+  {
+    "doc_id": "doc_084",
+    "title": "The Variable Man",
+    "source": "narrativeqa",
+    "source_id": "9562ea781e95c048df96f528a2a8272721cde3a7",
+    "position": 84,
+    "added_at_scale": 90,
+    "words": 589
+  },
+  {
+    "doc_id": "doc_085",
+    "title": "Comrades: A Story of Social Adventure in California",
+    "source": "narrativeqa",
+    "source_id": "6e7da219c69bf781134fac6c34fb3a8470d2b0d2",
+    "position": 85,
+    "added_at_scale": 90,
+    "words": 261
+  },
+  {
+    "doc_id": "doc_086",
+    "title": "The Gambler (novel)",
+    "source": "narrativeqa",
+    "source_id": "ff66a9853a184196f556d5cf226e18fddef6be1c",
+    "position": 86,
+    "added_at_scale": 90,
+    "words": 933
+  },
+  {
+    "doc_id": "doc_087",
+    "title": "A Crystal Age",
+    "source": "narrativeqa",
+    "source_id": "c3ad97ba978bd2f56484be04acb706a6a42d8e00",
+    "position": 87,
+    "added_at_scale": 90,
+    "words": 768
+  },
+  {
+    "doc_id": "doc_088",
+    "title": "Out of Time's Abyss",
+    "source": "narrativeqa",
+    "source_id": "0e9c46e2aaab8f794dd9e636ee6e88f301a2ef78",
+    "position": 88,
+    "added_at_scale": 90,
+    "words": 394
+  },
+  {
+    "doc_id": "doc_089",
+    "title": "The Spanish Curate",
+    "source": "narrativeqa",
+    "source_id": "bff116935a9696fc3351f49dd8a45a1ad9986458",
+    "position": 89,
+    "added_at_scale": 90,
+    "words": 583
+  },
+  {
+    "doc_id": "doc_090",
+    "title": "Self-Control (novel)",
+    "source": "narrativeqa",
+    "source_id": "a2cb171c562fce09b6f2473dc65f121cce677b7f",
+    "position": 90,
+    "added_at_scale": 90,
+    "words": 394
+  },
+  {
+    "doc_id": "doc_091",
+    "title": "La Faute de l'Abbé Mouret",
+    "source": "narrativeqa",
+    "source_id": "3c9d16f6b7dc853083ec5820b989205ab9943fca",
+    "position": 91,
+    "added_at_scale": 100,
+    "words": 323
+  },
+  {
+    "doc_id": "doc_092",
+    "title": "The Kempton-Wace Letters",
+    "source": "narrativeqa",
+    "source_id": "06b1c16f9343dfe145570e28e0fe81ddc66cf1ea",
+    "position": 92,
+    "added_at_scale": 100,
+    "words": 439
+  },
+  {
+    "doc_id": "doc_093",
+    "title": "Agatha Christie",
+    "source": "narrativeqa",
+    "source_id": "39c4fffc8734283d7bd491285d24b55a110c71ba",
+    "position": 93,
+    "added_at_scale": 100,
+    "words": 627
+  },
+  {
+    "doc_id": "doc_094",
+    "title": "The Mystery of a Hansom Cab",
+    "source": "narrativeqa",
+    "source_id": "6b92f0057a67fe3d24cce544969e5e17fec0b45c",
+    "position": 94,
+    "added_at_scale": 100,
+    "words": 211
+  },
+  {
+    "doc_id": "doc_095",
+    "title": "Peter Pan in Kensington Gardens",
+    "source": "narrativeqa",
+    "source_id": "db50738d7cae3992d86212a129d743ba0838e65b",
+    "position": 95,
+    "added_at_scale": 100,
+    "words": 480
+  },
+  {
+    "doc_id": "doc_096",
+    "title": "Voodoo Planet",
+    "source": "narrativeqa",
+    "source_id": "95e9be5fab8ef29c6135cffb2e335d03135458ea",
+    "position": 96,
+    "added_at_scale": 100,
+    "words": 280
+  },
+  {
+    "doc_id": "doc_097",
+    "title": "Pentamerone",
+    "source": "narrativeqa",
+    "source_id": "7624f5ec68a86da9bc7120192f863e824c675925",
+    "position": 97,
+    "added_at_scale": 100,
+    "words": 608
+  },
+  {
+    "doc_id": "doc_098",
+    "title": "The Woggle-Bug Book",
+    "source": "narrativeqa",
+    "source_id": "a3178b2869767f5cccaa1cad82b439132abaebbf",
+    "position": 98,
+    "added_at_scale": 100,
+    "words": 305
+  },
+  {
+    "doc_id": "doc_099",
+    "title": "The Metal Monster",
+    "source": "narrativeqa",
+    "source_id": "39f84e28b86e98049044ff10d8988d66204d8e21",
+    "position": 99,
+    "added_at_scale": 100,
+    "words": 240
+  },
+  {
+    "doc_id": "doc_100",
+    "title": "Le Bal de Sceaux",
+    "source": "narrativeqa",
+    "source_id": "2584ef223f762658333799d37f593530f02ada28",
+    "position": 100,
+    "added_at_scale": 100,
+    "words": 211
+  }
+]

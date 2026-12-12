@@ -1,0 +1,502 @@
+[
+  {
+    "qid": "corpus1_q0001",
+    "doc_id": "doc_001",
+    "question": "About the paper \"Contextual Recurrent Units for Cloze-style Reading Comprehension\": What datasets are used for testing sentiment classification and reading comprehension?"
+  },
+  {
+    "qid": "corpus1_q0004",
+    "doc_id": "doc_002",
+    "question": "About the paper \"Neural Cross-Lingual Relation Extraction Based on Bilingual Word Embedding Mapping\": How big are the datasets?"
+  },
+  {
+    "qid": "corpus1_q0007",
+    "doc_id": "doc_003",
+    "question": "About the paper \"A Novel ILP Framework for Summarizing Content with High Lexical Variety\": What do they constrain using integer linear programming?"
+  },
+  {
+    "qid": "corpus1_q0010",
+    "doc_id": "doc_004",
+    "question": "About the paper \"Fine-Grained Named Entity Recognition using ELMo and Wikidata\": What results do they achieve using their proposed approach?"
+  },
+  {
+    "qid": "corpus1_q0013",
+    "doc_id": "doc_005",
+    "question": "About the paper \"To Tune or Not To Tune? How About the Best of Both Worlds?\": what models did they compare with?"
+  },
+  {
+    "qid": "corpus1_q0016",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Reducing Gender Bias in Abusive Language Detection\": Which of the three bias mitigation methods is most effective?"
+  },
+  {
+    "qid": "corpus1_q0019",
+    "doc_id": "doc_007",
+    "question": "About the paper \"Feature-Dependent Confusion Matrices for Low-Resource NER Labeling with Noisy Labels\": What is baseline used?"
+  },
+  {
+    "qid": "corpus1_q0022",
+    "doc_id": "doc_008",
+    "question": "About the paper \"Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\": What kind of inference model do they build to estimate socioeconomic status?"
+  },
+  {
+    "qid": "corpus1_q0025",
+    "doc_id": "doc_009",
+    "question": "About the paper \"SocialNLP EmotionX 2019 Challenge Overview: Predicting Emotions in Spoken Dialogues and Chats\": What model was used by the top team?"
+  },
+  {
+    "qid": "corpus1_q0028",
+    "doc_id": "doc_010",
+    "question": "About the paper \"Unsupervised Question Decomposition for Question Answering\": What is the strong baseline that this work outperforms?"
+  },
+  {
+    "qid": "corpus1_q0031",
+    "doc_id": "doc_011",
+    "question": "About the paper \"Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification\": Do they report the annotation agreement?"
+  },
+  {
+    "qid": "corpus1_q0034",
+    "doc_id": "doc_012",
+    "question": "About the paper \"Sentiment Analysis of Code-Mixed Indian Languages: An Overview of SAIL_Code-Mixed Shared Task @ICON-2017\": what metrics did they use for evaluation?"
+  },
+  {
+    "qid": "corpus1_q0037",
+    "doc_id": "doc_013",
+    "question": "About the paper \"A Focus on Neural Machine Translation for African Languages\": What datasets did they use?"
+  },
+  {
+    "qid": "corpus1_q0040",
+    "doc_id": "doc_014",
+    "question": "About the paper \"Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets\": Which sentiment class is the most accurately predicted by ELS systems?"
+  },
+  {
+    "qid": "corpus1_q0043",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Different Absorption from the Same Sharing: Sifted Multi-task Learning for Fake News Detection\": Do they report results only on English data?"
+  },
+  {
+    "qid": "corpus1_q0046",
+    "doc_id": "doc_016",
+    "question": "About the paper \"Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder\": by how much did their system outperform previous tasks?"
+  },
+  {
+    "qid": "corpus1_q0049",
+    "doc_id": "doc_017",
+    "question": "About the paper \"A Hierarchical Model for Data-to-Text Generation\": Which qualitative metric are used for evaluation?"
+  },
+  {
+    "qid": "corpus1_q0052",
+    "doc_id": "doc_018",
+    "question": "About the paper \"TLT-school: a Corpus of Non Native Children Speech\": How is the proficiency score calculated?"
+  },
+  {
+    "qid": "corpus1_q0055",
+    "doc_id": "doc_019",
+    "question": "About the paper \"A Lost Croatian Cybernetic Machine Translation Program\": How does this research compare to research going on in the US and USSR at this time?"
+  },
+  {
+    "qid": "corpus1_q0058",
+    "doc_id": "doc_020",
+    "question": "About the paper \"Event Outcome Prediction using Sentiment Analysis and Crowd Wisdom in Microblog Feeds\": How do you establish the ground truth of who won a debate?"
+  },
+  {
+    "qid": "corpus1_q0061",
+    "doc_id": "doc_021",
+    "question": "About the paper \"Semantic Web for Machine Translation: Challenges and Directions\": What are the challenges associated with the use of Semantic Web technologies in Machine Translation?"
+  },
+  {
+    "qid": "corpus1_q0064",
+    "doc_id": "doc_022",
+    "question": "About the paper \"How Language-Neutral is Multilingual BERT?\": How they show that mBERT representations can be split into a language-specific component and a language-neutral component?"
+  },
+  {
+    "qid": "corpus1_q0067",
+    "doc_id": "doc_023",
+    "question": "About the paper \"A Deep Learning Architecture for De-identification of Patient Notes: Implementation and Evaluation\": Which two datasets is the system tested on?"
+  },
+  {
+    "qid": "corpus1_q0070",
+    "doc_id": "doc_024",
+    "question": "About the paper \"Text Summarization using Abstract Meaning Representation\": Which other methods do they compare with?"
+  },
+  {
+    "qid": "corpus1_q0073",
+    "doc_id": "doc_025",
+    "question": "About the paper \"Automatic Judgment Prediction via Legal Reading Comprehension\": what are the state-of-the-art models?"
+  },
+  {
+    "qid": "corpus1_q0076",
+    "doc_id": "doc_026",
+    "question": "About the paper \"A Study on Neural Network Language Modeling\": What is the caching mechanism?"
+  },
+  {
+    "qid": "corpus1_q0079",
+    "doc_id": "doc_027",
+    "question": "About the paper \"Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group\": Do they report results only on English data?"
+  },
+  {
+    "qid": "corpus1_q0082",
+    "doc_id": "doc_028",
+    "question": "About the paper \"Question Answering on Freebase via Relation Extraction and Textual Evidence\": What additional evidence they use?"
+  },
+  {
+    "qid": "corpus1_q0085",
+    "doc_id": "doc_029",
+    "question": "About the paper \"Clotho: An Audio Captioning Dataset\": What domain do the audio samples fall under?"
+  },
+  {
+    "qid": "corpus1_q0088",
+    "doc_id": "doc_030",
+    "question": "About the paper \"Humor Detection: A Transformer Gets the Last Laugh\": How they evaluate if joke is humorous or not?"
+  },
+  {
+    "qid": "corpus1_q0091",
+    "doc_id": "doc_031",
+    "question": "About the paper \"e-SNLI-VE-2.0: Corrected Visual-Textual Entailment with Natural Language Explanations\": How much is performance difference of existing model between original and corrected corpus?"
+  },
+  {
+    "qid": "corpus1_q0094",
+    "doc_id": "doc_032",
+    "question": "About the paper \"\"Wait, I'm Still Talking!\"Predicting the Dialogue Interaction Behavior Using Imagine-Then-Arbitrate Model\": What evaluation metrics did they use?"
+  },
+  {
+    "qid": "corpus1_q0097",
+    "doc_id": "doc_033",
+    "question": "About the paper \"Transformer Transducer: A Streamable Speech Recognition Model with Transformer Encoders and RNN-T Loss\": How big is LibriSpeech dataset?"
+  },
+  {
+    "qid": "corpus1_q0100",
+    "doc_id": "doc_034",
+    "question": "About the paper \"A Neural Approach to Discourse Relation Signal Detection\": How is the delta-softmax calculated?"
+  },
+  {
+    "qid": "corpus1_q0103",
+    "doc_id": "doc_035",
+    "question": "About the paper \"Harnessing Cognitive Features for Sarcasm Detection\": What cognitive features are used?"
+  },
+  {
+    "qid": "corpus1_q0106",
+    "doc_id": "doc_036",
+    "question": "About the paper \"A multi-layer approach to disinformation detection on Twitter\": How is the political bias of different sources included in the model?"
+  },
+  {
+    "qid": "corpus1_q0109",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Detecting Online Hate Speech Using Context Aware Models\": What context do they use?"
+  },
+  {
+    "qid": "corpus1_q0112",
+    "doc_id": "doc_038",
+    "question": "About the paper \"Characterizing Political Fake News in Twitter by its Meta-Data\": What are the characteristics of the accounts that spread fake news?"
+  },
+  {
+    "qid": "corpus1_q0115",
+    "doc_id": "doc_039",
+    "question": "About the paper \"A Multi-level Neural Network for Implicit Causality Detection in Web Texts\": What was previous state-of-the-art approach?"
+  },
+  {
+    "qid": "corpus1_q0118",
+    "doc_id": "doc_040",
+    "question": "About the paper \"A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks\": Which benchmark datasets are used?"
+  },
+  {
+    "qid": "corpus1_q0121",
+    "doc_id": "doc_041",
+    "question": "About the paper \"Comparative Studies of Detecting Abusive Language on Twitter\": What additional features and context are proposed?"
+  },
+  {
+    "qid": "corpus1_q0124",
+    "doc_id": "doc_042",
+    "question": "About the paper \"Collecting Indicators of Compromise from Unstructured Text of Cybersecurity Articles using Neural-Based Sequence Labelling\": Where are the cybersecurity articles used in the model sourced from?"
+  },
+  {
+    "qid": "corpus1_q0127",
+    "doc_id": "doc_043",
+    "question": "About the paper \"Correcting Length Bias in Neural Machine Translation\": Why does wider beam search hurt NMT?"
+  },
+  {
+    "qid": "corpus1_q0130",
+    "doc_id": "doc_044",
+    "question": "About the paper \"TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective\": What profile features are used?"
+  },
+  {
+    "qid": "corpus1_q0133",
+    "doc_id": "doc_045",
+    "question": "About the paper \"Combating Adversarial Misspellings with Robust Word Recognition\": What is a semicharacter architecture?"
+  },
+  {
+    "qid": "corpus1_q0136",
+    "doc_id": "doc_046",
+    "question": "About the paper \"Sentiment Analysis of Twitter Data for Predicting Stock Market Movements\": What is the dimension of the embeddings?"
+  },
+  {
+    "qid": "corpus1_q0139",
+    "doc_id": "doc_047",
+    "question": "About the paper \"From English To Foreign Languages: Transferring Pre-trained Language Models\": How is the model transferred to other languages?"
+  },
+  {
+    "qid": "corpus1_q0142",
+    "doc_id": "doc_048",
+    "question": "About the paper \"\"What is Relevant in a Text Document?\": An Interpretable Machine Learning Approach\": Does the LRP method work in settings that contextualize the words with respect to one another?"
+  },
+  {
+    "qid": "corpus1_q0145",
+    "doc_id": "doc_049",
+    "question": "About the paper \"Conversational Intent Understanding for Passengers in Autonomous Vehicles\": What intents does the paper explore?"
+  },
+  {
+    "qid": "corpus1_q0148",
+    "doc_id": "doc_050",
+    "question": "About the paper \"Arabic Offensive Language on Twitter: Analysis and Experiments\": How many annotators tagged each tweet?"
+  },
+  {
+    "qid": "corpus1_q0151",
+    "doc_id": "doc_051",
+    "question": "About the paper \"A Benchmark Dataset for Learning to Intervene in Online Hate Speech\": What models are used to generate responses?"
+  },
+  {
+    "qid": "corpus1_q0154",
+    "doc_id": "doc_052",
+    "question": "About the paper \"Going Beneath the Surface: Evaluating Image Captioning for Grammaticality, Truthfulness and Diversity\": Are the images from a specific domain?"
+  },
+  {
+    "qid": "corpus1_q0157",
+    "doc_id": "doc_053",
+    "question": "About the paper \"A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\": where does their data come from?"
+  },
+  {
+    "qid": "corpus1_q0160",
+    "doc_id": "doc_054",
+    "question": "About the paper \"Contextualize, Show and Tell: A Neural Visual Storyteller\": What model is used to encode the images?"
+  },
+  {
+    "qid": "corpus1_q0163",
+    "doc_id": "doc_055",
+    "question": "About the paper \"Language Technology Programme for Icelandic 2019-2023\": What private companies are members of consortium?"
+  },
+  {
+    "qid": "corpus1_q0166",
+    "doc_id": "doc_056",
+    "question": "About the paper \"Continuous multilinguality with language vectors\": Which neural language model architecture do they use?"
+  },
+  {
+    "qid": "corpus1_q0169",
+    "doc_id": "doc_057",
+    "question": "About the paper \"Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation\": How does counterfactual data augmentation aim to tackle bias?"
+  },
+  {
+    "qid": "corpus1_q0172",
+    "doc_id": "doc_058",
+    "question": "About the paper \"CrossWOZ: A Large-Scale Chinese Cross-Domain Task-Oriented Dialogue Dataset\": What are the benchmark models?"
+  },
+  {
+    "qid": "corpus1_q0175",
+    "doc_id": "doc_059",
+    "question": "About the paper \"Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns\": How confident is the conclusion about Shakespeare vs Flectcher?"
+  },
+  {
+    "qid": "corpus1_q0178",
+    "doc_id": "doc_060",
+    "question": "About the paper \"ViGGO: A Video Game Corpus for Data-To-Text Generation in Open-Domain Conversation\": Is the origin of the dialogues in corpus some video game and what game is that?"
+  },
+  {
+    "qid": "corpus1_q0181",
+    "doc_id": "doc_061",
+    "question": "About the paper \"KeyVec: Key-semantics Preserving Document Representations\": what empirical evaluations performed?"
+  },
+  {
+    "qid": "corpus1_q0184",
+    "doc_id": "doc_062",
+    "question": "About the paper \"What Does My QA Model Know? Devising Controlled Probes using Expert Knowledge\": How do they control for annotation artificats?"
+  },
+  {
+    "qid": "corpus1_q0187",
+    "doc_id": "doc_063",
+    "question": "About the paper \"An Investigation into the Effectiveness of Enhancement in ASR Training and Test for Chime-5 Dinner Party Transcription\": What was previous single-system state of the art result on the CHiME-5 data?"
+  },
+  {
+    "qid": "corpus1_q0190",
+    "doc_id": "doc_064",
+    "question": "About the paper \"Modeling Multi-Action Policy for Task-Oriented Dialogues\": What is specific to gCAS cell?"
+  },
+  {
+    "qid": "corpus1_q0193",
+    "doc_id": "doc_065",
+    "question": "About the paper \"Finding Street Gang Members on Twitter\": What are the differences in the use of YouTube links between gang member and the rest of the Twitter population?"
+  },
+  {
+    "qid": "corpus1_q0196",
+    "doc_id": "doc_066",
+    "question": "About the paper \"Discriminating between similar languages in Twitter using label propagation\": How are labels propagated using this approach?"
+  },
+  {
+    "qid": "corpus1_q0199",
+    "doc_id": "doc_067",
+    "question": "About the paper \"Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\": what does their dataset contain?"
+  },
+  {
+    "qid": "corpus1_q0202",
+    "doc_id": "doc_068",
+    "question": "About the paper \"Reinforcing an Image Caption Generator Using Off-Line Human Feedback\": What image caption datasets were used in this work?"
+  },
+  {
+    "qid": "corpus1_q0205",
+    "doc_id": "doc_069",
+    "question": "About the paper \"Procedural Reasoning Networks for Understanding Multimodal Procedures\": What multimodality is available in the dataset?"
+  },
+  {
+    "qid": "corpus1_q0208",
+    "doc_id": "doc_070",
+    "question": "About the paper \"An Annotation Scheme of A Large-scale Multi-party Dialogues Dataset for Discourse Parsing and Machine Comprehension\": Is annotation done manually?"
+  },
+  {
+    "qid": "corpus1_q0211",
+    "doc_id": "doc_071",
+    "question": "About the paper \"How to Do Simultaneous Translation Better with Consecutive Neural Machine Translation?\": Which languages do they experiment on?"
+  },
+  {
+    "qid": "corpus1_q0214",
+    "doc_id": "doc_072",
+    "question": "About the paper \"A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts\": What is English mixed with in the TRAC dataset?"
+  },
+  {
+    "qid": "corpus1_q0217",
+    "doc_id": "doc_073",
+    "question": "About the paper \"Learning Distributed Representations of Sentences from Unlabelled Data\": Which data sources do they use?"
+  },
+  {
+    "qid": "corpus1_q0220",
+    "doc_id": "doc_074",
+    "question": "About the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": What methods are used to build two other Viatnamese datsets?"
+  },
+  {
+    "qid": "corpus1_q0223",
+    "doc_id": "doc_075",
+    "question": "About the paper \"Torch-Struct: Deep Structured Prediction Library\": Is this library implemented into Torch or is framework agnostic?"
+  },
+  {
+    "qid": "corpus1_q0226",
+    "doc_id": "doc_076",
+    "question": "About the paper \"Towards Multimodal Emotion Recognition in German Speech Events in Cars using Transfer Learning\": Does the paper evaluate any adjustment to improve the predicion accuracy of face and audio features?"
+  },
+  {
+    "qid": "corpus1_q0229",
+    "doc_id": "doc_077",
+    "question": "About the paper \"Learning to Rank Scientific Documents from the Crowd\": what is the size of this built corpus?"
+  },
+  {
+    "qid": "corpus1_q0232",
+    "doc_id": "doc_078",
+    "question": "About the paper \"The Effect of Context on Metaphor Paraphrase Aptness Judgments\": What were the results of the first experiment?"
+  },
+  {
+    "qid": "corpus1_q0235",
+    "doc_id": "doc_079",
+    "question": "About the paper \"Expeditious Generation of Knowledge Graph Embeddings\": What context is used when computing the embedding for an entity?"
+  },
+  {
+    "qid": "corpus1_q0238",
+    "doc_id": "doc_080",
+    "question": "About the paper \"Embracing data abundance: BookTest Dataset for Reading Comprehension\": How do they show there is space for further improvement?"
+  },
+  {
+    "qid": "corpus1_q0241",
+    "doc_id": "doc_081",
+    "question": "About the paper \"GameWikiSum: a Novel Large Multi-Document Summarization Dataset\": What extractive models were trained on this dataset?"
+  },
+  {
+    "qid": "corpus1_q0244",
+    "doc_id": "doc_082",
+    "question": "About the paper \"End-to-End Multi-View Networks for Text Classification\": what state of the accuracy did they obtain?"
+  },
+  {
+    "qid": "corpus1_q0247",
+    "doc_id": "doc_083",
+    "question": "About the paper \"Sentence Simplification with Memory-Augmented Neural Networks\": what language was the data in?"
+  },
+  {
+    "qid": "corpus1_q0250",
+    "doc_id": "doc_084",
+    "question": "About the paper \"Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models\": Do they jointly optimize both agents?"
+  },
+  {
+    "qid": "corpus1_q0253",
+    "doc_id": "doc_085",
+    "question": "About the paper \"Text Understanding with the Attention Sum Reader Network\": Which datasets did they use to train the model?"
+  },
+  {
+    "qid": "corpus1_q0256",
+    "doc_id": "doc_086",
+    "question": "About the paper \"Generating Classical Chinese Poems from Vernacular Chinese\": What are some guidelines in writing input vernacular so model can generate"
+  },
+  {
+    "qid": "corpus1_q0259",
+    "doc_id": "doc_087",
+    "question": "About the paper \"Using Whole Document Context in Neural Machine Translation\": Which datasets were used in the experiment?"
+  },
+  {
+    "qid": "corpus1_q0262",
+    "doc_id": "doc_088",
+    "question": "About the paper \"Informative and Controllable Opinion Summarization\": Do they compare to previous work?"
+  },
+  {
+    "qid": "corpus1_q0265",
+    "doc_id": "doc_089",
+    "question": "About the paper \"A Neural Approach to Irony Generation\": What is the combination of rewards for reinforcement learning?"
+  },
+  {
+    "qid": "corpus1_q0268",
+    "doc_id": "doc_090",
+    "question": "About the paper \"Learning to Recover Reasoning Chains for Multi-Hop Question Answering via Cooperative Games\": What benchmarks are created?"
+  },
+  {
+    "qid": "corpus1_q0271",
+    "doc_id": "doc_091",
+    "question": "About the paper \"Optimizing Differentiable Relaxations of Coreference Evaluation Metrics\": How long is the training dataset?"
+  },
+  {
+    "qid": "corpus1_q0274",
+    "doc_id": "doc_092",
+    "question": "About the paper \"Learning to Detect Opinion Snippet for Aspect-Based Sentiment Analysis\": Is the model evaluated against the baseline also on single-aspect sentences?"
+  },
+  {
+    "qid": "corpus1_q0277",
+    "doc_id": "doc_093",
+    "question": "About the paper \"Toward Unsupervised Text Content Manipulation\": Which competing objectives for their unsupevised method do they use?"
+  },
+  {
+    "qid": "corpus1_q0280",
+    "doc_id": "doc_094",
+    "question": "About the paper \"Classification Betters Regression in Query-based Multi-document Summarisation Techniques for Question Answering: Macquarie University at BioASQ7b\": What classification approaches were experimented for this task?"
+  },
+  {
+    "qid": "corpus1_q0283",
+    "doc_id": "doc_095",
+    "question": "About the paper \"A Crowd-based Evaluation of Abuse Response Strategies in Conversational Agents\": How do data-driven models usually respond to abuse?"
+  },
+  {
+    "qid": "corpus1_q0286",
+    "doc_id": "doc_096",
+    "question": "About the paper \"Visual Question Answering using Deep Learning: A Survey and Performance Analysis\": What was the architecture of the 2017 Challenge Winner model?"
+  },
+  {
+    "qid": "corpus1_q0289",
+    "doc_id": "doc_097",
+    "question": "About the paper \"On the State of the Art of Evaluation in Neural Language Models\": what was their newly established state of the art results?"
+  },
+  {
+    "qid": "corpus1_q0292",
+    "doc_id": "doc_098",
+    "question": "About the paper \"Learning Autocomplete Systems as a Communication Game\": How many participants were trying this communication game?"
+  },
+  {
+    "qid": "corpus1_q0295",
+    "doc_id": "doc_099",
+    "question": "About the paper \"Context-Aware Monolingual Repair for Neural Machine Translation\": what was the baseline?"
+  },
+  {
+    "qid": "corpus1_q0298",
+    "doc_id": "doc_100",
+    "question": "About the paper \"Word frequency and sentiment analysis of twitter messages during Coronavirus pandemic\": Do they specify which countries they collected twitter data from?"
+  }
+]

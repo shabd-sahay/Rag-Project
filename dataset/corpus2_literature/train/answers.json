@@ -1,0 +1,1168 @@
+[
+  {
+    "qid": "corpus2_q0001",
+    "doc_id": "doc_001",
+    "original_question": "What church does Clare Arundel represent?",
+    "answer": "Catholic Church",
+    "aliases": [
+      "The Roman Catholic Church"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0004",
+    "doc_id": "doc_002",
+    "original_question": "Who is Hallery?",
+    "answer": "One of Boon's characters who is obsessed with the Mind of the Race",
+    "aliases": [
+      "A person who is \"fanatically obsessed by [the] idea of the Mind of the Race.\""
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0007",
+    "doc_id": "doc_003",
+    "original_question": "Who is princess of Ptarth?",
+    "answer": "Thuvia",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0010",
+    "doc_id": "doc_004",
+    "original_question": "Who does Ruth meet who is attracted to her at the ball?",
+    "answer": "Henry Bellingham",
+    "aliases": [
+      "Bellingham"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0013",
+    "doc_id": "doc_005",
+    "original_question": "What do the townspeople do instead of praising Christy?",
+    "answer": "Bind and prepare to hang him.",
+    "aliases": [
+      "They prepare to hang him for his crime."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0016",
+    "doc_id": "doc_006",
+    "original_question": "Where are Moll & her Lancashire husband sent to avoid hanging?",
+    "answer": "To the colonies",
+    "aliases": [
+      "The Colonies"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0019",
+    "doc_id": "doc_007",
+    "original_question": "Who is the Duke of Wellington in the alternate universe?",
+    "answer": "Sir Arthur Wellesley",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0022",
+    "doc_id": "doc_008",
+    "original_question": "What does Cokeson discover about the check?",
+    "answer": "It has been forged",
+    "aliases": [
+      "That it was forged from nine to ninety pounds."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0025",
+    "doc_id": "doc_009",
+    "original_question": "Why does Sandoz pursue marriage?",
+    "answer": "For stability and a better understanding of what he is writing about.",
+    "aliases": [
+      "For stability and to better understand the subject of his novels."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0028",
+    "doc_id": "doc_010",
+    "original_question": "What hardship is occuring on Anthea?",
+    "answer": "severe drought",
+    "aliases": [
+      "drought"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0031",
+    "doc_id": "doc_011",
+    "original_question": "Who informs Tito that Baldassarre has been taken as a slave?",
+    "answer": "Fra Luca",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0034",
+    "doc_id": "doc_012",
+    "original_question": "What woman does Tancred meet during his trip to the Holy Land?",
+    "answer": "Eva",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0037",
+    "doc_id": "doc_013",
+    "original_question": "Walter was killed in action where?",
+    "answer": "At Courcelette.",
+    "aliases": [
+      "Courcelette"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0040",
+    "doc_id": "doc_014",
+    "original_question": "What choice must an accused person make in the trials?",
+    "answer": "choose between two doors",
+    "aliases": [
+      "a choice of two doors"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0043",
+    "doc_id": "doc_015",
+    "original_question": "What rank is Dmitri Olenin when he joins the army?",
+    "answer": "Cadet",
+    "aliases": [
+      "cadet"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0046",
+    "doc_id": "doc_016",
+    "original_question": "Where is Ja the Mezop from?",
+    "answer": "Anoroc",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0049",
+    "doc_id": "doc_017",
+    "original_question": "How do the miners react when McNamara lays claim to their land?",
+    "answer": "They hire lawyers and create a vigilante group.",
+    "aliases": [
+      "They fight back by hiring lawyers and becoming vigilantes."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0052",
+    "doc_id": "doc_018",
+    "original_question": "Who does Salve Kristiansen love?",
+    "answer": "Elisabeth.",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0055",
+    "doc_id": "doc_019",
+    "original_question": "How many adults died on average before the introduction of mills?",
+    "answer": "About 1000 of of 10,000.",
+    "aliases": [
+      "1,006 out of 10,000"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0058",
+    "doc_id": "doc_020",
+    "original_question": "Why is a new ship brought in from Liverpool?",
+    "answer": "because no man will stay on a ship abandoned by rats",
+    "aliases": [
+      "The ship had been abandoned by rats."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0061",
+    "doc_id": "doc_021",
+    "original_question": "What did Ross, Ashe and Mcneil steal as they are escaping to the time transporter?",
+    "answer": "Recording tapes.",
+    "aliases": [
+      "tapes"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0064",
+    "doc_id": "doc_022",
+    "original_question": "Who moves in with Marilla at Green Gables?",
+    "answer": "Mrs. Lynde",
+    "aliases": [
+      "The children of Marilla's third cousin."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0067",
+    "doc_id": "doc_023",
+    "original_question": "Who was Baltus Van Tassel?",
+    "answer": "A wealthy farmer",
+    "aliases": [
+      "Baltus Van Tassel is a wealthy farmer"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0070",
+    "doc_id": "doc_024",
+    "original_question": "According to rumors, how did Agricola die?",
+    "answer": "Poisoned on the Emporer's orders",
+    "aliases": [
+      "poisoned"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0073",
+    "doc_id": "doc_025",
+    "original_question": "Who do Mary and Ann meet is Lisbon?",
+    "answer": "They meet Henry.",
+    "aliases": [
+      "The duo meet Henry on their travels to Lisbon."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0076",
+    "doc_id": "doc_026",
+    "original_question": "What does La Nela do after she admits that it is her?",
+    "answer": "She kisses Pablo's hand three times",
+    "aliases": [
+      "Kisses Pablo's hand three times."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0079",
+    "doc_id": "doc_027",
+    "original_question": "Who are the owners who mistreat and nearly starve Buck in the wilderness?",
+    "answer": "Hal, Charles, and Mercedes.",
+    "aliases": [
+      "MERCEDES, CHARLES AND HAL"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0082",
+    "doc_id": "doc_028",
+    "original_question": "What do the goblins do when they realize Lizzie wants to buy a piece of fruit using a silver coin?",
+    "answer": "they got angry, tried to force her to eat the fruit, then they covered her in pulp and juice from the fruit",
+    "aliases": [
+      "They beat Lizzie and try to force feed her the fruit."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0085",
+    "doc_id": "doc_029",
+    "original_question": "What word does Severin use to describe being a slave to Wanda?",
+    "answer": "suprasensuality",
+    "aliases": [
+      "despot"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0088",
+    "doc_id": "doc_030",
+    "original_question": "What type of rare wine did Montresor tell Fortunato he had?",
+    "answer": "a rare amontillado",
+    "aliases": [
+      "Amontillado."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0091",
+    "doc_id": "doc_031",
+    "original_question": "How does Govinda finally find enlightenment?",
+    "answer": "By kissing Siddhartha's forehead and seeing into the eternal circle of life and completeness that Siddhartha has experienced.",
+    "aliases": [
+      "He has the same visions as Siddhartha"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0094",
+    "doc_id": "doc_032",
+    "original_question": "When does the diary end all of  a sudden?",
+    "answer": "When the man is pondering suicide and the creature tries to open the door.",
+    "aliases": [
+      "creature tries to open the door"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0097",
+    "doc_id": "doc_033",
+    "original_question": "How does Innocent plan to earn a living?",
+    "answer": "By writing and making a name for herself.",
+    "aliases": [
+      "By writing."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0100",
+    "doc_id": "doc_034",
+    "original_question": "What caused everyone to go searching for Barrett?",
+    "answer": "He missed supper",
+    "aliases": [
+      "He didn't return home for dinner"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0103",
+    "doc_id": "doc_035",
+    "original_question": "Who did Mrs. Fainall have an affair with?",
+    "answer": "Mirabell",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0106",
+    "doc_id": "doc_036",
+    "original_question": "Why is Virginia famous?",
+    "answer": "Because she is beautiful.",
+    "aliases": [
+      "She is famous for being famous."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0109",
+    "doc_id": "doc_037",
+    "original_question": "Why does Cytherea Graye take on the lady's maid job?",
+    "answer": "She is poor.",
+    "aliases": [
+      "Poverty forces her."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0112",
+    "doc_id": "doc_038",
+    "original_question": "What did Samson use to kill 3,000 men according to the Bible?",
+    "answer": "Samson used a donkey's jawbone.",
+    "aliases": [
+      "A donkey jawbone."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0115",
+    "doc_id": "doc_039",
+    "original_question": "What did Blanco's brother try to discuss with him?",
+    "answer": "He tried to lecture him about morality and judgement.",
+    "aliases": [
+      "lectured on morality and judgement"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0118",
+    "doc_id": "doc_040",
+    "original_question": "What type of person does Harry, Bertha's husband, appear to be?",
+    "answer": "Crude, and dissinterested",
+    "aliases": [
+      "crude and disintrested"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0121",
+    "doc_id": "doc_041",
+    "original_question": "What weapon does Pozdnyshev use to kill his wife?",
+    "answer": "A dagger",
+    "aliases": [
+      "He kills her with a dagger."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0124",
+    "doc_id": "doc_042",
+    "original_question": "What is the biggest point of irony in the story?",
+    "answer": "Lucio truly believes in Heaven, but because of his previous decisions he is not allowed to ever have access again.",
+    "aliases": [
+      "Satan most truly believes in the Gospel but can never partake."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0127",
+    "doc_id": "doc_043",
+    "original_question": "Whose relationship is viewed with suspicion by the king?",
+    "answer": "Clermont and Duc de Guise.",
+    "aliases": [
+      "Clermont and Duc De Guise"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0130",
+    "doc_id": "doc_044",
+    "original_question": "Who persuades Socrates to escape?",
+    "answer": "Crito",
+    "aliases": [
+      "Crito convinces Socrates to leave his cell."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0133",
+    "doc_id": "doc_045",
+    "original_question": "Why was the ships technology kept a secret?",
+    "answer": "It could cause interstellar war",
+    "aliases": [
+      "It could start a war"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0136",
+    "doc_id": "doc_046",
+    "original_question": "Who does jack marry?",
+    "answer": "The Dukes daughter",
+    "aliases": [
+      "Jack marries the duke's daughter."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0139",
+    "doc_id": "doc_047",
+    "original_question": "How old is Lola?",
+    "answer": "18",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0142",
+    "doc_id": "doc_048",
+    "original_question": "Who become a Cambrdge Don?",
+    "answer": "Prothero",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0145",
+    "doc_id": "doc_049",
+    "original_question": "What inspired Jessie to run away from her stepmother?",
+    "answer": "Unconventional liberal ideals promoted in her stepmother's novels.",
+    "aliases": [
+      "TO ESTABLISH AN INDEPENDENT LIFE"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0148",
+    "doc_id": "doc_050",
+    "original_question": "To Whom did Lady Glencora give her blessing that her daughter could court?",
+    "answer": "Frank Tregear",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0151",
+    "doc_id": "doc_051",
+    "original_question": "Who is the Witch the daughter of?",
+    "answer": "Atlantides",
+    "aliases": [
+      "atlantides"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0154",
+    "doc_id": "doc_052",
+    "original_question": "Valerius was supposed to be the next ruler after who?",
+    "answer": "Numedides",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0157",
+    "doc_id": "doc_053",
+    "original_question": "Mrs Lunn and and Mrs Juno husband are what?",
+    "answer": "lovers",
+    "aliases": [
+      "adulterers"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0160",
+    "doc_id": "doc_054",
+    "original_question": "Who becomes the new bishop?",
+    "answer": "Bishop Proudie",
+    "aliases": [
+      "Proudie"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0163",
+    "doc_id": "doc_055",
+    "original_question": "Jacob goes to Nordrum farm to become what?",
+    "answer": "a herdsman",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0166",
+    "doc_id": "doc_056",
+    "original_question": "Where does General Molara die?",
+    "answer": "On the steps of his palace",
+    "aliases": [
+      "On the palace steps."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0169",
+    "doc_id": "doc_057",
+    "original_question": "What folklore legend surrounds the Great Stone Face?",
+    "answer": "Native Americans believed a native son of great importance would be born near the rock.",
+    "aliases": [
+      "The local folklore of the valley."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0172",
+    "doc_id": "doc_058",
+    "original_question": "Who sends the assassin thwarted by David?",
+    "answer": "David",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0175",
+    "doc_id": "doc_059",
+    "original_question": "Where does the story take place?",
+    "answer": "In 18th century Bath.",
+    "aliases": [
+      "Bath"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0178",
+    "doc_id": "doc_060",
+    "original_question": "Who is  Slasher?",
+    "answer": "Slasher is a feral dog that joins Balthus and Conan.",
+    "aliases": [
+      "a feral dog"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0181",
+    "doc_id": "doc_061",
+    "original_question": "What are the final results of the election?",
+    "answer": "Possible answers: (Debarry wins the election./ Transome loses the election.)",
+    "aliases": [
+      "Debarry wins the election."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0184",
+    "doc_id": "doc_062",
+    "original_question": "Who does Rebecca go to live with?",
+    "answer": "Her aunts",
+    "aliases": [
+      "Miranda and Jane Sawyer"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0187",
+    "doc_id": "doc_063",
+    "original_question": "What did the leadys do with the weapons given to them by the humans?",
+    "answer": "They destroyed them",
+    "aliases": [
+      "They destroyed them."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0190",
+    "doc_id": "doc_064",
+    "original_question": "What happens to Tarzan during an earthquake?",
+    "answer": "He is struck in the head and loses his memory.",
+    "aliases": [
+      "He is hit on the head with a rock."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0193",
+    "doc_id": "doc_065",
+    "original_question": "Who are the French defeated by?",
+    "answer": "The Duke of Wellington and Gebhard von Blucher.",
+    "aliases": [
+      "the Duke of Wellington and Gebhard von Blucher"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0196",
+    "doc_id": "doc_066",
+    "original_question": "What happens to the people Maskull meets in his travels to various lands?",
+    "answer": "They usually die by his hand or anothers.",
+    "aliases": [
+      "They die"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0199",
+    "doc_id": "doc_067",
+    "original_question": "Where does Yorick acquire his passport?",
+    "answer": "Count de Bitch",
+    "aliases": [
+      "Versailles."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0202",
+    "doc_id": "doc_068",
+    "original_question": "What secret is George unaware of that may come between himself and Lucy?",
+    "answer": "George's mother has a  long history with Lucy's father",
+    "aliases": [
+      "His mother and her father have a long history"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0205",
+    "doc_id": "doc_069",
+    "original_question": "How long did Rose promise to try high society for?",
+    "answer": "For three months.",
+    "aliases": [
+      "Three months."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0208",
+    "doc_id": "doc_070",
+    "original_question": "What was Anne's occupation before she went to college?",
+    "answer": "She was a teacher",
+    "aliases": [
+      "Teacher."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0211",
+    "doc_id": "doc_071",
+    "original_question": "Who is Ruggiero's foster father?",
+    "answer": "The Wizard Atlante.",
+    "aliases": [
+      "the wizard Atlante"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0214",
+    "doc_id": "doc_072",
+    "original_question": "What title did the Inca expect to hold once his homeland became a republic?",
+    "answer": "Super-president",
+    "aliases": [
+      "super-president"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0217",
+    "doc_id": "doc_073",
+    "original_question": "Who rescues Irene from the Goblins?",
+    "answer": "Curdie.",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0220",
+    "doc_id": "doc_074",
+    "original_question": "Whose parents are unofficially separated?",
+    "answer": "Arabella Trefoil",
+    "aliases": [
+      "Arabella Trefoil."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0223",
+    "doc_id": "doc_075",
+    "original_question": "What rendered midtown Manhattan an uninhabitable waste land?",
+    "answer": "a Soviet Hell Bomb",
+    "aliases": [
+      "A Soviet Hell Bomb."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0226",
+    "doc_id": "doc_076",
+    "original_question": "Who gets engaged to Elisabeth?",
+    "answer": "Ehrich",
+    "aliases": [
+      "Erich."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0229",
+    "doc_id": "doc_077",
+    "original_question": "How much money is the daughter of John Girdlestone's friend supposed to inherit?",
+    "answer": "40000 pounds",
+    "aliases": [
+      "£40,000"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0232",
+    "doc_id": "doc_078",
+    "original_question": "Who is Maurya's brother?",
+    "answer": "Michael",
+    "aliases": [
+      "Maurya's brother is Bartley"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0235",
+    "doc_id": "doc_079",
+    "original_question": "Who is Monsignor Darcy in relation to Amory?",
+    "answer": "his mentor",
+    "aliases": [
+      "His mentor."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0238",
+    "doc_id": "doc_080",
+    "original_question": "Whaat happens to the letter?",
+    "answer": "It is burned",
+    "aliases": [
+      "Mrs. Cheveley steals it"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0241",
+    "doc_id": "doc_081",
+    "original_question": "In one sentence, what was the main idea of The Origins of Totalitarianism about?",
+    "answer": "How the 19th century society in France embraced those that had not historically been deemed as socially acceptable people.",
+    "aliases": [
+      "In 1800's France, people started to recognize marginal society."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0244",
+    "doc_id": "doc_082",
+    "original_question": "In the story, what is the nationality of the imprisoned woman?",
+    "answer": "Russian",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0247",
+    "doc_id": "doc_083",
+    "original_question": "Where did Vautrin, Rastignac, and Goriot meet?",
+    "answer": "Maison Vauquer, a boarding house in Paris",
+    "aliases": [
+      "At the boarding house in Paris"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0250",
+    "doc_id": "doc_084",
+    "original_question": "Why is Thomas Cole called the Variable Man?",
+    "answer": "Because he is from another time, and messes up the predictions of the war win probability computer.",
+    "aliases": [
+      "He was the unknown variable that confused the war win computer."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0253",
+    "doc_id": "doc_085",
+    "original_question": "What did Col. Worth buy for his son?",
+    "answer": "An island.",
+    "aliases": [
+      "an island"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0256",
+    "doc_id": "doc_086",
+    "original_question": "What does Grandmother win at the roulette table?",
+    "answer": "13000 Friedrich's D'ors",
+    "aliases": [
+      "13,00 friedrich's d'ors"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0259",
+    "doc_id": "doc_087",
+    "original_question": "After getting out of the roots at the start of the story, what does Smith see that inspires him to go for help?",
+    "answer": "A big house.",
+    "aliases": [
+      "a big house"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0262",
+    "doc_id": "doc_088",
+    "original_question": "What animal kills Tippet?",
+    "answer": "A Tyrannosaurus",
+    "aliases": [
+      "A Tyrannosaurus."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0265",
+    "doc_id": "doc_089",
+    "original_question": "What is Ascanio's mother's name?",
+    "answer": "Jacinta",
+    "aliases": [
+      "Jacinta."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0268",
+    "doc_id": "doc_090",
+    "original_question": "Why does Laura faint?",
+    "answer": "Hargrave threatens to kill himself",
+    "aliases": [
+      "Hargrave threatens to kill himself."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0271",
+    "doc_id": "doc_091",
+    "original_question": "What causes Serge's memory to return?",
+    "answer": "He is discovered by a former monseignor.",
+    "aliases": [
+      "the monsenior"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0274",
+    "doc_id": "doc_092",
+    "original_question": "Why did the New York Times give the novel a bad review?",
+    "answer": "They felt it was an overused topic for a story",
+    "aliases": [
+      "Its claimed nothing aid was new by poet or scientist."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0277",
+    "doc_id": "doc_093",
+    "original_question": "According to P.D. James, who did Christie often times make the guilty party in her stories?",
+    "answer": "The unlikeliest character",
+    "aliases": [
+      "She tended to make the unlikeliest killer the guilty party in her stories."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0280",
+    "doc_id": "doc_094",
+    "original_question": "What is the mystery surrounding the Hansom Cab?",
+    "answer": "A murder",
+    "aliases": [
+      "Who murdered the person found in the cab?"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0283",
+    "doc_id": "doc_095",
+    "original_question": "How does Peter get down the Serpentine?",
+    "answer": "a small boat made from a thrush's nest",
+    "aliases": [
+      "He uses the nest as a boat"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0286",
+    "doc_id": "doc_096",
+    "original_question": "What is the name of the ship Xecho is preparing for a interstellar ail route?",
+    "answer": "Free Trader Solar Queen.",
+    "aliases": [
+      "free trader"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0289",
+    "doc_id": "doc_097",
+    "original_question": "What happened to the woman who took the tears?",
+    "answer": "She is having a baby and wantsthe prince to tell her tales or she will hurt the child in her stomach.",
+    "aliases": [
+      "she married the princess"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0292",
+    "doc_id": "doc_098",
+    "original_question": "What is unique about the animals of the jungle?",
+    "answer": "They can talk.",
+    "aliases": [
+      "They talk"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0295",
+    "doc_id": "doc_099",
+    "original_question": "Who controls the Things?",
+    "answer": "Norhala",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  },
+  {
+    "qid": "corpus2_q0298",
+    "doc_id": "doc_100",
+    "original_question": "Why did Maximilien tend to the store?",
+    "answer": "To support his family.",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive"
+  }
+]

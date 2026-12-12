@@ -1,0 +1,1402 @@
+[
+  {
+    "qid": "corpus3_q0002",
+    "doc_id": "doc_001",
+    "question": "About the Wikipedia article \"Order of the British Empire\": Who can individuals derive precedence from?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0003",
+    "doc_id": "doc_001",
+    "question": "About the Wikipedia article \"Order of the British Empire\": What kind of medal was replaced in 1974?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0005",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Greeks\": How many people that are of Greek ascendancy live elsewhere than Greece ?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0006",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Greeks\": How much evidence of the link between the languages is currently available ?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0008",
+    "doc_id": "doc_003",
+    "question": "About the Wikipedia article \"North Carolina\": What was the first museum in the country to be formed by legislature?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0009",
+    "doc_id": "doc_003",
+    "question": "About the Wikipedia article \"North Carolina\": What did the KKK target with violence and terrorism at the polls?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0011",
+    "doc_id": "doc_004",
+    "question": "About the Wikipedia article \"Zinc\": What is the boiling point of zinc?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0012",
+    "doc_id": "doc_004",
+    "question": "About the Wikipedia article \"Zinc\": At what temperature to zinc become brittle?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0014",
+    "doc_id": "doc_005",
+    "question": "About the Wikipedia article \"Muammar Gaddafi\": At what prison did extrajudicial executions occur according to HRW?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0015",
+    "doc_id": "doc_005",
+    "question": "About the Wikipedia article \"Muammar Gaddafi\": Along with Lamin Khalifah Fhimah, who was suspected of the attack on Pan Am Flight 103?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0017",
+    "doc_id": "doc_006",
+    "question": "About the Wikipedia article \"Gregorian calendar\": When did England finally change the tax year to 6 April?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0018",
+    "doc_id": "doc_006",
+    "question": "About the Wikipedia article \"Gregorian calendar\": If you need a date of four days less, what do you subtract from the Julian calendar?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0020",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Old English\": From what language did Old English borrow some words?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0021",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Old English\": In what century did the Latin alphabet replace the runic system in Old English writing?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0023",
+    "doc_id": "doc_008",
+    "question": "About the Wikipedia article \"Tibet\": How many shrines exist in the Potala Palace?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0024",
+    "doc_id": "doc_008",
+    "question": "About the Wikipedia article \"Tibet\": When was Kham incorporated into neighboring Chinese provinces?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0026",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Digestion\": Where does protein digestion occur?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0027",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Digestion\": What is one molecule of fat?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0029",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Aspirated consonant\": What language has two-way distinctions between aspirated and voiced?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0030",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Aspirated consonant\": Voiced aspirated consonants are what type?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0032",
+    "doc_id": "doc_011",
+    "question": "About the Wikipedia article \"United Nations Population Fund\": How much funding was blocked?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0033",
+    "doc_id": "doc_011",
+    "question": "About the Wikipedia article \"United Nations Population Fund\": What is the topic of the fifth goal?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0035",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Architecture\": Who was the new movement meant to suit the needs of?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0036",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Architecture\": What was most significant in architecture according to Ruskin?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0038",
+    "doc_id": "doc_013",
+    "question": "About the Wikipedia article \"Heian period\": What famous poem with an unknown author was written during the Heian period?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0039",
+    "doc_id": "doc_013",
+    "question": "About the Wikipedia article \"Heian period\": Tendai Buddhism suggested that enlightenment was accessible to who?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0041",
+    "doc_id": "doc_014",
+    "question": "About the Wikipedia article \"Sino-Tibetan relations during the Ming dynasty\": When did the Kangxi Emperor occupy Lhasa?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0042",
+    "doc_id": "doc_014",
+    "question": "About the Wikipedia article \"Sino-Tibetan relations during the Ming dynasty\": Who was Genghis Khan's successor?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0044",
+    "doc_id": "doc_015",
+    "question": "About the Wikipedia article \"Orthodox Judaism\": Why are the codes and responsa different in regards to details?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0045",
+    "doc_id": "doc_015",
+    "question": "About the Wikipedia article \"Orthodox Judaism\": What besides Modern Orthodox Judaism does Orthodox Judaism consist of?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0047",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Unicode\": Traditional character encodings don't allow what type of computer processing?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0048",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Unicode\": what version of python can be used with UTF-32?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0050",
+    "doc_id": "doc_017",
+    "question": "About the Wikipedia article \"Religion in ancient Rome\": From whom was Rome asking for protection?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0051",
+    "doc_id": "doc_017",
+    "question": "About the Wikipedia article \"Religion in ancient Rome\": What pleas were rejected by the empire?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0053",
+    "doc_id": "doc_018",
+    "question": "About the Wikipedia article \"Energy\": What does any living organism rely on to be able to grow and reproduce?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0054",
+    "doc_id": "doc_018",
+    "question": "About the Wikipedia article \"Energy\": What is often determined by entropy considerations?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0056",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Queen Victoria\": What languages did Victoria take lessons in?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0057",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Queen Victoria\": The Dutchesses brother Leopold was the King of what country?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0059",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Hokkien\": Chinese spoken in Wu was influenced by Chinese spoken where?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0060",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Hokkien\": During what dynasty did the Xiamen dialect develope?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0062",
+    "doc_id": "doc_021",
+    "question": "About the Wikipedia article \"Central African Republic\": Who did France restore into power?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0063",
+    "doc_id": "doc_021",
+    "question": "About the Wikipedia article \"Central African Republic\": In what way did Bozize made his rule legitimate?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0065",
+    "doc_id": "doc_022",
+    "question": "About the Wikipedia article \"Baptists\": Where did William Knibb work toward the emancipation of slaves?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0066",
+    "doc_id": "doc_022",
+    "question": "About the Wikipedia article \"Baptists\": When did missionary work begin in Canada?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0068",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"PlayStation 3\": Duration options for subscription to PS+ are either three months or what period of time?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0069",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"PlayStation 3\": Where did Sony offer the 60 GB model with an open pricing scheme?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0071",
+    "doc_id": "doc_024",
+    "question": "About the Wikipedia article \"Josip Broz Tito\": Who offered amnesty to the retreatig column?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0072",
+    "doc_id": "doc_024",
+    "question": "About the Wikipedia article \"Josip Broz Tito\": When did Uziece revert to its original name?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0074",
+    "doc_id": "doc_025",
+    "question": "About the Wikipedia article \"Intergovernmental Panel on Climate Change\": Who wrote the paper that the \"Millennial Northern Hemisphere temperature reconstruction\" graph was based on?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0075",
+    "doc_id": "doc_025",
+    "question": "About the Wikipedia article \"Intergovernmental Panel on Climate Change\": What was the verdict on other alleged errors?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0077",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Presbyterianism\": What is the full name of this American Presbyterian church under this abbreviation (ARP)?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0078",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Presbyterianism\": The Free Church in Scotland  has something in place that only a few churches have implemented, what is it called?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0080",
+    "doc_id": "doc_027",
+    "question": "About the Wikipedia article \"Islamism\": The abolition of the Ottoman Caliphate is believed to have ended what system?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0081",
+    "doc_id": "doc_027",
+    "question": "About the Wikipedia article \"Islamism\": What percentage of seats did political parties identifying as Islamist win in the Egyptian parliamentary election of 2011-2012?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0083",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"Black people\": What type of skin pigment does \"Black\" refer to?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0084",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"Black people\": What year was the movie \"Skin\" made?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0086",
+    "doc_id": "doc_029",
+    "question": "About the Wikipedia article \"Department store\": What historical site still operates within the mall?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0087",
+    "doc_id": "doc_029",
+    "question": "About the Wikipedia article \"Department store\": Where is the largest department store in the world located?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0089",
+    "doc_id": "doc_030",
+    "question": "About the Wikipedia article \"Raleigh, North Carolina\": How many nights in a year are there in Raleigh that are freezing?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0090",
+    "doc_id": "doc_030",
+    "question": "About the Wikipedia article \"Raleigh, North Carolina\": What is West Raleigh the home of?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0092",
+    "doc_id": "doc_031",
+    "question": "About the Wikipedia article \"Dominican Order\": During what time period did the Albigensian Crusade occur?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0093",
+    "doc_id": "doc_031",
+    "question": "About the Wikipedia article \"Dominican Order\": What historical period gave the Dominican Order a challenge?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0095",
+    "doc_id": "doc_032",
+    "question": "About the Wikipedia article \"Beyoncé\": How many copies of 4 sold in the first week?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0096",
+    "doc_id": "doc_032",
+    "question": "About the Wikipedia article \"Beyoncé\": Destiny's Child's final album was named what?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0098",
+    "doc_id": "doc_033",
+    "question": "About the Wikipedia article \"European Union law\": How many sources of European Union law are there?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0099",
+    "doc_id": "doc_033",
+    "question": "About the Wikipedia article \"European Union law\": When was the Santer Commission censured by Parliament?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0101",
+    "doc_id": "doc_034",
+    "question": "About the Wikipedia article \"Miami\": In what neighborhood is Bicentennial Park located?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0102",
+    "doc_id": "doc_034",
+    "question": "About the Wikipedia article \"Miami\": In what year did Forbes call Miami the country's most miserable city?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0104",
+    "doc_id": "doc_035",
+    "question": "About the Wikipedia article \"Film speed\": Which cameras were first of their type to adopt the ASA scale?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0105",
+    "doc_id": "doc_035",
+    "question": "About the Wikipedia article \"Film speed\": What are digital photo cameras also called?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0107",
+    "doc_id": "doc_036",
+    "question": "About the Wikipedia article \"Royal assent\": In contrast to the House of Commons, how must the Senate be notified of assent?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0108",
+    "doc_id": "doc_036",
+    "question": "About the Wikipedia article \"Royal assent\": For what would a bill be submitted to the Supreme Court of Scotland?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0110",
+    "doc_id": "doc_037",
+    "question": "About the Wikipedia article \"Elizabeth II\": When did Elizabeth open the Summer Olympics in Montreal?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0111",
+    "doc_id": "doc_037",
+    "question": "About the Wikipedia article \"Elizabeth II\": In what city was Elizabeth born?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0113",
+    "doc_id": "doc_038",
+    "question": "About the Wikipedia article \"Dwight D. Eisenhower\": Why did Congress hold up the highway bill?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0114",
+    "doc_id": "doc_038",
+    "question": "About the Wikipedia article \"Dwight D. Eisenhower\": The domino theory was applied to Central America and what other region?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0116",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Huguenot\": There was a 16th century Huguenot settlement near what modern day Florida city?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0117",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Huguenot\": The term Huguenot was originally meant to confer?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0119",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Edmund Burke\": Who wrote 'The Rights of Man'?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0120",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Edmund Burke\": Which faction's uprising in La Vendee did Burke support?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0122",
+    "doc_id": "doc_041",
+    "question": "About the Wikipedia article \"Melbourne\": What is one example of Australian contemporary dance?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0123",
+    "doc_id": "doc_041",
+    "question": "About the Wikipedia article \"Melbourne\": Which writer's festival is home to Melbourne?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0125",
+    "doc_id": "doc_042",
+    "question": "About the Wikipedia article \"Spanish language in the United States\": Why did the Nicaraguans come to America?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0126",
+    "doc_id": "doc_042",
+    "question": "About the Wikipedia article \"Spanish language in the United States\": Where in the United States did the Spanish explore?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0128",
+    "doc_id": "doc_043",
+    "question": "About the Wikipedia article \"LaserDisc\": Why is physical contact with a VHS tape less desirable than an optical reading?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0129",
+    "doc_id": "doc_043",
+    "question": "About the Wikipedia article \"LaserDisc\": By what year had DVD taken over the LaserDisc market?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0131",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Philadelphia\": How many pumping stations are there in the sewer system?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0132",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Philadelphia\": Where is Greyhound terminal located?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0134",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Insect\": Which insects has a song to attract males from the same species?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0135",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Insect\": Nociceptors were discovered by studying the common what?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0137",
+    "doc_id": "doc_046",
+    "question": "About the Wikipedia article \"Israel\": Where is Israel located?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0138",
+    "doc_id": "doc_046",
+    "question": "About the Wikipedia article \"Israel\": When did the League of Nations grant Britain a mandate over Palestine?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0140",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Punjab, Pakistan\": How many rivers are in Punjab, Pakistan?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0141",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Punjab, Pakistan\": What famous tomb is in Lahore?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0143",
+    "doc_id": "doc_048",
+    "question": "About the Wikipedia article \"Saint Helena\": What year did the crop economy change?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0144",
+    "doc_id": "doc_048",
+    "question": "About the Wikipedia article \"Saint Helena\": UK aid had risen to how much in the same period?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0146",
+    "doc_id": "doc_049",
+    "question": "About the Wikipedia article \"Richard Feynman\": In what city was Feynman born?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0147",
+    "doc_id": "doc_049",
+    "question": "About the Wikipedia article \"Richard Feynman\": What specifically did his son work on?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0149",
+    "doc_id": "doc_050",
+    "question": "About the Wikipedia article \"East Prussia\": In what year did the Polish government officially take over the administration in East Prussia?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0150",
+    "doc_id": "doc_050",
+    "question": "About the Wikipedia article \"East Prussia\": What were the children that were left behind in East Prussia that was occupied by the Russians referred to as?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0152",
+    "doc_id": "doc_051",
+    "question": "About the Wikipedia article \"ASCII\": Why did Telnet define an ASCII as a Network Virtual Terminal?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0153",
+    "doc_id": "doc_051",
+    "question": "About the Wikipedia article \"ASCII\": What is still the conventional use of the ETX code?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0155",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Mandolin\": What court held singer-lutenists after the Norman conquest?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0156",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Mandolin\": Where is Gerda Abst a professor mandolin?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0158",
+    "doc_id": "doc_053",
+    "question": "About the Wikipedia article \"Tucson, Arizona\": What year did the \"Stupid Motorist Law\" come in effect?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0159",
+    "doc_id": "doc_053",
+    "question": "About the Wikipedia article \"Tucson, Arizona\": Who started the Fiesta de los Vaqueros?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0161",
+    "doc_id": "doc_054",
+    "question": "About the Wikipedia article \"Pitch (music)\": The pitch halfway between C (60) and C♯ (61) is labeled what?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0162",
+    "doc_id": "doc_054",
+    "question": "About the Wikipedia article \"Pitch (music)\": What is the most common method of organization?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0164",
+    "doc_id": "doc_055",
+    "question": "About the Wikipedia article \"British Empire\": When did Egypt regain formal independence from Britain?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0165",
+    "doc_id": "doc_055",
+    "question": "About the Wikipedia article \"British Empire\": British imperialism was being reconsidered in light of which territories' independence movements?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0167",
+    "doc_id": "doc_056",
+    "question": "About the Wikipedia article \"Comics\": What book did Will Eisner create in 1985?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0168",
+    "doc_id": "doc_056",
+    "question": "About the Wikipedia article \"Comics\": How were comics published when serialization became less common?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0170",
+    "doc_id": "doc_057",
+    "question": "About the Wikipedia article \"Warsaw Pact\": Who was the head of the Hungarian government at the time of the revolt?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0171",
+    "doc_id": "doc_057",
+    "question": "About the Wikipedia article \"Warsaw Pact\": How many countries formed the initial Warsaw Pact membership?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0173",
+    "doc_id": "doc_058",
+    "question": "About the Wikipedia article \"Premier League\": In which year did NBC Sports secure an extension of six years with the Premier League?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0174",
+    "doc_id": "doc_058",
+    "question": "About the Wikipedia article \"Premier League\": Is the Premier League the most watched football league in the world?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0176",
+    "doc_id": "doc_059",
+    "question": "About the Wikipedia article \"French and Indian War\": Why did British operation fail in 1755, 56, 57?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0177",
+    "doc_id": "doc_059",
+    "question": "About the Wikipedia article \"French and Indian War\": Where did Iroquois Confederation control?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0179",
+    "doc_id": "doc_060",
+    "question": "About the Wikipedia article \"Guinea-Bissau\": When was a coup d'etat staged?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0180",
+    "doc_id": "doc_060",
+    "question": "About the Wikipedia article \"Guinea-Bissau\": What are the ages when education is compulsory?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0182",
+    "doc_id": "doc_061",
+    "question": "About the Wikipedia article \"Russian Soviet Federative Socialist Republic\": What position was held by Nikita Khrushchev?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0183",
+    "doc_id": "doc_061",
+    "question": "About the Wikipedia article \"Russian Soviet Federative Socialist Republic\": Why were the residents of the Chechen-Ingush ASSR deported?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0185",
+    "doc_id": "doc_062",
+    "question": "About the Wikipedia article \"Professional wrestling\": Who else do bookers focus on?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0186",
+    "doc_id": "doc_062",
+    "question": "About the Wikipedia article \"Professional wrestling\": What college has a course about the cultural impact of wrestling?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0188",
+    "doc_id": "doc_063",
+    "question": "About the Wikipedia article \"Predation\": Predator and prey relationships that improve fitness for both species are classified as this type of relationship.",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0189",
+    "doc_id": "doc_063",
+    "question": "About the Wikipedia article \"Predation\": What is the driving force for maintaining an equilibrium within an ecosystem?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0191",
+    "doc_id": "doc_064",
+    "question": "About the Wikipedia article \"Genome\": What organization first sequenced a bacterial genome?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0192",
+    "doc_id": "doc_064",
+    "question": "About the Wikipedia article \"Genome\": In what experimental contexts are experiments being carried out on minimal genomes?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0194",
+    "doc_id": "doc_065",
+    "question": "About the Wikipedia article \"Capacitor\": What value of a capacitor is varied when vibration moves the conducting plates?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0195",
+    "doc_id": "doc_065",
+    "question": "About the Wikipedia article \"Capacitor\": What does the abbreviated electrical characteristics of smaller capacitors consist of?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0197",
+    "doc_id": "doc_066",
+    "question": "About the Wikipedia article \"Steam engine\": What modern company has been notably working on a steam engine using modern materials?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0198",
+    "doc_id": "doc_066",
+    "question": "About the Wikipedia article \"Steam engine\": What does isobaric mean?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0200",
+    "doc_id": "doc_067",
+    "question": "About the Wikipedia article \"USB\": What is the A-device responsible for?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0201",
+    "doc_id": "doc_067",
+    "question": "About the Wikipedia article \"USB\": In 2007 who endorsed micro-USB as the standard connector for data and power on mobile devices?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0203",
+    "doc_id": "doc_068",
+    "question": "About the Wikipedia article \"Imperial College London\": Which landmark still remains from the Imperial Institue after Imperial's expansion?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0204",
+    "doc_id": "doc_068",
+    "question": "About the Wikipedia article \"Imperial College London\": How many hospitals does it manage?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0206",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Appalachian Mountains\": What are the Appalachian mountains?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0207",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Appalachian Mountains\": What is common among all the mountains in the range?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0209",
+    "doc_id": "doc_070",
+    "question": "About the Wikipedia article \"United States Air Force\": What is worn by USAF members to indicate a billet assignment?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0210",
+    "doc_id": "doc_070",
+    "question": "About the Wikipedia article \"United States Air Force\": What is the function or definition of the OCA according to JP 1-02?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0212",
+    "doc_id": "doc_071",
+    "question": "About the Wikipedia article \"Anthropology\": When did the new development of a stateless society come about?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0213",
+    "doc_id": "doc_071",
+    "question": "About the Wikipedia article \"Anthropology\": How many volumes was Waitz work?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0215",
+    "doc_id": "doc_072",
+    "question": "About the Wikipedia article \"John, King of England\": John launched his new fleet to attach the French where?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0216",
+    "doc_id": "doc_072",
+    "question": "About the Wikipedia article \"John, King of England\": When did a royal expedition to enforce agreements occur?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0218",
+    "doc_id": "doc_073",
+    "question": "About the Wikipedia article \"Printed circuit board\": What did PCB designers used to employ on a mylar sheet?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0219",
+    "doc_id": "doc_073",
+    "question": "About the Wikipedia article \"Printed circuit board\": What material did Thomas Edison experiment with by trying to chemically attach conductors to it?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0221",
+    "doc_id": "doc_074",
+    "question": "About the Wikipedia article \"Swaziland\": How many seats are in the Senate of Swaziland?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0222",
+    "doc_id": "doc_074",
+    "question": "About the Wikipedia article \"Swaziland\": From where did the Reed Dance originate?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0224",
+    "doc_id": "doc_075",
+    "question": "About the Wikipedia article \"Financial crisis of 2007%E2%80%9308\": What brought the global financial system to the brink of collapse?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0225",
+    "doc_id": "doc_075",
+    "question": "About the Wikipedia article \"Financial crisis of 2007%E2%80%9308\": What type decline does lower wages and higher unemployment lead to?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0227",
+    "doc_id": "doc_076",
+    "question": "About the Wikipedia article \"Emotion\": What is a notable political science subfield where emotions are analyzed?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0228",
+    "doc_id": "doc_076",
+    "question": "About the Wikipedia article \"Emotion\": In what century did Darwin write?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0230",
+    "doc_id": "doc_077",
+    "question": "About the Wikipedia article \"Hindu philosophy\": How did the Mimamsa school view the soul?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0231",
+    "doc_id": "doc_077",
+    "question": "About the Wikipedia article \"Hindu philosophy\": How does Samkhya view the universe?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0233",
+    "doc_id": "doc_078",
+    "question": "About the Wikipedia article \"East India Company\": What was the most notable naval victory EIC  had?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0234",
+    "doc_id": "doc_078",
+    "question": "About the Wikipedia article \"East India Company\": Why did EIC want tthe letters of marque most?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0236",
+    "doc_id": "doc_079",
+    "question": "About the Wikipedia article \"Computer security\": Who are Rescator?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0237",
+    "doc_id": "doc_079",
+    "question": "About the Wikipedia article \"Computer security\": When did The Impact Team successfully breach Ashley Madison?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0239",
+    "doc_id": "doc_080",
+    "question": "About the Wikipedia article \"Alsace\": What was the meaning or term used for Aslace that was used by english people in the 20th century?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0240",
+    "doc_id": "doc_080",
+    "question": "About the Wikipedia article \"Alsace\": In what year did the division of Alsace take place?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0242",
+    "doc_id": "doc_081",
+    "question": "About the Wikipedia article \"Gramophone record\": What is found when a complementary boost is used at the bass turnover point?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0243",
+    "doc_id": "doc_081",
+    "question": "About the Wikipedia article \"Gramophone record\": What were the top licensees of the Western Electric system in the 1930s?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0245",
+    "doc_id": "doc_082",
+    "question": "About the Wikipedia article \"Apollo program\": President Johnson issued an executive order to rename the Launch Operations Center after whom?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0246",
+    "doc_id": "doc_082",
+    "question": "About the Wikipedia article \"Apollo program\": How many people were on the project that followed Project Mercury?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0248",
+    "doc_id": "doc_083",
+    "question": "About the Wikipedia article \"Rajasthan\": Dry and sandy conditions are indicative of which region of Rajasthan?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0249",
+    "doc_id": "doc_083",
+    "question": "About the Wikipedia article \"Rajasthan\": A tableland is contained within what to southeastern districts?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0251",
+    "doc_id": "doc_084",
+    "question": "About the Wikipedia article \"Separation of church and state in the United States\": When did the Supreme Court address the issue of officially sponsored prayer in public schools?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0252",
+    "doc_id": "doc_084",
+    "question": "About the Wikipedia article \"Separation of church and state in the United States\": What is opposed today by members of many Protestant faiths?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0254",
+    "doc_id": "doc_085",
+    "question": "About the Wikipedia article \"Age of Enlightenment\": When was Rousseau's Discourse on Inequality published?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0255",
+    "doc_id": "doc_085",
+    "question": "About the Wikipedia article \"Age of Enlightenment\": Who replaced universities as centres of scientific research and development during the Enlightenment?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0257",
+    "doc_id": "doc_086",
+    "question": "About the Wikipedia article \"Glass\": What containers are used for melting?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0258",
+    "doc_id": "doc_086",
+    "question": "About the Wikipedia article \"Glass\": Despite its atomic structure, cooled glass acts like what?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0260",
+    "doc_id": "doc_087",
+    "question": "About the Wikipedia article \"Computer\": Where is the data from input devices sent to after being processed?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0261",
+    "doc_id": "doc_087",
+    "question": "About the Wikipedia article \"Computer\": Parts of a computer that are not material objects are collectively known as what?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0263",
+    "doc_id": "doc_088",
+    "question": "About the Wikipedia article \"Mexico City\": What sets the Zoo San Juan de Aragon apart from the others?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0264",
+    "doc_id": "doc_088",
+    "question": "About the Wikipedia article \"Mexico City\": When did the war begin?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0266",
+    "doc_id": "doc_089",
+    "question": "About the Wikipedia article \"Antarctica\": Who led the return expedition to find the Magnetic pole?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0267",
+    "doc_id": "doc_089",
+    "question": "About the Wikipedia article \"Antarctica\": What plants were abundant during this time?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0269",
+    "doc_id": "doc_090",
+    "question": "About the Wikipedia article \"Internet service provider\": What does peering allow?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0270",
+    "doc_id": "doc_090",
+    "question": "About the Wikipedia article \"Internet service provider\": how does a user store electronic mail?",
+    "added_at_scale": 90,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0272",
+    "doc_id": "doc_091",
+    "question": "About the Wikipedia article \"Late Middle Ages\": What scientist is most associated with the heliocentric worldview?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0273",
+    "doc_id": "doc_091",
+    "question": "About the Wikipedia article \"Late Middle Ages\": What did Donatello study that inspired sculptures?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0275",
+    "doc_id": "doc_092",
+    "question": "About the Wikipedia article \"Crucifixion of Jesus\": Who says with certainty that the cross was made out of two beams?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0276",
+    "doc_id": "doc_092",
+    "question": "About the Wikipedia article \"Crucifixion of Jesus\": How does Luke make Jesus seem at his Crucifixion?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0278",
+    "doc_id": "doc_093",
+    "question": "About the Wikipedia article \"New Delhi\": What town plan was chosen with the chief consideration of displaying British power and superiority?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0279",
+    "doc_id": "doc_093",
+    "question": "About the Wikipedia article \"New Delhi\": Many of the architectural elements of New Delhi borrow from what sources?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0281",
+    "doc_id": "doc_094",
+    "question": "About the Wikipedia article \"Phonology\": What are the principles of phonological analysis able to be applied separately from?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0282",
+    "doc_id": "doc_094",
+    "question": "About the Wikipedia article \"Phonology\": Aside from bleeding what is an order of rules that define how pronunciation of a sound changes?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0284",
+    "doc_id": "doc_095",
+    "question": "About the Wikipedia article \"Iran\": What were the first known examples of Iranian visual art?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0285",
+    "doc_id": "doc_095",
+    "question": "About the Wikipedia article \"Iran\": Where was Nader Shan from?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0287",
+    "doc_id": "doc_096",
+    "question": "About the Wikipedia article \"Christian\": Judaism does not believe that Jesus is the what?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0288",
+    "doc_id": "doc_096",
+    "question": "About the Wikipedia article \"Christian\": What was the first state in this region to adopt Christianity?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0290",
+    "doc_id": "doc_097",
+    "question": "About the Wikipedia article \"Zhejiang\": What kilns were Longquan kilns replaced by in popularity and production?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0291",
+    "doc_id": "doc_097",
+    "question": "About the Wikipedia article \"Zhejiang\": The Japanese puppet state that occupied Zhejiang was called what?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0293",
+    "doc_id": "doc_098",
+    "question": "About the Wikipedia article \"Elevator\": \"Compensation\" is the name of the system used for what type of elevators?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0294",
+    "doc_id": "doc_098",
+    "question": "About the Wikipedia article \"Elevator\": An inclined plane with a conveyor belt describes what type of elevator?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0296",
+    "doc_id": "doc_099",
+    "question": "About the Wikipedia article \"Mesozoic\": What is the span of years for the Early Jurassic?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0297",
+    "doc_id": "doc_099",
+    "question": "About the Wikipedia article \"Mesozoic\": What continuing event began in the Middle Triassic?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0299",
+    "doc_id": "doc_100",
+    "question": "About the Wikipedia article \"Planck constant\": What is a main practical difficulty in determining n?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus3_q0300",
+    "doc_id": "doc_100",
+    "question": "About the Wikipedia article \"Planck constant\": What does Planck's law correctly predict?",
+    "added_at_scale": 100,
+    "in_fixed_set": false
+  }
+]

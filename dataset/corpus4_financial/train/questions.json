@@ -1,0 +1,502 @@
+[
+  {
+    "qid": "corpus4_q0001",
+    "doc_id": "doc_001",
+    "question": "About the AWK 2012 annual report: what was total change in unrecognized tax benefits in millions from january 1 2011 to december 31 2011?"
+  },
+  {
+    "qid": "corpus4_q0004",
+    "doc_id": "doc_002",
+    "question": "About the TROW 2009 annual report: what was the value , in millions of dollars , of net revenues in 2007?"
+  },
+  {
+    "qid": "corpus4_q0007",
+    "doc_id": "doc_003",
+    "question": "About the UPS 2006 annual report: what was the percentage total cumulative return on investment for united parcel service inc . for the five years ended 12/31/06?"
+  },
+  {
+    "qid": "corpus4_q0010",
+    "doc_id": "doc_004",
+    "question": "About the AMT 2004 annual report: what is the percentage change in aggregate rent expense from 2003 to 2004?"
+  },
+  {
+    "qid": "corpus4_q0013",
+    "doc_id": "doc_005",
+    "question": "About the CNC 2005 annual report: what was the percentage change in the allowance for uncollectible accounts from year end 2003 to 2004?"
+  },
+  {
+    "qid": "corpus4_q0016",
+    "doc_id": "doc_006",
+    "question": "About the UA 2015 annual report: in 2014 what was the percent of the sales revenues of apparel to the total revenues"
+  },
+  {
+    "qid": "corpus4_q0019",
+    "doc_id": "doc_007",
+    "question": "About the MSI 2006 annual report: what was the percent of the total long-term debt obligations that was due after 2011"
+  },
+  {
+    "qid": "corpus4_q0022",
+    "doc_id": "doc_008",
+    "question": "About the JPM 2004 annual report: in 2004 , what percent of operating earnings were allocated to commercial banking?"
+  },
+  {
+    "qid": "corpus4_q0025",
+    "doc_id": "doc_009",
+    "question": "About the UNP 2013 annual report: what is the percent of the owned and operated of the rail network route miles"
+  },
+  {
+    "qid": "corpus4_q0028",
+    "doc_id": "doc_010",
+    "question": "About the EMR 2018 annual report: for the aventics acquisition what was the ratio of price paid to annual sales?"
+  },
+  {
+    "qid": "corpus4_q0031",
+    "doc_id": "doc_011",
+    "question": "About the DRE 2002 annual report: what was the ratio of the impairment adjustment in 2001 compared to 2002"
+  },
+  {
+    "qid": "corpus4_q0034",
+    "doc_id": "doc_012",
+    "question": "About the DISCA 2011 annual report: what is the difference in millions of subscribers between discovery channel international subscribers and discovery science international subscribers?"
+  },
+  {
+    "qid": "corpus4_q0037",
+    "doc_id": "doc_013",
+    "question": "About the ADBE 2009 annual report: what is the yearly amortization rate related to trademarks?"
+  },
+  {
+    "qid": "corpus4_q0040",
+    "doc_id": "doc_014",
+    "question": "About the ETFC 2013 annual report: what percentage of total goodwill in 2012 is allocated to market making?"
+  },
+  {
+    "qid": "corpus4_q0043",
+    "doc_id": "doc_015",
+    "question": "About the UNP 2014 annual report: what percentage of total number of shares purchased were purchased in december?"
+  },
+  {
+    "qid": "corpus4_q0046",
+    "doc_id": "doc_016",
+    "question": "About the MMM 2015 annual report: in february 2016 what was the percent reduction in the board of directors authorized the repurchase to the february 2014"
+  },
+  {
+    "qid": "corpus4_q0049",
+    "doc_id": "doc_017",
+    "question": "About the PPG 2015 annual report: did 2015 r&d costs exceed advertising costs?"
+  },
+  {
+    "qid": "corpus4_q0052",
+    "doc_id": "doc_018",
+    "question": "About the ETFC 2014 annual report: what was the ratio of the s&p index to the e*trade financial corporation cumulative total return to a holder of the company 2019s common stock compared as of 2014"
+  },
+  {
+    "qid": "corpus4_q0055",
+    "doc_id": "doc_019",
+    "question": "About the AAPL 2005 annual report: what was the average effective tax rate for the three year period?"
+  },
+  {
+    "qid": "corpus4_q0058",
+    "doc_id": "doc_020",
+    "question": "About the SLG 2012 annual report: in 000 , what were proceeds from our debt obligations net of repayments under our debt obligations?"
+  },
+  {
+    "qid": "corpus4_q0061",
+    "doc_id": "doc_021",
+    "question": "About the IPG 2012 annual report: in 2013 what was the percent of future contingent acquisition obligations payable in cash for deferred acquisition payments"
+  },
+  {
+    "qid": "corpus4_q0064",
+    "doc_id": "doc_022",
+    "question": "About the MKTX 2012 annual report: by how much did the high of mktx stock increase from 2011 to march 2012?"
+  },
+  {
+    "qid": "corpus4_q0067",
+    "doc_id": "doc_023",
+    "question": "About the C 2016 annual report: as of december 31 , 2015 what was the ratio of receivables from brokers dealers and clearing organizations to payables to brokers dealers and clearing organizations?"
+  },
+  {
+    "qid": "corpus4_q0070",
+    "doc_id": "doc_024",
+    "question": "About the CDW 2015 annual report: if the anti-dilutive common shares were not excluded from the diluted weighted-average shares outstanding for the year ended december 31 , 2015 , what would the total diluted weighted-average shares outstanding be , in millions?"
+  },
+  {
+    "qid": "corpus4_q0073",
+    "doc_id": "doc_025",
+    "question": "About the ILMN 2003 annual report: what was the percent of the change shares issued under the 2000 employee stock purchase plan from 2002 to 2003"
+  },
+  {
+    "qid": "corpus4_q0076",
+    "doc_id": "doc_026",
+    "question": "About the AAP 2012 annual report: how much did the cost of sales change over from 2010 to 2012"
+  },
+  {
+    "qid": "corpus4_q0079",
+    "doc_id": "doc_027",
+    "question": "About the JKHY 2009 annual report: for the year ended june 30 , cash provided by operations increased by what percent compared to the fiscal year ended june 30 , 2008?"
+  },
+  {
+    "qid": "corpus4_q0082",
+    "doc_id": "doc_028",
+    "question": "About the V 2008 annual report: what portion of the total purchase consideration was issued at the time of the true-up?"
+  },
+  {
+    "qid": "corpus4_q0085",
+    "doc_id": "doc_029",
+    "question": "About the PKG 2005 annual report: ( in millions ) for 2004 and 2003 what were total net sales?"
+  },
+  {
+    "qid": "corpus4_q0088",
+    "doc_id": "doc_030",
+    "question": "About the TXN 2017 annual report: what was the total long-term debt retired in 2017"
+  },
+  {
+    "qid": "corpus4_q0091",
+    "doc_id": "doc_031",
+    "question": "About the AMAT 2016 annual report: what was the total amount of land owned by the company ? ( 1 acre = 43560 square feet )"
+  },
+  {
+    "qid": "corpus4_q0094",
+    "doc_id": "doc_032",
+    "question": "About the DRE 2013 annual report: what was the average cash outflows for real estate development investments from 2011 to 2013"
+  },
+  {
+    "qid": "corpus4_q0097",
+    "doc_id": "doc_033",
+    "question": "About the IP 2016 annual report: in 2017 what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2016 is due to maturities of long-term debt?"
+  },
+  {
+    "qid": "corpus4_q0100",
+    "doc_id": "doc_034",
+    "question": "About the AAPL 2015 annual report: what percentage of future minimum lease payments under noncancelable operating leases are due in 2018?"
+  },
+  {
+    "qid": "corpus4_q0103",
+    "doc_id": "doc_035",
+    "question": "About the HII 2014 annual report: what is the anticipated amount of revenues from the of the $ 21 billion total backlog as of december 31 , 2014 , to be converted into sales in 2015 in billions"
+  },
+  {
+    "qid": "corpus4_q0106",
+    "doc_id": "doc_036",
+    "question": "About the UPS 2009 annual report: what was the difference in percentage cumulative return on investment for united parcel service inc . compared to the s&p 500 index for the five year period ended 12/31/09?"
+  },
+  {
+    "qid": "corpus4_q0109",
+    "doc_id": "doc_037",
+    "question": "About the MO 2017 annual report: what are the total number of pending tobacco-related cases in united states in 2016?"
+  },
+  {
+    "qid": "corpus4_q0112",
+    "doc_id": "doc_038",
+    "question": "About the ADI 2010 annual report: what is the percentage change in the total expense related to the defined contribution plan for non-u.s employees in 2010?"
+  },
+  {
+    "qid": "corpus4_q0115",
+    "doc_id": "doc_039",
+    "question": "About the MSI 2009 annual report: what is the percent change in number of shares purchased by employees between 2008 and 2009?"
+  },
+  {
+    "qid": "corpus4_q0118",
+    "doc_id": "doc_040",
+    "question": "About the APTV 2013 annual report: what is the lowest return for the first year of the investment?"
+  },
+  {
+    "qid": "corpus4_q0121",
+    "doc_id": "doc_041",
+    "question": "About the LKQ 2012 annual report: what was the percentage of cumulative return for lkq corporation for the five years ended 12/31/2012?"
+  },
+  {
+    "qid": "corpus4_q0124",
+    "doc_id": "doc_042",
+    "question": "About the GS 2014 annual report: what is the growth rate in operating expenses in 2014?"
+  },
+  {
+    "qid": "corpus4_q0127",
+    "doc_id": "doc_043",
+    "question": "About the KIM 2014 annual report: what is the proportion of dollars at the beginning of both combined years to dollars at end of both combined years?"
+  },
+  {
+    "qid": "corpus4_q0130",
+    "doc_id": "doc_044",
+    "question": "About the SNPS 2009 annual report: what percentage of total purchase price consideration was allocated to identifiable intangible assets?"
+  },
+  {
+    "qid": "corpus4_q0133",
+    "doc_id": "doc_045",
+    "question": "About the JPM 2007 annual report: what was the percentage change in the fair value of msrs in 2007?"
+  },
+  {
+    "qid": "corpus4_q0136",
+    "doc_id": "doc_046",
+    "question": "About the SLB 2009 annual report: how many shares were repurchased in this period?"
+  },
+  {
+    "qid": "corpus4_q0139",
+    "doc_id": "doc_047",
+    "question": "About the PM 2015 annual report: what was the average total accumulated other comprehensive losses from 2013 to 2015 in millions?"
+  },
+  {
+    "qid": "corpus4_q0142",
+    "doc_id": "doc_048",
+    "question": "About the AMAT 2015 annual report: what percentage of company's property are leased and located in united states?"
+  },
+  {
+    "qid": "corpus4_q0145",
+    "doc_id": "doc_049",
+    "question": "About the BKR 2018 annual report: what is the employee stock purchase plan as a percentage of the total number of securities available for future issuance under equity compensation plans?"
+  },
+  {
+    "qid": "corpus4_q0148",
+    "doc_id": "doc_050",
+    "question": "About the RCL 2006 annual report: what was the total pension cost , in millions , from 2004-2006?"
+  },
+  {
+    "qid": "corpus4_q0151",
+    "doc_id": "doc_051",
+    "question": "About the DISCA 2012 annual report: what was the percentage cumulative total shareholder return on discb common stock from september 18 , 2008 to december 31 , 2012?"
+  },
+  {
+    "qid": "corpus4_q0154",
+    "doc_id": "doc_052",
+    "question": "About the SNPS 2006 annual report: what percentage of the total purchase price was intangible assets?"
+  },
+  {
+    "qid": "corpus4_q0157",
+    "doc_id": "doc_053",
+    "question": "About the NCLH 2017 annual report: what portion of the expected payments within the next 12 months is allocated to the repayment of long-term debt?"
+  },
+  {
+    "qid": "corpus4_q0160",
+    "doc_id": "doc_054",
+    "question": "About the NCLH 2018 annual report: how much did interest with libor change from year 1 to years 3-5?"
+  },
+  {
+    "qid": "corpus4_q0163",
+    "doc_id": "doc_055",
+    "question": "About the ORLY 2006 annual report: what is the amount of cash raised from the issuance of shares during 2016 , in millions?"
+  },
+  {
+    "qid": "corpus4_q0166",
+    "doc_id": "doc_056",
+    "question": "About the OKE 2007 annual report: what were the increased one time benefits from non-cash charges from 2006 to 2007?"
+  },
+  {
+    "qid": "corpus4_q0169",
+    "doc_id": "doc_057",
+    "question": "About the UNP 2009 annual report: what was the net working capital surplus for 2008 and 2009 , in millions?"
+  },
+  {
+    "qid": "corpus4_q0172",
+    "doc_id": "doc_058",
+    "question": "About the HOLX 2003 annual report: if all outstanding options warrants and rights were exercised what would be the total cash inflow?"
+  },
+  {
+    "qid": "corpus4_q0175",
+    "doc_id": "doc_059",
+    "question": "About the CDW 2014 annual report: if you held 1000 shares on may 30 , 2014 , how much would you receive in dividends?"
+  },
+  {
+    "qid": "corpus4_q0178",
+    "doc_id": "doc_060",
+    "question": "About the VLO 2012 annual report: what was the biggest decline , in percentage , from 2007-2008 , among the four groups?"
+  },
+  {
+    "qid": "corpus4_q0181",
+    "doc_id": "doc_061",
+    "question": "About the ZBH 2017 annual report: percent change in fair value of beginning assets in this time period?"
+  },
+  {
+    "qid": "corpus4_q0184",
+    "doc_id": "doc_062",
+    "question": "About the PPG 2018 annual report: what was the change in research and development net in millions from 2016 to 2017?"
+  },
+  {
+    "qid": "corpus4_q0187",
+    "doc_id": "doc_063",
+    "question": "About the IPG 2017 annual report: what is the percentage decrease in total contingent acquisition payments from 2018-2019?"
+  },
+  {
+    "qid": "corpus4_q0190",
+    "doc_id": "doc_064",
+    "question": "About the MSI 2008 annual report: what was the ratio of the segment net sales in 2008 to 2006"
+  },
+  {
+    "qid": "corpus4_q0193",
+    "doc_id": "doc_065",
+    "question": "About the DISCA 2017 annual report: how many combined subscribers and viewers in millions do the top 2 fta distributed television services quest and dsport have?"
+  },
+  {
+    "qid": "corpus4_q0196",
+    "doc_id": "doc_066",
+    "question": "About the HIG 2008 annual report: what is the net income reported in 2007 , ( in millions ) ?"
+  },
+  {
+    "qid": "corpus4_q0199",
+    "doc_id": "doc_067",
+    "question": "About the ETR 2004 annual report: what are the deferred fuel cost revisions as a percentage of the increase in fuel cost recovery revenues?"
+  },
+  {
+    "qid": "corpus4_q0202",
+    "doc_id": "doc_068",
+    "question": "About the RE 2017 annual report: what is the percentage change in unaffiliated life insurance company from 2016 to 2017?"
+  },
+  {
+    "qid": "corpus4_q0205",
+    "doc_id": "doc_069",
+    "question": "About the KIM 2008 annual report: what is the total of the company 2019s future minimum revenues under the terms of all non-cancelable tenant sublease from 2009-2011 , in millions?\\\\n"
+  },
+  {
+    "qid": "corpus4_q0208",
+    "doc_id": "doc_070",
+    "question": "About the JKHY 2011 annual report: what percent of notes payable including accrued interest is due in less than one year?"
+  },
+  {
+    "qid": "corpus4_q0211",
+    "doc_id": "doc_071",
+    "question": "About the DG 2009 annual report: how much of the purchase price was allocated to intangibles?"
+  },
+  {
+    "qid": "corpus4_q0214",
+    "doc_id": "doc_072",
+    "question": "About the BDX 2019 annual report: what is the average net pension cost for 2017-2019 , in millions?"
+  },
+  {
+    "qid": "corpus4_q0217",
+    "doc_id": "doc_073",
+    "question": "About the INTC 2017 annual report: what was the percentage change in net cash provided by operating activities from 2015 to 2016?"
+  },
+  {
+    "qid": "corpus4_q0220",
+    "doc_id": "doc_074",
+    "question": "About the CDNS 2015 annual report: what is the rate of return in nasdaq of an investment from 2010 to 2011?"
+  },
+  {
+    "qid": "corpus4_q0223",
+    "doc_id": "doc_075",
+    "question": "About the UPS 2007 annual report: what is the rate of return of an investment in ups from 2002 to 2003?"
+  },
+  {
+    "qid": "corpus4_q0226",
+    "doc_id": "doc_076",
+    "question": "About the AAPL 2006 annual report: what was the 2005 tax expense?"
+  },
+  {
+    "qid": "corpus4_q0229",
+    "doc_id": "doc_077",
+    "question": "About the DVN 2007 annual report: what was devon's average translation adjustments included in accumulated other comprehensive income ( in millions ) from 2004 through 2007?"
+  },
+  {
+    "qid": "corpus4_q0232",
+    "doc_id": "doc_078",
+    "question": "About the EMN 2016 annual report: what was the average expected dividend yield from 2014 to 2016"
+  },
+  {
+    "qid": "corpus4_q0235",
+    "doc_id": "doc_079",
+    "question": "About the DVN 2014 annual report: what percentage of total proved undeveloped resources as of dec 31 , 2014 does extensions and discoveries and proved undeveloped resources as of dec 31 , 2013 account for?"
+  },
+  {
+    "qid": "corpus4_q0238",
+    "doc_id": "doc_080",
+    "question": "About the GPN 2013 annual report: what portion of the future minimum lease payments are due in the next 12 months?"
+  },
+  {
+    "qid": "corpus4_q0241",
+    "doc_id": "doc_081",
+    "question": "About the GPN 2014 annual report: what percent of assets for the acquisition of paypros was deductible for taxes?"
+  },
+  {
+    "qid": "corpus4_q0244",
+    "doc_id": "doc_082",
+    "question": "About the UAA 2016 annual report: what is the debt-to-equity ratio in 2016?"
+  },
+  {
+    "qid": "corpus4_q0247",
+    "doc_id": "doc_083",
+    "question": "About the MAS 2012 annual report: what was the percentage change in the company's warranty liability from 2011 to 2012?"
+  },
+  {
+    "qid": "corpus4_q0250",
+    "doc_id": "doc_084",
+    "question": "About the BKNG 2018 annual report: what was the difference in percentage change in booking holding inc . and nasdaq composite index for the five years ended 2018?"
+  },
+  {
+    "qid": "corpus4_q0253",
+    "doc_id": "doc_085",
+    "question": "About the TROW 2008 annual report: what was the total occupancy and facility costs together with depreciation expense in 2007 , in millions of dollars?"
+  },
+  {
+    "qid": "corpus4_q0256",
+    "doc_id": "doc_086",
+    "question": "About the AWK 2018 annual report: what is total intangible asset amortization expense ( millions ) for the years ended december 31 , 2018 , 2017 and 2016?"
+  },
+  {
+    "qid": "corpus4_q0259",
+    "doc_id": "doc_087",
+    "question": "About the AES 2001 annual report: was the caribbean segment revenue increase greater than the south american growth ?"
+  },
+  {
+    "qid": "corpus4_q0262",
+    "doc_id": "doc_088",
+    "question": "About the HUM 2005 annual report: what is the total value of assets , in thousands?"
+  },
+  {
+    "qid": "corpus4_q0265",
+    "doc_id": "doc_089",
+    "question": "About the IPG 2006 annual report: what amount of interest expense was avoided per year by switching the 201c4.50% ( 201c4.50 % ) notes 201d with the 201c4.25% ( 201c4.25 % ) notes 201d?"
+  },
+  {
+    "qid": "corpus4_q0268",
+    "doc_id": "doc_090",
+    "question": "About the LKQ 2009 annual report: at december 2009 what was the range between the carrying and the fair value of our term loans"
+  },
+  {
+    "qid": "corpus4_q0271",
+    "doc_id": "doc_091",
+    "question": "About the MAS 2013 annual report: what was the percentage cumulative total shareholder return on masco common stock for the five year period ended 2013?"
+  },
+  {
+    "qid": "corpus4_q0274",
+    "doc_id": "doc_092",
+    "question": "About the UNP 2007 annual report: during the fourth quarter of 2007 what was the percent of the total number of shares purchased in november"
+  },
+  {
+    "qid": "corpus4_q0277",
+    "doc_id": "doc_093",
+    "question": "About the DVN 2011 annual report: what was the percent of the proved undeveloped reserves in u.s . onshore as of december 31 2010 in north america"
+  },
+  {
+    "qid": "corpus4_q0280",
+    "doc_id": "doc_094",
+    "question": "About the EXPD 2018 annual report: what is the highest return rate for the first year of the investment?"
+  },
+  {
+    "qid": "corpus4_q0283",
+    "doc_id": "doc_095",
+    "question": "About the LLY 2008 annual report: what percentage of the total purchase price was comprised of developed product technology ( cialis ) ?"
+  },
+  {
+    "qid": "corpus4_q0286",
+    "doc_id": "doc_096",
+    "question": "About the ADI 2009 annual report: what is the the interest expense in 2009?"
+  },
+  {
+    "qid": "corpus4_q0289",
+    "doc_id": "doc_097",
+    "question": "About the GPN 2008 annual report: what percentage of the future lease payments is has to be paid in 2009?"
+  },
+  {
+    "qid": "corpus4_q0292",
+    "doc_id": "doc_098",
+    "question": "About the EW 2014 annual report: what was the affect of the change in accounting principles on differed income taxes in millions?"
+  },
+  {
+    "qid": "corpus4_q0295",
+    "doc_id": "doc_099",
+    "question": "About the LMT 2013 annual report: what was the difference in the weighted average grant-date fair value per share between 2012 and 2013?\\\\n"
+  },
+  {
+    "qid": "corpus4_q0298",
+    "doc_id": "doc_100",
+    "question": "About the NKE 2009 annual report: what is the total amount , in millions of dollars , outstanding in 2009?"
+  }
+]

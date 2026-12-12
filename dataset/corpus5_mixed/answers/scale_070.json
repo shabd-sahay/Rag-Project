@@ -1,0 +1,2071 @@
+[
+  {
+    "qid": "corpus5_q0002",
+    "doc_id": "doc_001",
+    "original_question": "What were Mortimer's brothers doing while their sister lay dead?",
+    "answer": "laughing and singing",
+    "aliases": [
+      "The brothers were laughing and singing."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0003",
+    "doc_id": "doc_001",
+    "original_question": "Why are Holmes and Dr. Watson in Cornwall?",
+    "answer": "For Holmes' health.",
+    "aliases": [
+      "For Holmes's health."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0005",
+    "doc_id": "doc_002",
+    "original_question": "What archaic name was mentioned in 878",
+    "answer": "The archaic name Somersetshire was mentioned in the Chronicle's entry for 878",
+    "aliases": [],
+    "evidence": [
+      "The people of Somerset are mentioned in the Anglo-Saxon Chronicle's entry for AD 845, in the inflected form \"Sumursætum\", and the county is recorded in the entry for 1015 using the same name. The archaic name Somersetshire was mentioned in the Chronicle's entry for 878. Although \"Somersetshire\" was in common use as an alternative name for the county, it went out of fashion in the late 19th century, and is no longer used possibly due to the adoption of \"Somerset\" as the county's official name after the establishment of the county council in 1889. As with other counties not ending in \"shire,\" the suffix was superfluous, as there was no need to differentiate between the county and a town within it."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0006",
+    "doc_id": "doc_002",
+    "original_question": "What are some uses for Blue Lias",
+    "answer": "Blue Lias has been used locally as a building stone and as a raw material for lime mortar and Portland cement",
+    "aliases": [],
+    "evidence": [
+      "The county has a long tradition of supplying freestone and building stone. Quarries at Doulting supplied freestone used in the construction of Wells Cathedral. Bath stone is also widely used. Ralph Allen promoted its use in the early 18th century, as did Hans Price in the 19th century, but it was used long before then. It was mined underground at Combe Down and Bathampton Down Mines, and as a result of cutting the Box Tunnel, at locations in Wiltshire such as Box. Bath stone is still used on a reduced scale today, but more often as a cladding rather than a structural material. Further south, Hamstone is the colloquial name given to stone from Ham Hill, which is also widely used in the construction industry. Blue Lias has been used locally as a building stone and as a raw material for lime mortar and Portland cement. Until the 1960s, Puriton had Blue Lias stone quarries, as did several other Polden villages. Its quarries also supplied a cement factory at Dunball, adjacent to the King's Sedgemoor Drain. Its derelict, early 20th century remains, was removed when the M5 motorway was constructed in the mid-1970s. Since the 1920s, the county has supplied aggregates. Foster Yeoman is Europe's large supplier of limestone aggregates, with quarries at Merehead Quarry. It has a dedicated railway operation, Mendip Rail, which is used to transport aggregates by rail from a group of Mendip quarries."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0008",
+    "doc_id": "doc_003",
+    "original_question": "How does the model circumvent the lack of supporting facts during training?",
+    "answer": "the input fusion layer to allow interactions between input facts and a novel attention based GRU that allows for logical reasoning over ordered inputs.",
+    "aliases": [],
+    "evidence": [
+      "We have proposed new modules for the DMN framework to achieve strong results without supervision of supporting facts. These improvements include the input fusion layer to allow interactions between input facts and a novel attention based GRU that allows for logical reasoning over ordered inputs. Our resulting model obtains state of the art results on both the VQA dataset and the bAbI-10k text question-answering dataset, proving the framework can be generalized across input domains."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0009",
+    "doc_id": "doc_003",
+    "original_question": "Does the DMN+ model establish state-of-the-art ?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "We have proposed new modules for the DMN framework to achieve strong results without supervision of supporting facts. These improvements include the input fusion layer to allow interactions between input facts and a novel attention based GRU that allows for logical reasoning over ordered inputs. Our resulting model obtains state of the art results on both the VQA dataset and the bAbI-10k text question-answering dataset, proving the framework can be generalized across input domains."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0011",
+    "doc_id": "doc_004",
+    "original_question": "Who is William Dare's father?",
+    "answer": "His father is Captain De Stancy",
+    "aliases": [
+      "Captain De Stancy"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0012",
+    "doc_id": "doc_004",
+    "original_question": "What happens to Paula's castle?",
+    "answer": "It burns down but Somerset vows to build a new, modern one.",
+    "aliases": [
+      "The castle is burnt"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0014",
+    "doc_id": "doc_005",
+    "original_question": "what is the total percentage of unamortized discount relative to the principal amount of notes?",
+    "answer": "16.1%",
+    "aliases": [],
+    "evidence": [
+      "| unamortized discount | -277947 ( 277947 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0015",
+    "doc_id": "doc_005",
+    "original_question": "what percent of future minimum lease payments are projected to be paid off in 2016?",
+    "answer": "22.4%",
+    "aliases": [],
+    "evidence": [
+      "| fiscal 2016 | 1854 |",
+      "| total | $ 8290 |",
+      "future minimum lease payments , including principal and interest , under this lease were as follows at september 24 , 2011: ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0017",
+    "doc_id": "doc_006",
+    "original_question": "Does the query-bag matching model use a neural network?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "In the following subsections, we will introduce our proposed Query-bag Matching (QBM) model which output is the matching probability indicating whether the query and bag are asking the same questions. The basic Q-Q (query-question) matching model hybrid CNN (hCNN) BIBREF5 is presented as the background. Then we will show the base model and its two components designed to promote the performance: Mutual Coverage and Bag Representation. For better understanding, the whole model is shown in Figure FIGREF2.",
+      "After getting the Q-Q matching representation $r_i$, we combine the $\\lbrace r_1, \\dots , r_n\\rbrace $ by element-wise max and mean pooling in order to get $r_p$ to represent the query-bag matching representation: rp = [ max_pooling { r1, ..., rn }; mean_pooling { r1, ..., rn } ] where [;] denotes concatenation. After that, an MLP with softmax is applied to predict whether the query and the bag is asking the same question. Finally, the loss function minimizes the cross entropy of the training data. Due to the out-of-order of the bag, we do not model the bag representation by CNN or LSTM, and experiments show the pooling-based method works well."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0018",
+    "doc_id": "doc_006",
+    "original_question": "What datasets are used in experiments?",
+    "answer": "the AliMe and Quora dataset",
+    "aliases": [],
+    "evidence": [
+      "We conduct experiments on the AliMe and Quora dataset for the query-bag matching based information-seeking conversation. Compared with baselines, we verify the effectiveness of our model. Our model obtains 0.05 and 0.03 $\\text{R}_{10}@1$ gains comparing to the strongest baseline in the two datasets. The ablation study shows the usefulness of the components. The contributions in this paper are summarized as follows: 1) To the best of our knowledge, we are the first to adopt query-bag matching in the information-seeking conversation. 2) We propose the mutual coverage model to measure the information coverage in the query-bag matching. 3) We release the composite Quora dataset to facilitate the research in this area."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0020",
+    "doc_id": "doc_007",
+    "original_question": "What was the governing body of the Hindu states?",
+    "answer": "Mantranga",
+    "aliases": [],
+    "evidence": [
+      "Indian political philosophy evolved in ancient times and demarcated a clear distinction between (1) nation and state (2) religion and state. The constitutions of Hindu states evolved over time and were based on political and legal treatises and prevalent social institutions. The institutions of state were broadly divided into governance, administration, defense, law and order. Mantranga, the principal governing body of these states, consisted of the King, Prime Minister, Commander in chief of army, Chief Priest of the King. The Prime Minister headed the committee of ministers along with head of executive (Maha Amatya)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0021",
+    "doc_id": "doc_007",
+    "original_question": "What is often considered valuable for generating a new set of philosophical problems?",
+    "answer": "The liberal-communitarian debate",
+    "aliases": [],
+    "evidence": [
+      "Another debate developed around the (distinct) criticisms of liberal political theory made by Michael Walzer, Michael Sandel and Charles Taylor. The liberal-communitarian debate is often considered valuable for generating a new set of philosophical problems, rather than a profound and illuminating clash of perspective.These and other communitarians (such as Alasdair MacIntyre and Daniel A. Bell) argue that, contra liberalism, communities are prior to individuals and therefore should be the center of political focus. Communitarians tend to support greater local control as well as economic and social policies which encourage the growth of social capital."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0023",
+    "doc_id": "doc_008",
+    "original_question": "what was the lowest yearly revenues applicable to discontinued operations?",
+    "answer": "188",
+    "aliases": [],
+    "evidence": [
+      "| revenues applicable to discontinued operations | $ 188 | $ 439 | $ 456 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0024",
+    "doc_id": "doc_008",
+    "original_question": "what would the effect on other postretirement benefit obligations be if there was a 2-percent point decrease?",
+    "answer": "144",
+    "aliases": [],
+    "evidence": [
+      "| effect on other postretirement benefit obligations | 88 | 72 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0026",
+    "doc_id": "doc_009",
+    "original_question": "What adjective describes how our eyes function without a tool like a microscope to help?",
+    "answer": "unaided",
+    "aliases": [],
+    "evidence": [
+      "In the diffuse-porous woods, the demarcation between rings is not always so clear and in some cases is almost (if not entirely) invisible to the unaided eye. Conversely, when there is a clear demarcation there may not be a noticeable difference in structure within the growth ring."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0027",
+    "doc_id": "doc_009",
+    "original_question": "Which parts of tools are sometimes made out of wood?",
+    "answer": "handles",
+    "aliases": [],
+    "evidence": [
+      "Wood has always been used extensively for furniture, such as chairs and beds. It is also used for tool handles and cutlery, such as chopsticks, toothpicks, and other utensils, like the wooden spoon."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0029",
+    "doc_id": "doc_010",
+    "original_question": "Do the people studied in different research perform as well after stress as they did before becoming in contact with stressful situations?",
+    "answer": "When subjects are asked to complete a learning task after short term exposure they have often difficulties",
+    "aliases": [],
+    "evidence": [
+      "The more long term the exposure to stress is, the more impact it may have. However, short term exposure to stress also causes impairment in memory by interfering with the function of the hippocampus. Research shows that subjects placed in a stressful situation for a short amount of time still have blood glucocorticoid levels that have increased drastically when measured after the exposure is completed. When subjects are asked to complete a learning task after short term exposure they have often difficulties. Prenatal stress also hinders the ability to learn and memorize by disrupting the development of the hippocampus and can lead to unestablished long term potentiation in the offspring of severely stressed parents. Although the stress is applied prenatally, the offspring show increased levels of glucocorticoids when they are subjected to stress later on in life."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0030",
+    "doc_id": "doc_010",
+    "original_question": "Which drugs seemed to help someone remember earlier events?",
+    "answer": "cortisol or epinephrine",
+    "aliases": [],
+    "evidence": [
+      "Hebb distinguished between short-term and long-term memory. He postulated that any memory that stayed in short-term storage for a long enough time would be consolidated into a long-term memory. Later research showed this to be false. Research has shown that direct injections of cortisol or epinephrine help the storage of recent experiences. This is also true for stimulation of the amygdala. This proves that excitement enhances memory by the stimulation of hormones that affect the amygdala. Excessive or prolonged stress (with prolonged cortisol) may hurt memory storage. Patients with amygdalar damage are no more likely to remember emotionally charged words than nonemotionally charged ones. The hippocampus is important for explicit memory. The hippocampus is also important for memory consolidation. The hippocampus receives input from different parts of the cortex and sends its output out to different parts of the brain also. The input comes from secondary and tertiary sensory areas that have processed the information a lot already. Hippocampal damage may also cause memory loss and problems with memory storage. This memory loss includes, retrograde amnesia which is the loss of memory for events that occurred shortly before the time of brain damage."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0032",
+    "doc_id": "doc_011",
+    "original_question": "Why was Clifford depressed?",
+    "answer": "He was isolation from humanity and lost his youth in prison.",
+    "aliases": [
+      "He completed a 30 year murder sentence for something he didn't do"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0033",
+    "doc_id": "doc_011",
+    "original_question": "How long did Clifford serve time for man slaughter ?",
+    "answer": "30 years.",
+    "aliases": [
+      "thirty years"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0035",
+    "doc_id": "doc_012",
+    "original_question": "What was the new monthly minimum wage in Sichuan by January 2008?",
+    "answer": "450 yuan",
+    "aliases": [],
+    "evidence": [
+      "The Sichuan government raised the minimum wage in the province by 12.5 percent at the end of December 2007. The monthly minimum wage went up from 400 to 450 yuan, with a minimum of 4.9 yuan per hour for part-time work, effective 26 December 2007. The government also reduced the four-tier minimum wage structure to three. The top tier mandates a minimum of 650 yuan per month, or 7.1 yuan per hour. National law allows each province to set minimum wages independently, but with a floor of 450 yuan per month."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0036",
+    "doc_id": "doc_012",
+    "original_question": "The Shu were an ally of who, according to the Book of Documents?",
+    "answer": "the Zhou",
+    "aliases": [],
+    "evidence": [
+      "The existence of the early state of Shu was poorly recorded in the main historical records of China. It was, however, referred to in the Book of Documents as an ally of the Zhou. Accounts of Shu exist mainly as a mixture of mythological stories and historical legends recorded in local annals such as the Chronicles of Huayang compiled in the Jin dynasty (265–420), with folk stories such as that of Emperor Duyu (杜宇) who taught the people agriculture and transformed himself into a cuckoo after his death. The existence of a highly developed civilization with an independent bronze industry in Sichuan eventually came to light with an archaeological discovery in 1986 at a small village named Sanxingdui in Guanghan, Sichuan. This site, believed to be an ancient city of Shu, was initially discovered by a local farmer in 1929 who found jade and stone artefacts. Excavations by archaeologists in the area yielded few significant finds until 1986 when two major sacrificial pits were found with spectacular bronze items as well as artefacts in jade, gold, earthenware, and stone. This and other discoveries in Sichuan contest the conventional historiography that the local culture and technology of Sichuan were undeveloped in comparison to the technologically and culturally \"advanced\" Yellow River valley of north-central China. The name Shu continues to be used to refer to Sichuan in subsequent periods in Chinese history up to the present day."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0038",
+    "doc_id": "doc_013",
+    "original_question": "what was the percent of the accounts receivable of the net assets acquired",
+    "answer": "7.6%",
+    "aliases": [],
+    "evidence": [
+      "| net assets acquired | $ 1266 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0039",
+    "doc_id": "doc_013",
+    "original_question": "what was the percentage change in the net cash used in financing activities from 2004 to 2005",
+    "answer": "45.2%",
+    "aliases": [],
+    "evidence": [
+      "| net cash used in financing activities | $ -3679 ( 3679 ) | $ -2534 ( 2534 ) | $ -1627 ( 1627 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0041",
+    "doc_id": "doc_014",
+    "original_question": "Did they experiment on this dataset?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "In contrast, we propose in this work HotelRec, a novel large-scale hotel recommendation dataset based on hotel reviews from TripAdvisor, and containing approximately 50 million reviews. A sample review is shown in Figure FIGREF1. To the best of our knowledge, HotelRec is the largest publicly available hotel review dataset (at least 60 times larger than previous datasets). Furthermore, we analyze various aspects of the HotelRec dataset and benchmark the performance of different models on two tasks: rating prediction and recommendation performance. Although reasonable performance is achieved by a state-of-the-art method, there is still room for improvement. We believe that HotelRec will offer opportunities to apply and develop new large recommender systems, and push furthermore the recommendation for hotels, which differs from traditional datasets."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0042",
+    "doc_id": "doc_014",
+    "original_question": "Are the recommendations specific to a region?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "Relating to the items, there are $365\\,056$ hotels, which is roughly 60 times smaller than the number of users. This ratio is also consistent with other datasets BIBREF14, BIBREF15."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0044",
+    "doc_id": "doc_015",
+    "original_question": "What automatic metrics are used to measure performance of the system?",
+    "answer": "BLEU scores and the slot error rate (ERR)",
+    "aliases": [],
+    "evidence": [
+      "Following BIBREF3, BLEU scores and the slot error rate (ERR) are reported. BLEU score evaluates how natural the generated utterance is compared with human readers. ERR measures the exact matching of the slot tokens in the candidate utterances. $\\text{ERR}=(p+q)/M$, where $M$ is the total number of slots in the dialog act, and $p$, $q$ is the number of missing and redundant slots in the given realisation. For each dialog act, we generate five utterances and select the top one with the lowest ERR as the final output."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0045",
+    "doc_id": "doc_015",
+    "original_question": "What was the criteria for human evaluation?",
+    "answer": "to judge each utterance from 1 (bad) to 3 (good) in terms of informativeness and naturalness",
+    "aliases": [],
+    "evidence": [
+      "We conducted the human evaluation using Amazon Mechanical Turk to assess subjective quality. We recruit master level workers (who have good prior approval rates) to perform a human comparison between generated responses from two systems (which are randomly sampled from comparison systems). The workers are required to judge each utterance from 1 (bad) to 3 (good) in terms of informativeness and naturalness. Informativeness indicates the extent to which generated utterance contains all the information specified in the dialog act. Naturalness denotes whether the utterance is as natural as a human does. To reduce judgement bias, we distribute each question to three different workers. Finally, we collected in total of 5800 judges."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0047",
+    "doc_id": "doc_016",
+    "original_question": "What language displaced Middle Iranian as the court's official tongue?",
+    "answer": "Dari",
+    "aliases": [],
+    "evidence": [
+      "Following the Islamic Conquest of Persia (Iran), there were important changes in the role of the different dialects within the Persian Empire. The old prestige form of Middle Iranian, also known as Pahlavi, was replaced by a new standard dialect called Dari as the official language of the court. The name Dari comes from the word darbâr (دربار), which refers to the royal court, where many of the poets, protagonists, and patrons of the literature flourished. The Saffarid dynasty in particular was the first in a line of many dynasties to officially adopt the new language in 875 CE. Dari may have been heavily influenced by regional dialects of eastern Iran, whereas the earlier Pahlavi standard was based more on western dialects. This new prestige dialect became the basis of Standard New Persian. Medieval Iranian scholars such as Abdullah Ibn al-Muqaffa (8th century) and Ibn al-Nadim (10th century) associated the term \"Dari\" with the eastern province of Khorasan, while they used the term \"Pahlavi\" to describe the dialects of the northwestern areas between Isfahan and Azerbaijan, and \"Pârsi\" (\"Persian\" proper) to describe the Dialects of Fars. They also noted that the unofficial language of the royalty itself was yet another dialect, \"Khuzi\", associated with the western province of Khuzestan."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0048",
+    "doc_id": "doc_016",
+    "original_question": "Who first used the term Irano-Aryan?",
+    "answer": "Robert Needham Cust",
+    "aliases": [],
+    "evidence": [
+      "The use of the term for the Iranian language family was introduced in 1836 by Christian Lassen. Robert Needham Cust used the term Irano-Aryan in 1878, and Orientalists such as George Abraham Grierson and Max Müller contrasted Irano-Aryan (Iranian) and Indo-Aryan (Indic). Some recent scholarship, primarily in German, has revived this convention."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0050",
+    "doc_id": "doc_017",
+    "original_question": "What does the Traveller see freezing ?",
+    "answer": "The earth",
+    "aliases": [
+      "Earth."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0051",
+    "doc_id": "doc_017",
+    "original_question": "What kind of diet do the Eloi have?",
+    "answer": "Furgivorous diet.",
+    "aliases": [
+      "frugivorous"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0053",
+    "doc_id": "doc_018",
+    "original_question": "Which suspicion does Dr. Merkel confirm?",
+    "answer": "That Charity is pregnant.",
+    "aliases": [
+      "Ruth is pregnant."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0054",
+    "doc_id": "doc_018",
+    "original_question": "What does Mr. Royall tell Harney when he notices how close Harney and Charity become?",
+    "answer": "Mr. Royall tells Harney he may no longer board with him.",
+    "aliases": [
+      "He can no longer live in his house."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0056",
+    "doc_id": "doc_019",
+    "original_question": "Whose First Law of Motion says that unless acted upon be forces, objects would continue to move at a constant velocity?",
+    "answer": "Newton",
+    "aliases": [
+      "Newton's"
+    ],
+    "evidence": [
+      "Newton's First Law of Motion states that objects continue to move in a state of constant velocity unless acted upon by an external net force or resultant force. This law is an extension of Galileo's insight that constant velocity was associated with a lack of net force (see a more detailed description of this below). Newton proposed that every object with mass has an innate inertia that functions as the fundamental equilibrium \"natural state\" in place of the Aristotelian idea of the \"natural state of rest\". That is, the first law contradicts the intuitive Aristotelian belief that a net force is required to keep an object moving with constant velocity. By making rest physically indistinguishable from non-zero constant velocity, Newton's First Law directly connects inertia with the concept of relative velocities. Specifically, in systems where objects are moving with different velocities, it is impossible to determine which object is \"in motion\" and which object is \"at rest\". In other words, to phrase matters more technically, the laws of physics are the same in every inertial frame of reference, that is, in all frames related by a Galilean transformation."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0057",
+    "doc_id": "doc_019",
+    "original_question": "What magnetic and electric force acts on a charge?",
+    "answer": "unified electromagnetic",
+    "aliases": [
+      "unified electromagnetic force",
+      "electromagnetic"
+    ],
+    "evidence": [
+      "Through combining the definition of electric current as the time rate of change of electric charge, a rule of vector multiplication called Lorentz's Law describes the force on a charge moving in a magnetic field. The connection between electricity and magnetism allows for the description of a unified electromagnetic force that acts on a charge. This force can be written as a sum of the electrostatic force (due to the electric field) and the magnetic force (due to the magnetic field). Fully stated, this is the law:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0059",
+    "doc_id": "doc_020",
+    "original_question": "What can people owning both a PC and 360 do?",
+    "answer": "stream media",
+    "aliases": [],
+    "evidence": [
+      "The Xbox 360 features an online service, Xbox Live, which was expanded from its previous iteration on the original Xbox and received regular updates during the console's lifetime. Available in free and subscription-based varieties, Xbox Live allows users to: play games online; download games (through Xbox Live Arcade) and game demos; purchase and stream music, television programs, and films through the Xbox Music and Xbox Video portals; and access third-party content services through media streaming applications. In addition to online multimedia features, the Xbox 360 allows users to stream media from local PCs. Several peripherals have been released, including wireless controllers, expanded hard drive storage, and the Kinect motion sensing camera. The release of these additional services and peripherals helped the Xbox brand grow from gaming-only to encompassing all multimedia, turning it into a hub for living-room computing entertainment."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0060",
+    "doc_id": "doc_020",
+    "original_question": "The Zune video marketplace was merged with what Live feature?",
+    "answer": "Xbox Live Video Store",
+    "aliases": [],
+    "evidence": [
+      "On May 26, 2009, Microsoft announced the future release of the Zune HD (in the fall of 2009), the next addition to the Zune product range. This is of an impact on the Xbox Live Video Store as it was also announced that the Zune Video Marketplace and the Xbox Live Video Store will be merged to form the Zune Marketplace, which will be arriving on Xbox Live in 7 countries initially, the United Kingdom, the United States, France, Italy, Germany, Ireland and Spain. Further details were released at the Microsoft press conference at E3 2009."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0062",
+    "doc_id": "doc_021",
+    "original_question": "what was the change in the reinsurance receivables and premium receivables from 2014 to 2013 in thousands",
+    "answer": "-408",
+    "aliases": [],
+    "evidence": [
+      "| reinsurance receivables and premium receivables | $ 29497 | $ 29905 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0063",
+    "doc_id": "doc_021",
+    "original_question": "what are the total pre-tax catastrophe losses in the last 3 years?\\\\n",
+    "answer": "667.2",
+    "aliases": [],
+    "evidence": [
+      "| 2014 | $ 62.2 |",
+      "| 2013 | 195.0 |",
+      "| 2012 | 410.0 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0065",
+    "doc_id": "doc_022",
+    "original_question": "what are the total consolidated assets in 2006?",
+    "answer": "108288.9",
+    "aliases": [],
+    "evidence": [
+      "| total cross-border outstandings | $ 17027 | $ 9746 | $ 10809 |",
+      "the total cross-border outstandings presented in the table represented 12% ( 12 % ) , 9% ( 9 % ) and 11% ( 11 % ) of our consolidated total assets as of december 31 , 2007 , 2006 and 2005 , respectively ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0066",
+    "doc_id": "doc_022",
+    "original_question": "what was the value of the company's consolidated total assets , in millions of dollars , as of december 31 , 2007?",
+    "answer": "141891",
+    "aliases": [],
+    "evidence": [
+      "| total cross-border outstandings | $ 17027 | $ 9746 | $ 10809 |",
+      "the total cross-border outstandings presented in the table represented 12% ( 12 % ) , 9% ( 9 % ) and 11% ( 11 % ) of our consolidated total assets as of december 31 , 2007 , 2006 and 2005 , respectively ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0068",
+    "doc_id": "doc_023",
+    "original_question": "In what region of Hyderabad is Mecca Masjid?",
+    "answer": "south central Hyderabad",
+    "aliases": [],
+    "evidence": [
+      "Many historic and tourist sites lie in south central Hyderabad, such as the Charminar, the Mecca Masjid, the Salar Jung Museum, the Nizam's Museum, the Falaknuma Palace, and the traditional retail corridor comprising the Pearl Market, Laad Bazaar and Madina Circle. North of the river are hospitals, colleges, major railway stations and business areas such as Begum Bazaar, Koti, Abids, Sultan Bazaar and Moazzam Jahi Market, along with administrative and recreational establishments such as the Reserve Bank of India, the Telangana Secretariat, the Hyderabad Mint, the Telangana Legislature, the Public Gardens, the Nizam Club, the Ravindra Bharathi, the State Museum, the Birla Temple and the Birla Planetarium."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0069",
+    "doc_id": "doc_023",
+    "original_question": "What was the Hyderabad region known as under the Chalukya dynasty?",
+    "answer": "Golkonda (Golla Konda-\"shepherd's hill\")",
+    "aliases": [],
+    "evidence": [
+      "Archaeologists excavating near the city have unearthed Iron Age sites that may date from 500 BCE. The region comprising modern Hyderabad and its surroundings was known as Golkonda (Golla Konda-\"shepherd's hill\"), and was ruled by the Chalukya dynasty from 624 CE to 1075 CE. Following the dissolution of the Chalukya empire into four parts in the 11th century, Golkonda came under the control of the Kakatiya dynasty from 1158, whose seat of power was at Warangal, 148 km (92 mi) northeast of modern Hyderabad."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0071",
+    "doc_id": "doc_024",
+    "original_question": "What is the name of his perfume shop?",
+    "answer": "Le Raine des Roses",
+    "aliases": [
+      "La Reine des Roses"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0072",
+    "doc_id": "doc_024",
+    "original_question": "In which year did the story start?",
+    "answer": "1819",
+    "aliases": [
+      "1819."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0074",
+    "doc_id": "doc_025",
+    "original_question": "What does the mountain dialect discusses?",
+    "answer": "Mountain Speech.",
+    "aliases": [
+      "Mountain speech."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0075",
+    "doc_id": "doc_025",
+    "original_question": "Who are Mr. and Mrs. Ferris?",
+    "answer": "They are a couple who traversed the crest of the central and Eastern Smoky Mountains.",
+    "aliases": [
+      "They travelled across the Smokies to Mount Guyote for plant specimens."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0077",
+    "doc_id": "doc_026",
+    "original_question": "Where was the 1857 riot?",
+    "answer": "Buckland Valley",
+    "aliases": [
+      "Buckland Valley near Bright"
+    ],
+    "evidence": [
+      "Immigrants arrived from all over the world to search for gold, especially from Ireland and China. Many Chinese miners worked in Victoria, and their legacy is particularly strong in Bendigo and its environs. Although there was some racism directed at them, there was not the level of anti-Chinese violence that was seen at the Lambing Flat riots in New South Wales. However, there was a riot at Buckland Valley near Bright in 1857. Conditions on the gold fields were cramped and unsanitary; an outbreak of typhoid at Buckland Valley in 1854 killed over 1,000 miners."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0078",
+    "doc_id": "doc_026",
+    "original_question": "How many tonnes of tomatoes does Victoria produce?",
+    "answer": "270,000",
+    "aliases": [
+      "121,200"
+    ],
+    "evidence": [
+      "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west. More than 50% of this area is sown for wheat, 33% for barley and 7% for oats. A further 6,000 square kilometres (2,300 sq mi) is sown for hay. In 2003–04, Victorian farmers produced more than 3 million tonnes of wheat and 2 million tonnes of barley. Victorian farms produce nearly 90% of Australian pears and third of apples. It is also a leader in stone fruit production. The main vegetable crops include asparagus, broccoli, carrots, potatoes and tomatoes. Last year, 121,200 tonnes of pears and 270,000 tonnes of tomatoes were produced."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0080",
+    "doc_id": "doc_027",
+    "original_question": "what is the current tax examination period in california , in years?",
+    "answer": "4",
+    "aliases": [],
+    "evidence": [
+      "| california | 2010 | - | 2014 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0081",
+    "doc_id": "doc_027",
+    "original_question": "what portion of the equity compensation plans approved by security holders is to be issued upon exercise of outstanding options warrants and rights?",
+    "answer": "25.0%",
+    "aliases": [],
+    "evidence": [
+      "| equity compensation plans approved by security holders | 1424356 | $ 33.90 | 4281952 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0083",
+    "doc_id": "doc_028",
+    "original_question": "What sound do users here when uncovering secrets in the game?",
+    "answer": "chime",
+    "aliases": [],
+    "evidence": [
+      "The GameCube and Wii versions feature several minor differences in their controls. The Wii version of the game makes use of the motion sensors and built-in speaker of the Wii Remote. The speaker emits the sounds of a bowstring when shooting an arrow, Midna's laugh when she gives advice to Link, and the series' trademark \"chime\" when discovering secrets. The player controls Link's sword by swinging the Wii Remote. Other attacks are triggered using similar gestures with the Nunchuk. Unique to the GameCube version is the ability for the player to control the camera freely, without entering a special \"lookaround\" mode required by the Wii; however, in the GameCube version, only two of Link's secondary weapons can be equipped at a time, as opposed to four in the Wii version.[g]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0084",
+    "doc_id": "doc_028",
+    "original_question": "In what areas is the content of the GameStop bonus CD provided for all versions of the game?",
+    "answer": "Japan, Europe, and Australia",
+    "aliases": [],
+    "evidence": [
+      "A CD containing 20 musical selections from the game was available as a GameStop preorder bonus in the United States; it is included in all bundles in Japan, Europe, and Australia.[citation needed]"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0086",
+    "doc_id": "doc_029",
+    "original_question": "What baselines do they compare to?",
+    "answer": "LR + Bag-of-words; Tweet2vec; LR + All Features (tweet-level); LR + All Features (chunk-level); FacTweet (tweet-level); Top-$k$ replies, likes, or re-tweets",
+    "aliases": [
+      "Top-$k$ replies, likes, or re-tweets; FacTweet (tweet-level); LR + All Features (chunk-level); LR + All Features (tweet-level); Tweet2vec; LR + Bag-of-words"
+    ],
+    "evidence": [
+      "Baselines. We compare our approach (FacTweet) to the following set of baselines:",
+      "[leftmargin=4mm]",
+      "LR + Bag-of-words: We aggregate the tweets of a feed and we use a bag-of-words representation with a logistic regression (LR) classifier.",
+      "Tweet2vec: We use the Bidirectional Gated recurrent neural network model proposed in BIBREF20. We keep the default parameters that were provided with the implementation. To represent the tweets, we use the decoded embedding produced by the model. With this baseline we aim at assessing if the tweets' hashtags may help detecting the non-factual accounts.",
+      "LR + All Features (tweet-level): We extract all our features from each tweet and feed them into a LR classifier. Here, we do not aggregate over tweets and thus view each tweet independently.",
+      "LR + All Features (chunk-level): We concatenate the features' vectors of the tweets in a chunk and feed them into a LR classifier.",
+      "FacTweet (tweet-level): Similar to the FacTweet approach, but at tweet-level; the sequential flow of the tweets is not utilized. We aim at investigating the importance of the sequential flow of tweets.",
+      "Top-$k$ replies, likes, or re-tweets: Some approaches in rumors detection use the number of replies, likes, and re-tweets to detect rumors BIBREF21. Thus, we extract top $k$ replied, liked or re-tweeted tweets from each account to assess the accounts factuality. We tested different $k$ values between 10 tweets to the max number of tweets from each account. Figure FIGREF24 shows the macro-F1 values for different $k$ values. It seems that $k=500$ for the top replied tweets achieves the highest result. Therefore, we consider this as a baseline."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0087",
+    "doc_id": "doc_029",
+    "original_question": "How big is the dataset used in this work?",
+    "answer": "Total dataset size: 171 account (522967 tweets)",
+    "aliases": [
+      "212 accounts"
+    ],
+    "evidence": [
+      "Data. We build a dataset of Twitter accounts based on two lists annotated in previous works. For the non-factual accounts, we rely on a list of 180 Twitter accounts from BIBREF1. This list was created based on public resources where suspicious Twitter accounts were annotated with the main fake news types (clickbait, propaganda, satire, and hoax). We discard the satire labeled accounts since their intention is not to mislead or deceive. On the other hand, for the factual accounts, we use a list with another 32 Twitter accounts from BIBREF19 that are considered trustworthy by independent third parties. We discard some accounts that publish news in languages other than English (e.g., Russian or Arabic). Moreover, to ensure the quality of the data, we remove the duplicate, media-based, and link-only tweets. For each account, we collect the maximum amount of tweets allowed by Twitter API. Table TABREF13 presents statistics on our dataset."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: Statistics on the data with respect to each account type: propaganda (P), clickbait (C), hoax (H), and real news (R)."
+    ],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0089",
+    "doc_id": "doc_030",
+    "original_question": "what percent of the leases was paid off in 2016?",
+    "answer": "36.6%",
+    "aliases": [],
+    "evidence": [
+      "| 2016 | $ 21780 |",
+      "| total | $ 59488 |",
+      "notes to consolidated financial statements 2014 ( continued ) the following is a schedule of future minimum rental payments required under long-term operating leases at october 31 , operating fiscal years leases ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0090",
+    "doc_id": "doc_030",
+    "original_question": "what percent of the restricted stock was lost due to restrictions lapsed in the 2014 period?",
+    "answer": "36.1%",
+    "aliases": [],
+    "evidence": [
+      "| restricted stock units outstanding at november 1 2014 | 3188 | $ 43.46 |",
+      "| restrictions lapsed | -1151 ( 1151 ) | $ 39.72 |",
+      "as of october 31 , 2015 , there was $ 108.8 million of total unrecognized compensation cost related to unvested share- based awards comprised of stock options and restricted stock units ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0092",
+    "doc_id": "doc_031",
+    "original_question": "were significant additions to proved undeveloped reserves during 2013 in the eagle ford greater than the bakken?",
+    "answer": "yes",
+    "aliases": [],
+    "evidence": [
+      "significant additions to proved undeveloped reserves during 2013 included 72 mmboe in the eagle ford and 49 mmboe in the bakken shale plays due to development drilling ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "text",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0093",
+    "doc_id": "doc_031",
+    "original_question": "what were total adjustments to valuation allowances in millions?",
+    "answer": "35",
+    "aliases": [],
+    "evidence": [
+      "| adjustments to valuation allowances | 21 | 14 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0095",
+    "doc_id": "doc_032",
+    "original_question": "What data sources do they use for creating their dataset?",
+    "answer": "Wikipedia (of 250-600 characters) from the manually curated HotpotQA training set; Manually Annotated Sub-Corpus (MASC) of the Open American National Corpus); RTE5",
+    "aliases": [
+      "Wikipedia (of 250-600 characters) from the manually curated HotpotQA training set; formal spoken text (excerpted from court and presidential debate transcripts in the Manually Annotated Sub-Corpus (MASC) of the Open American National Corpus); causal or procedural text, which describes sequences of events or actions, extracted from WikiHow; annotations using the longer contexts present in the GLUE RTE training data, which came from the RTE5 dataset"
+    ],
+    "evidence": [
+      "For the first round, we used a BERT-Large model BIBREF10 trained on a concatenation of SNLI BIBREF1 and MNLI BIBREF22, and selected the best-performing model we could train as the starting point for our dataset collection procedure. For Round 1 contexts, we randomly sampled short multi-sentence passages from Wikipedia (of 250-600 characters) from the manually curated HotpotQA training set BIBREF23. Contexts are either ground-truth contexts from that dataset, or they are Wikipedia passages retrieved using TF-IDF BIBREF24 based on a HotpotQA question.",
+      "For the second round, we used a more powerful RoBERTa model BIBREF25 trained on SNLI, MNLI, an NLI-version of FEVER BIBREF26, and the training data from the previous round (A1). After a hyperparameter search, we selected the model with the best performance on the A1 development set. Then, using the hyperparameters selected from this search, we created a final set of models by training several models with different random seeds. During annotation, we constructed an ensemble by randomly picking a model from the model set as the adversary each turn. This helps us avoid annotators exploiting vulnerabilities in one single model. A new non-overlapping set of contexts was again constructed from Wikipedia via HotpotQA using the same method as Round 1.",
+      "For the third round, we selected a more diverse set of contexts, in order to explore robustness under domain transfer. In addition to contexts from Wikipedia for Round 3, we also included contexts from the following domains: News (extracted from Common Crawl), fiction (extracted from BIBREF27, and BIBREF28), formal spoken text (excerpted from court and presidential debate transcripts in the Manually Annotated Sub-Corpus (MASC) of the Open American National Corpus), and causal or procedural text, which describes sequences of events or actions, extracted from WikiHow. Finally, we also collected annotations using the longer contexts present in the GLUE RTE training data, which came from the RTE5 dataset BIBREF29. We trained an even stronger RoBERTa model by adding the training set from the second round (A2) to the training data."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0096",
+    "doc_id": "doc_032",
+    "original_question": "Do they use active learning to create their dataset?",
+    "answer": "Yes",
+    "aliases": [
+      "No"
+    ],
+    "evidence": [
+      "In our setup, our starting point is a base model, trained on NLI data. Rather than employing automated adversarial methods, here the model's “adversary” is a human annotator. Given a context (also often called a “premise” in NLI), and a desired target label, we ask the human writer to provide a hypothesis that fools the model into misclassifying the label. One can think of the writer as a “white hat” hacker, trying to identify vulnerabilities in the system. For each human-generated example that is misclassified, we also ask the writer to provide a reason why they believe it was misclassified."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0098",
+    "doc_id": "doc_033",
+    "original_question": "What happens to a vortex if you don't get all the factors correct?",
+    "answer": "It splits.",
+    "aliases": [
+      "the vortex is split"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0099",
+    "doc_id": "doc_033",
+    "original_question": "What happens to Neal's family?",
+    "answer": "They are killed",
+    "aliases": [
+      "They are killed when a vortex fragment lands in their house."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0101",
+    "doc_id": "doc_034",
+    "original_question": "What good will the Dormouses not exchange for returns?",
+    "answer": "Candles.",
+    "aliases": [
+      "candle ends"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0102",
+    "doc_id": "doc_034",
+    "original_question": "How did the customers pay Ginger and Pickles?",
+    "answer": "With credit.",
+    "aliases": [
+      "Unlimited credit"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0104",
+    "doc_id": "doc_035",
+    "original_question": "What is the name of the Turkish slave that is purchased?",
+    "answer": "Ithamore",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0105",
+    "doc_id": "doc_035",
+    "original_question": "Why is Barabas angry at the Maltese governor?",
+    "answer": "Barabas believes the governor has robbed him of his wealth.",
+    "aliases": [
+      "He robbed him."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0107",
+    "doc_id": "doc_036",
+    "original_question": "How are resources adapted to properties of Chinese text?",
+    "answer": "removing AltLexC and adding Progression into our sense hierarchy",
+    "aliases": [],
+    "evidence": [
+      "In this paper, we describe our scheme and process in annotating shallow discourse relations using PDTB-style. In view of the differences between English and Chinese, we made adaptations for the PDTB-3 scheme such as removing AltLexC and adding Progression into our sense hierarchy. To ensure the annotation quality, we formulated detailed annotation criteria and quality assurance strategies. After serious training, we annotated 3212 discourse relations, and we achieved a satisfactory consistency of labelling with a Kappa value of greater than 0.85 for most of the indicators. Finally, we display our annotation results in which the distribution of discourse relations and senses differ from that in other corpora which annotate news report or newspaper texts. Our corpus contains more Contingency, Temporal and Comparison relations instead of being governed by Expansion."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0108",
+    "doc_id": "doc_036",
+    "original_question": "Do they build a model to recognize discourse relations on their dataset?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "none",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0110",
+    "doc_id": "doc_037",
+    "original_question": "What are the source and target domains?",
+    "answer": "Book, electronics, beauty, music, IMDB, Yelp, cell phone, baby, DVDs, kitchen",
+    "aliases": [
+      "we use set 1 of the source domain as the only source with sentiment label information during training, and we evaluate the trained model on set 1 of the target domain; Book (BK), Electronics (E), Beauty (BT), and Music (M)"
+    ],
+    "evidence": [
+      "Most previous works BIBREF0 , BIBREF1 , BIBREF6 , BIBREF7 , BIBREF29 carried out experiments on the Amazon benchmark released by Blitzer et al. ( BIBREF0 ). The dataset contains 4 different domains: Book (B), DVDs (D), Electronics (E), and Kitchen (K). Following their experimental settings, we consider the binary classification task to predict whether a review is positive or negative on the target domain. Each domain consists of 1000 positive and 1000 negative reviews respectively. We also allow 4000 unlabeled reviews to be used for both the source and the target domains, of which the positive and negative reviews are balanced as well, following the settings in previous works. We construct 12 cross-domain sentiment classification tasks and split the labeled data in each domain into a training set of 1600 reviews and a test set of 400 reviews. The classifier is trained on the training set of the source domain and is evaluated on the test set of the target domain. The comparison results are shown in Table TABREF37 ."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: Summary of datasets."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0111",
+    "doc_id": "doc_037",
+    "original_question": "How many labels do the datasets have?",
+    "answer": "719313",
+    "aliases": [
+      "Book, Electronics, Beauty and Music each have 6000, IMDB 84919, Yelp 231163, Cell Phone 194792 and Baby 160792 labeled data."
+    ],
+    "evidence": [],
+    "evidence_location": "figure_or_table",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: Summary of datasets."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0113",
+    "doc_id": "doc_038",
+    "original_question": "what is the average interest income for 2013 and 2014 , in millions?",
+    "answer": "26.05",
+    "aliases": [],
+    "evidence": [
+      "during 2014 and 2013 , we had interest income of $ 27.4 and $ 24.7 , respectively ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0114",
+    "doc_id": "doc_038",
+    "original_question": "what was the total amount of share repurchase authorized in 2015 and 2014 by the board in milions",
+    "answer": "600",
+    "aliases": [],
+    "evidence": [
+      "3 in february 2014 , the board authorized a new share repurchase program to repurchase from time to time up to $ 300.0 million , excluding fees , of our common stock ( the 201c2014 share repurchase program 201d ) .",
+      "on february 13 , 2015 , we announced that our board had approved a new share repurchase program to repurchase from time to time up to $ 300.0 million , excluding fees , of our common stock ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0116",
+    "doc_id": "doc_039",
+    "original_question": "What type of food are grapes?",
+    "answer": "fruit",
+    "aliases": [],
+    "evidence": [
+      "Grapes are a type of fruit that grow in clusters of 15 to 300, and can be crimson, black, dark blue, yellow, green, orange, and pink. \"White\" grapes are actually green in color, and are evolutionarily derived from the purple grape. Mutations in two regulatory genes of white grapes turn off production of anthocyanins, which are responsible for the color of purple grapes. Anthocyanins and other pigment chemicals of the larger family of polyphenols in purple grapes are responsible for the varying shades of purple in red wines. Grapes are typically an ellipsoid shape resembling a prolate spheroid."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0117",
+    "doc_id": "doc_039",
+    "original_question": "Which book of the Bible talks about the use of wine during Jewish feasts?",
+    "answer": "Deuteronomy",
+    "aliases": [],
+    "evidence": [
+      "In the Bible, grapes are first mentioned when Noah grows them on his farm (Genesis 9:20–21). Instructions concerning wine are given in the book of Proverbs and in the book of Isaiah, such as in Proverbs 20:1 and Isaiah 5:20–25. Deuteronomy 18:3–5,14:22–27,16:13–15 tell of the use of wine during Jewish feasts. Grapes were also significant to both the Greeks and Romans, and their god of agriculture, Dionysus, was linked to grapes and wine, being frequently portrayed with grape leaves on his head. Grapes are especially significant for Christians, who since the Early Church have used wine in their celebration of the Eucharist. Views on the significance of the wine vary between denominations. In Christian art, grapes often represent the blood of Christ, such as the grape leaves in Caravaggio’s John the Baptist."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0119",
+    "doc_id": "doc_040",
+    "original_question": "Name some important commodities that originated in Southeast asian region?",
+    "answer": "pepper, ginger, cloves, and nutmeg",
+    "aliases": [],
+    "evidence": [
+      "Even prior to the penetration of European interests, Southeast Asia was a critical part of the world trading system. A wide range of commodities originated in the region, but especially important were spices such as pepper, ginger, cloves, and nutmeg. The spice trade initially was developed by Indian and Arab merchants, but it also brought Europeans to the region. First Spaniards (Manila galleon) and Portuguese, then the Dutch, and finally the British and French became involved in this enterprise in various countries. The penetration of European commercial interests gradually evolved into annexation of territories, as traders lobbied for an extension of control to protect and expand their activities. As a result, the Dutch moved into Indonesia, the British into Malaya and parts of Borneo, the French into Indochina, and the Spanish and the US into the Philippines."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0120",
+    "doc_id": "doc_040",
+    "original_question": "Where did the Austronesian people settle down in Indonesia?",
+    "answer": "coastal areas",
+    "aliases": [],
+    "evidence": [
+      "Homo sapiens reached the region by around 45,000 years ago, having moved eastwards from the Indian subcontinent. Homo floresiensis also lived in the area up until 12,000 years ago, when they became extinct. Austronesian people, who form the majority of the modern population in Indonesia, Malaysia, Brunei, East Timor, and the Philippines, may have migrated to Southeast Asia from Taiwan. They arrived in Indonesia around 2000 BC,and as they spread through the archipelago, they often settled along coastal areas and confined indigenous peoples such as Negritos of the Philippines or Papuans of New Guinea to inland regions."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0122",
+    "doc_id": "doc_041",
+    "original_question": "what was the percentage cumulative total shareholder return on disca common stock for the five year period ended december 31 , 2014?",
+    "answer": "124.65%",
+    "aliases": [],
+    "evidence": [
+      "| disca | $ 100.00 | $ 135.96 | $ 133.58 | $ 206.98 | $ 294.82 | $ 224.65 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0123",
+    "doc_id": "doc_041",
+    "original_question": "after 4 years , did the series c outperform the s&p 500?",
+    "answer": "yes",
+    "aliases": [],
+    "evidence": [
+      "| disck | $ 100.00 | $ 138.35 | $ 142.16 | $ 220.59 | $ 316.21 | $ 254.30 |",
+      "| s&p 500 | $ 100.00 | $ 112.78 | $ 112.78 | $ 127.90 | $ 165.76 | $ 184.64 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "text",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0125",
+    "doc_id": "doc_042",
+    "original_question": "How many documents are in the new corpus?",
+    "answer": "53 documents",
+    "aliases": [],
+    "evidence": [
+      "The corpus consists of 53 documents, which contain an average number of 156.1 sentences per document, each with 19.55 tokens on average. The corpus comprises 8,275 sentences and 167,739 words in total. However, as mentioned above, only case presentation sections, headings and abstracts are annotated. The numbers of annotated entities are summarized in Table TABREF24."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0126",
+    "doc_id": "doc_042",
+    "original_question": "What baseline systems are proposed?",
+    "answer": "Conditional Random Fields; BiLSTM-CRF; Multi-Task Learning; BioBERT",
+    "aliases": [],
+    "evidence": [
+      "Baseline systems for Named Entity Recognition in medical case reports ::: Conditional Random Fields",
+      "Conditional Random Fields (CRF) BIBREF10 are a standard approach when dealing with sequential data in the context of sequence labeling. We use a combination of linguistic and semantic features, with a context window of size five, to describe each of the tokens and the dependencies between them. Hyper-parameter optimization is performed using randomized search and cross validation. Span-based F1 score is used as the optimization metric.",
+      "Baseline systems for Named Entity Recognition in medical case reports ::: BiLSTM-CRF",
+      "Prior to the emergence of deep neural language models, BiLSTM-CRF models BIBREF11 had achieved state-of-the-art results for the task of sequence labeling. We use a BiLSTM-CRF model with both word-level and character-level input. BioWordVec BIBREF12 pre-trained word embeddings are used in the embedding layer for the input representation. A bidirectional LSTM layer is applied to a multiplication of the two input representations. Finally, a CRF layer is applied to predict the sequence of labels. Dropout and L1/L2 regularization is used where applicable. He (uniform) initialization BIBREF13 is used to initialize the kernels of the individual layers. As the loss metric, CRF-based loss is used, while optimizing the model based on the CRF Viterbi accuracy. Additionally, span-based F1 score is used to serialize the best performing model. We train for a maximum of 100 epochs, or until an early stopping criterion is reached (no change in validation loss value grater than 0.01 for ten consecutive epochs). Furthermore, Adam BIBREF14 is used as the optimizer. The learning rate is reduced by a factor of 0.3 in case no significant increase of the optimization metric is achieved in three consecutive epochs.",
+      "Baseline systems for Named Entity Recognition in medical case reports ::: Multi-Task Learning",
+      "Multi-Task Learning (MTL) BIBREF15 has become popular with the progress in deep learning. This model family is characterized by simultaneous optimization of multiple loss functions and transfer of knowledge achieved this way. The knowledge is transferred through the use of one or multiple shared layers. Through finding supporting patterns in related tasks, MTL provides better generalization on unseen cases and the main tasks we are trying to solve.",
+      "Baseline systems for Named Entity Recognition in medical case reports ::: BioBERT",
+      "Deep neural language models have recently evolved to a successful method for representing text. In particular, Bidirectional Encoder Representations from Transformers (BERT) outperformed previous state-of-the-art methods by a large margin on various NLP tasks BIBREF17. For our experiments, we use BioBERT, an adaptation of BERT for the biomedical domain, pre-trained on PubMed abstracts and PMC full-text articles BIBREF18. The BERT architecture for deriving text representations uses 12 hidden layers, consisting of 768 units each. For NER, token level BIO-tag probabilities are computed with a single output layer based on the representations from the last layer of BERT. We fine-tune the model on the entity recognition task during four training epochs with batch size $b=32$, dropout probability $d=0.1$ and learning rate $\\eta =2^{-5}$. These hyper-parameters are proposed by Devlin2018 for BERT fine-tuning."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0128",
+    "doc_id": "doc_043",
+    "original_question": "what is the lowest return for the first month of the investment?",
+    "answer": "-10.73%",
+    "aliases": [],
+    "evidence": [
+      "| delphi automotive plc ( 1 ) | $ 100.00 | $ 100.98 | $ 179.33 | $ 285.81 | $ 350.82 |",
+      "| s&p 500 ( 2 ) | 100.00 | 100.80 | 116.93 | 154.80 | 175.99 |",
+      "| automotive supplier peer group ( 3 ) | 100.00 | 89.27 | 110.41 | 166.46 | 178.05 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0129",
+    "doc_id": "doc_043",
+    "original_question": "what was the percentage total return for delphi automotive plc for the five years ended december 31 2014?\\\\n",
+    "answer": "250.82%",
+    "aliases": [],
+    "evidence": [
+      "| delphi automotive plc ( 1 ) | $ 100.00 | $ 100.98 | $ 179.33 | $ 285.81 | $ 350.82 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0131",
+    "doc_id": "doc_044",
+    "original_question": "In which war-era country was the Holocaust immortalized?",
+    "answer": "Nazi Germany",
+    "aliases": [],
+    "evidence": [
+      "After the Holocaust, which had been perpetrated by the Nazi Germany and its allies prior to and during World War II, Lemkin successfully campaigned for the universal acceptance of international laws defining and forbidding genocides. In 1946, the first session of the United Nations General Assembly adopted a resolution that \"affirmed\" that genocide was a crime under international law, but did not provide a legal definition of the crime. In 1948, the UN General Assembly adopted the Convention on the Prevention and Punishment of the Crime of Genocide (CPPCG) which defined the crime of genocide for the first time."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0132",
+    "doc_id": "doc_044",
+    "original_question": "What 2001 case was declared genocide by the International Criminal Tribune for the Former Yugoslavia (ICTY)?",
+    "answer": "Prosecutor v. Radislav Krstic",
+    "aliases": [],
+    "evidence": [
+      "The phrase \"in whole or in part\" has been subject to much discussion by scholars of international humanitarian law. The International Criminal Tribunal for the Former Yugoslavia found in Prosecutor v. Radislav Krstic – Trial Chamber I – Judgment – IT-98-33 (2001) ICTY8 (2 August 2001) that Genocide had been committed. In Prosecutor v. Radislav Krstic – Appeals Chamber – Judgment – IT-98-33 (2004) ICTY 7 (19 April 2004) paragraphs 8, 9, 10, and 11 addressed the issue of in part and found that \"the part must be a substantial part of that group. The aim of the Genocide Convention is to prevent the intentional destruction of entire human groups, and the part targeted must be significant enough to have an impact on the group as a whole.\" The Appeals Chamber goes into details of other cases and the opinions of respected commentators on the Genocide Convention to explain how they came to this conclusion."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0134",
+    "doc_id": "doc_045",
+    "original_question": "How much did the FAA propose to fine Southwest for failing to inspect older planes?",
+    "answer": "$10.2 million",
+    "aliases": [],
+    "evidence": [
+      "In 2007, two FAA whistleblowers, inspectors Charalambe \"Bobby\" Boutris and Douglas E. Peters, alleged that Boutris said he attempted to ground Southwest after finding cracks in the fuselage, but was prevented by supervisors he said were friendly with the airline. This was validated by a report by the Department of Transportation which found FAA managers had allowed Southwest Airlines to fly 46 airplanes in 2006 and 2007 that were overdue for safety inspections, ignoring concerns raised by inspectors. Audits of other airlines resulted in two airlines grounding hundreds of planes, causing thousands of flight cancellations. The House Transportation and Infrastructure Committee held hearings in April 2008. Jim Oberstar, former chairman of the committee said its investigation uncovered a pattern of regulatory abuse and widespread regulatory lapses, allowing 117 aircraft to be operated commercially although not in compliance with FAA safety rules. Oberstar said there was a \"culture of coziness\" between senior FAA officials and the airlines and \"a systematic breakdown\" in the FAA's culture that resulted in \"malfeasance, bordering on corruption.\" In 2008 the FAA proposed to fine Southwest $10.2 million for failing to inspect older planes for cracks, and in 2009 Southwest and the FAA agreed that Southwest would pay a $7.5 million penalty and would adopt new safety procedures, with the fine doubling if Southwest failed to follow through."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0135",
+    "doc_id": "doc_045",
+    "original_question": "What agency would now act like the CAA?",
+    "answer": "Federal Aviation Agency",
+    "aliases": [],
+    "evidence": [
+      "The approaching era of jet travel, and a series of midair collisions (most notable was the 1956 Grand Canyon mid-air collision), prompted passage of the Federal Aviation Act of 1958. This legislation gave the CAA's functions to a new independent body, the Federal Aviation Agency. The act transferred air safety regulation from the CAB to the new FAA, and also gave the FAA sole responsibility for a common civil-military system of air navigation and air traffic control. The FAA's first administrator, Elwood R. Quesada, was a former Air Force general and adviser to President Eisenhower."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0137",
+    "doc_id": "doc_046",
+    "original_question": "for the period october 1 2013 31 , total shares purchased as part of publicly announced programs were what percent of total shares purchased?",
+    "answer": "98.6%",
+    "aliases": [],
+    "evidence": [
+      "| october 1 2013 31 | 2277 | $ 91.15 | 2245 | 61962 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0138",
+    "doc_id": "doc_046",
+    "original_question": "for the fourth quarter of 2016 , what was the total amount spent to repurchase shares ( in thousands ) ?\\\\n",
+    "answer": "503807",
+    "aliases": [],
+    "evidence": [
+      "| total | 4969 | $ 101.39 |  |  |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0140",
+    "doc_id": "doc_047",
+    "original_question": "What Protestant church has members around the world?",
+    "answer": "the Anglican Communion",
+    "aliases": [],
+    "evidence": [
+      "Collectively encompassing more than 900 million adherents, or nearly forty percent of Christians worldwide, Protestantism is present on all populated continents.[t] The movement is more divided theologically and ecclesiastically than either Eastern Orthodoxy or Roman Catholicism, lacking both structural unity and central human authority. Some Protestant churches do have a worldwide scope and distribution of membership (notably, the Anglican Communion), while others are confined to a single country, or even are solitary church bodies or congregations (such as the former Prussian Union of churches). Nondenominational, evangelical, independent and other churches are on the rise, and constitute a significant part of Protestant Christianity."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0141",
+    "doc_id": "doc_047",
+    "original_question": "What religions were English scientists in the 17th century?",
+    "answer": "Puritans or other Protestants",
+    "aliases": [],
+    "evidence": [
+      "Protestantism has had an important influence on science. According to the Merton Thesis, there was a positive correlation between the rise of English Puritanism and German Pietism on the one hand and early experimental science on the other. The Merton Thesis has two separate parts: Firstly, it presents a theory that science changes due to an accumulation of observations and improvement in experimental technique and methodology; secondly, it puts forward the argument that the popularity of science in 17th-century England and the religious demography of the Royal Society (English scientists of that time were predominantly Puritans or other Protestants) can be explained by a correlation between Protestantism and the scientific values. Merton focused on English Puritanism and German Pietism as having been responsible for the development of the scientific revolution of the 17th and 18th centuries. He explained that the connection between religious affiliation and interest in science was the result of a significant synergy between the ascetic Protestant values and those of modern science. Protestant values encouraged scientific research by allowing science to identify God's influence on the world—his creation—and thus providing a religious justification for scientific research."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0143",
+    "doc_id": "doc_048",
+    "original_question": "What possession of Thiodolph's is actually cursed?",
+    "answer": "a mail-shirt",
+    "aliases": [
+      "His dwarf-made mail-shirt"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0144",
+    "doc_id": "doc_048",
+    "original_question": "Into what three sections is the forest of Mirkwood divided into?",
+    "answer": "Upper-mark, Mid-mark and Nether-mark",
+    "aliases": [
+      "Upper, mid and nether mark"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0146",
+    "doc_id": "doc_049",
+    "original_question": "Does the paper list other heuristic biases in the LSTMs?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "Interestingly, even though the case orders preferred by the LSTM correlate with those of humans, there are also subtle differences: we also find that models tend to prefer argument orders that start with dative to those that start with accusative, when the opposite is true for human grammaticality scores. The origin of such differences is unclear. Understanding it more fully would require to obtain distributional statistics on the order of such phrases in the original corpus.",
+      "To check for the existence of such effect, we categorized the nouns in all of our sentences as animate and inanimate, and computed the human and machine scores of our grammatical sentences as a function of the association between case and animacy. Table TABREF22 shows that indeed, both humans and machines are biased by animacy-case associations: all share a preference for animate for nominative (subject) and dative (indirect object). By contrast, negative AUC values for accusative indicate that direct objects are preferred as inanimate."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0147",
+    "doc_id": "doc_049",
+    "original_question": "Are the orders of case assignment biases motivated by frequency considerations?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "In Table TABREF18, we further investigate our grammaticality results by segregating them by case violation type (duplicate nominative, accusative or dative). While humans tend to give similar scores for each violation type, models tend to assign higher log probability scores to sentences with doubled nominatives than to grammatical sentences, leading to worse than chance performance on Nominative violations. Conversely, models tend to assign lower log probability scores to sentences with doubled datives, likely because these sentences lack either a nominative or an accusative, both of which are more frequent than dative. This leads to better than human performance on this case violation. Such behavior is probably due to the fact that German being a non pro-drop language, every verb must have a nominative case, making nominative more frequent than accusative, and that dative even rarer. This frequency bias is worse for models that are directly based on frequency, such as our unigram and bigram models. However, our LSTM is not exempt from it, confirming that RNNs rely in part on frequency cues."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0149",
+    "doc_id": "doc_050",
+    "original_question": "what is the percentage increase in inventories due to the adoption of lifo in 2005?",
+    "answer": "5.6%",
+    "aliases": [],
+    "evidence": [
+      "| inventories at fifo net | $ 1380573 | $ 1294310 |",
+      "| adjustments to state inventories at lifo | 82767 | 72789 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0150",
+    "doc_id": "doc_050",
+    "original_question": "what is the percentage increase in inventories due to the adoption of lifo in 2006?",
+    "answer": "6.0%",
+    "aliases": [],
+    "evidence": [
+      "| inventories at fifo net | $ 1380573 | $ 1294310 |",
+      "| adjustments to state inventories at lifo | 82767 | 72789 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0152",
+    "doc_id": "doc_051",
+    "original_question": "Anne returns from a trip to London to find news?",
+    "answer": "A new minister has arrived in Glen Saint Mary.",
+    "aliases": [
+      "a new minister has arrived"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0153",
+    "doc_id": "doc_051",
+    "original_question": "What is Carl's full name?",
+    "answer": "Thomas Carlyle",
+    "aliases": [
+      "thomas carlyle"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0155",
+    "doc_id": "doc_052",
+    "original_question": "What Italian Prime Minister attacked Montini for his political stances?",
+    "answer": "Mussolini",
+    "aliases": [],
+    "evidence": [
+      "At the request of the pope, he created an information office for prisoners of war and refugees, which in the years of its existence from 1939 until 1947 received almost ten million (9 891 497) information requests and produced over eleven million (11.293.511) answers about missing persons. Montini was several times openly attacked by Benito Mussolini's government as a politician, and meddling in politics, but each time he found powerful defenses by the Vatican. In 1944, Luigi Maglione died, and Pius XII appointed Tardini and Montini together as heads of the State Department. Montini's admiration was almost filial, when he described Pope Pius XII:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0156",
+    "doc_id": "doc_052",
+    "original_question": "In what year was the Catholic-Orthodox joint declaration read?",
+    "answer": "1965",
+    "aliases": [],
+    "evidence": [
+      "This was a significant step towards restoring communion between Rome and Constantinople. It produced the Catholic-Orthodox Joint declaration of 1965, which was read out on 7 December 1965, simultaneously at a public meeting of the Second Vatican Council in Rome and at a special ceremony in Istanbul. The declaration did not end the schism, but showed a desire for greater reconciliation between the two churches. In May 1973, the Coptic Patriarch Shenouda III of Alexandria visited the Vatican, where he met three times with Pope Paul VI. A common declaration and a joint Creed issued after the visit demonstrated that there are virtually no more[additional citation needed] theological discrepancies between the Coptic and Roman Catholic Churches."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0158",
+    "doc_id": "doc_053",
+    "original_question": "in 2010 what was the percent of the global cruise guests on the european cruise",
+    "answer": "29.5%",
+    "aliases": [],
+    "evidence": [
+      "| 2010 | 391000 | 92300 | 18800000 | 10781000 | 5540000 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0159",
+    "doc_id": "doc_053",
+    "original_question": "how many of the total global cruise guests are not from north america or europe?",
+    "answer": "3085000",
+    "aliases": [],
+    "evidence": [
+      "| 2013 | 432000 | 98750 | 21300000 | 11816000 | 6399000 |",
+      "total berths global cruise guests ( 1 ) north american cruise guests ( 2 ) european cruise guests ( 3 ) ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0161",
+    "doc_id": "doc_054",
+    "original_question": "What does Cicero tell Romans to search and discover in Orator?",
+    "answer": "their own sense of rhetoric",
+    "aliases": [
+      "Their own sense of rhetoric."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0162",
+    "doc_id": "doc_054",
+    "original_question": "What does Cicero claim the perfect orator creates?",
+    "answer": "His own elocutio",
+    "aliases": [
+      "diction and style"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0164",
+    "doc_id": "doc_055",
+    "original_question": "what portion of the net asset acquired is related to goodwill?",
+    "answer": "56.7%",
+    "aliases": [],
+    "evidence": [
+      "| goodwill | 590459 |",
+      "| net assets acquired | $ 1041861 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0165",
+    "doc_id": "doc_055",
+    "original_question": "of the two acquisitions , was the purchase price of the hardy acquisition greater than the mondavi acquisition?",
+    "answer": "yes",
+    "aliases": [],
+    "evidence": [
+      "total consid- eration paid in cash to the robert mondavi shareholders was $ 1030.7 million .",
+      "total consideration paid in cash and class a common stock to the hardy shareholders was $ 1137.4 million ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "text",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0167",
+    "doc_id": "doc_056",
+    "original_question": "What happens to the younger Charalois in the court room?",
+    "answer": "He is stabbed and killed by a friend of Novell.",
+    "aliases": [
+      "Rochmont offers to cover his debt"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0168",
+    "doc_id": "doc_056",
+    "original_question": "Why did General Charalois get into debt?",
+    "answer": "He borrowed money to pay the expenses of his troops.",
+    "aliases": [
+      "To pay for his troops."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0170",
+    "doc_id": "doc_057",
+    "original_question": "how was the experiment evaluated?",
+    "answer": "the average number of times the correct selection appears in the top k predictions",
+    "aliases": [
+      "Hits@k for hotel context prediction; Comparison using cosine similarity; Average intra/inter market embedding similarities; Visualization of embeddings; Most similar hotels; Algebraic operations on hotel embeddings"
+    ],
+    "evidence": [
+      "A robust metric for evaluating a set of hotel embeddings (or, more generally, any set of items displayed to a user in response to an information need) is its ability to predict a user's next click/selection. In this section, we compare our model based on the hits@k metric in various scenarios. Hits@k measures the average number of times the correct selection appears in the top k predictions."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0171",
+    "doc_id": "doc_057",
+    "original_question": "what is the cold-start problem?",
+    "answer": "Dealing with hotels/items  that  appear infrequently or never in historical data and choosing appropriate weights for them is referred to as the \"cold start problem.\"",
+    "aliases": [
+      "hotels/items appear infrequently or never in historical data; Recommender systems typically have difficulty handling these items effectively due to the lack of relevant training data"
+    ],
+    "evidence": [
+      "In practice, many hotels/items appear infrequently or never in historical data. Recommender systems typically have difficulty handling these items effectively due to the lack of relevant training data. Apart from the obvious negative impacts on searchability and sales, neglecting these items can introduce a feedback loop. That is, the less these items are recommended, or the more they are recommended in inappropriate circumstances, the more the data reinforces their apparent lack of popularity.",
+      "Dealing with such hotels/items and choosing appropriate weights for them is referred to as the \"cold start problem.\" One of the main advantages of the enriched hotel2vec model over session-only approaches is its ability to better handle cold start cases. Although an item might lack sufficient prior user engagement, there are often other attributes available. For example, in our use case, thousands of new properties are added to the lodging platform's inventory each quarter. While we don't have prior user engagement data from which to learn a click embedding, we do have other attributes such as geographical location, star rating, amenities, etc. Hotel2vec can take advantage of this supplemental information to provide a better cold-start embedding."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0173",
+    "doc_id": "doc_058",
+    "original_question": "What does the crowd do when Mrs. Blakeston fights with Liza on the street?",
+    "answer": "They cheer it on.",
+    "aliases": [
+      "Abet it"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0174",
+    "doc_id": "doc_058",
+    "original_question": "Whose Jubilee is occurring?",
+    "answer": "Queen Victoria",
+    "aliases": [
+      "Queen Victoria."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0176",
+    "doc_id": "doc_059",
+    "original_question": "Which language family does Mboshi belong to?",
+    "answer": "Bantu",
+    "aliases": [],
+    "evidence": [
+      "Our experiments are performed on an actual endangered language, Mboshi (Bantu C25), a language spoken in Congo-Brazzaville, using the bilingual French-Mboshi 5K corpus of BIBREF17. On the Mboshi side, we consider alphabetic representation with no tonal information. On the French side,we simply consider the default segmentation into words."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0177",
+    "doc_id": "doc_059",
+    "original_question": "Does the paper report any alignment-only baseline?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "Recall that our goal is to discover words in an unsegmented stream of target characters (or phonemes) in the under-resourced language. In this section, we first describe a baseline method inspired by the “align to segment” of BIBREF12, BIBREF13. We then propose two extensions providing the model with a signal relevant to the segmentation process, so as to move towards a joint learning of segmentation and alignment."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0179",
+    "doc_id": "doc_060",
+    "original_question": "What types of online harassment are studied?",
+    "answer": "indirect harassment, sexual and physical harassment",
+    "aliases": [
+      "indirect; physical; sexual"
+    ],
+    "evidence": [
+      "The dataset from Twitter that we are using in our work, consists of a train set, a validation set and a test set. It was published for the \"First workshop on categorizing different types of online harassment languages in social media\". The whole dataset is divided into two categories, which are harassment and non-harassment tweets. Moreover, considering the type of the harassment, the tweets are divided into three sub-categories which are indirect harassment, sexual and physical harassment. We can see in Table TABREF1 the class distribution of our dataset. One important issue here is that the categories of indirect and physical harassment seem to be more rare in the train set than in the validation and test sets. To tackle this issue, as we describe in the next section, we are performing data augmentation techniques. However, the dataset is imbalanced and this has a significant impact in our results."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0180",
+    "doc_id": "doc_060",
+    "original_question": "What were the datasets used in this paper?",
+    "answer": "The dataset from the SociaL Media And Harassment Competition of the ECML PKDD 2019 Conference.",
+    "aliases": [
+      "Twitter dataset provided by organizers containing harassment and non-harassment tweets"
+    ],
+    "evidence": [
+      "In this paper we present our work, which is a part of the SociaL Media And Harassment Competition of the ECML PKDD 2019 Conference. The topic of the competition is the classification of different types of harassment and it is divided in two tasks. The first one is the classification of the tweets in harassment and non-harassment categories, while the second one is the classification in specific harassment categories like indirect harassment, physical and sexual harassment as well. We are using the dataset of the competition, which includes text from tweets having the aforementioned categories. Our approach is based on the Recurrent Neural Networks and particularly we are using a deep, classiﬁcation specific attention mechanism. Moreover, we present a comparison between different variations of this attention-based approach like multi-attention and single attention models. The next Section includes a short description of the related work, while the third Section includes a description of the dataset. After that, we describe our methodology. Finally, we describe the experiments and we present the results and our conclusion."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0182",
+    "doc_id": "doc_061",
+    "original_question": "Why are some rats interested in establishing a new farming colony?",
+    "answer": "they don't want to be dependent on humans any longer",
+    "aliases": [
+      "To end their dependence upon humans"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0183",
+    "doc_id": "doc_061",
+    "original_question": "Who helped the rats escape from NIMH?",
+    "answer": "Mr. Frisby and Mr. Ages",
+    "aliases": [
+      "Mrs. Frisby"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0185",
+    "doc_id": "doc_062",
+    "original_question": "What dataset/corpus is this evaluated over?",
+    "answer": "SST-1; SST-2; Subj; TREC; Irony",
+    "aliases": [],
+    "evidence": [
+      "Stanford Sentiment Treebank Stanford Sentiment Treebank (SST) BIBREF14 . This concerns predicting movie review sentiment. Two datasets are derived from this corpus: (1) SST-1, containing five classes: very negative, negative, neutral, positive, and very positive. (2) SST-2, which has only two classes: negative and positive. For both, we remove phrases of length less than 4 from the training set.",
+      "Subj BIBREF15 . The aim here is to classify sentences as either subjective or objective. This comprises 5000 instances of each.",
+      "TREC BIBREF16 . A question classification dataset containing six classes: abbreviation, entity, description, human, location and numeric. There are 5500 training and 500 test instances.",
+      "Irony BIBREF17 . This dataset contains 16,006 sentences from reddit labeled as ironic (or not). The dataset is imbalanced (relatively few sentences are ironic). Thus before training, we under-sampled negative instances to make classes sizes equal. Note that for this dataset we report the Area Under Curve (AUC), rather than accuracy, because it is imbalanced."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0186",
+    "doc_id": "doc_062",
+    "original_question": "How much faster is training time for MGNC-CNN over the baselines?",
+    "answer": "It is an order of magnitude more efficient in terms of training time.; his model requires pre-training and mutual-learning and requires days of training time, whereas the simple architecture we propose requires on the order of an hour",
+    "aliases": [],
+    "evidence": [
+      "Our approach enjoys the following advantages compared to the only existing comparable model BIBREF11 : (i) It can leverage diverse, readily available word embeddings with different dimensions, thus providing flexibility. (ii) It is comparatively simple, and does not, for example, require mutual learning or pre-training. (iii) It is an order of magnitude more efficient in terms of training time.",
+      "More similar to our work, Yin and Schütze yin-schutze:2015:CoNLL proposed MVCNN for sentence classification. This CNN-based architecture accepts multiple word embeddings as inputs. These are then treated as separate `channels', analogous to RGB channels in images. Filters consider all channels simultaneously. MVCNN achieved state-of-the-art performance on multiple sentence classification tasks. However, this model has practical drawbacks. (i) MVCNN requires that input word embeddings have the same dimensionality. Thus to incorporate a second set of word vectors trained on a corpus (or using a model) of interest, one needs to either find embeddings that happen to have a set number of dimensions or to estimate embeddings from scratch. (ii) The model is complex, both in terms of implementation and run-time. Indeed, this model requires pre-training and mutual-learning and requires days of training time, whereas the simple architecture we propose requires on the order of an hour (and is easy to implement).",
+      "We can see that MGNC-CNN and MG-CNN always outperform baseline methods (including C-CNN), and MGNC-CNN is usually better than MG-CNN. And on the Subj dataset, MG-CNN actually achieves slightly better results than BIBREF11 , with far less complexity and required training time (MGNC-CNN performs comparably, although no better, here). On the TREC dataset, the best-ever accuracy we are aware of is 96.0% BIBREF21 , which falls within the range of the result of our MGNC-CNN model with three word embeddings. On the irony dataset, our model with three embeddings achieves 4% improvement (in terms of AUC) compared to the baseline model. On SST-1 and SST-2, our model performs slightly worse than BIBREF11 . However, we again note that their performance is achieved using a much more complex model which involves pre-training and mutual-learning steps. This model takes days to train, whereas our model requires on the order of an hour."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0188",
+    "doc_id": "doc_063",
+    "original_question": "what is the total expected payments for principal of long- term debt , including capital leases in the next 24 months?",
+    "answer": "399758",
+    "aliases": [],
+    "evidence": [
+      "| 2004 | 131262 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0189",
+    "doc_id": "doc_063",
+    "original_question": "as of december 312002 what was the percent of the total future minimum rental receipts due in 2004",
+    "answer": "14.3%",
+    "aliases": [],
+    "evidence": [
+      "| 2004 | 439959 |",
+      "| total | $ 3077509 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0191",
+    "doc_id": "doc_064",
+    "original_question": "what is the total net assets of the company?",
+    "answer": "8118",
+    "aliases": [],
+    "evidence": [
+      "| goodwill | 10295 |",
+      "| net assets acquired | $ 18413 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0192",
+    "doc_id": "doc_064",
+    "original_question": "what was the percent of the net assets acquired allocated to current assets",
+    "answer": "9.4%",
+    "aliases": [],
+    "evidence": [
+      "| current assets | $ 1733 |",
+      "| net assets acquired | $ 18413 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0194",
+    "doc_id": "doc_065",
+    "original_question": "without the commercial banking segment , what would 2005 operating income have been reduced to , in us$ m?",
+    "answer": "9514",
+    "aliases": [],
+    "evidence": [
+      "| commercial banking | 1007 | 608 | 66 | 30 | 29 |",
+      "| total | $ 10521 | $ 8211 | 28% ( 28 % ) | 17% ( 17 % ) | 16% ( 16 % ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0195",
+    "doc_id": "doc_065",
+    "original_question": "for the year ended december 31 2005 , what was the midpoint earnings exposure between a 100bp and 200bp change in interest rates ( in us$ m ) ?",
+    "answer": "218.5",
+    "aliases": [],
+    "evidence": [
+      "| december 31 2005 | $ 265 | $ 172 | $ -162 ( 162 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0197",
+    "doc_id": "doc_066",
+    "original_question": "what is the total number of shares subject to outstanding awards from both 2004 and 2009",
+    "answer": "8453601",
+    "aliases": [],
+    "evidence": [
+      "| 2004 stock incentive plan | - | 5923147 |",
+      "| 2009 global incentive plan | 2322450 | 2530454 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0198",
+    "doc_id": "doc_066",
+    "original_question": "in 2010 what was the percent of the new cases as part of the total",
+    "answer": "8.2%",
+    "aliases": [],
+    "evidence": [
+      "| new cases filed | 41 |",
+      "| as of december 31 2010 | 499 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0200",
+    "doc_id": "doc_067",
+    "original_question": "Who was responsible for Lulu's death in London?",
+    "answer": "Jack the Ripper",
+    "aliases": [
+      "Jack the ripper"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0201",
+    "doc_id": "doc_067",
+    "original_question": "How did Dr. Goll die?",
+    "answer": "From a fatal heart attack.",
+    "aliases": [
+      "He had a heart attack."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0203",
+    "doc_id": "doc_068",
+    "original_question": "What kills Ianthe?",
+    "answer": "A vampire",
+    "aliases": [
+      "Ruthven."
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0204",
+    "doc_id": "doc_068",
+    "original_question": "What was Aubrey helpless to protect his sister from?",
+    "answer": "He could not protect his sister from Ruthven seducing her.",
+    "aliases": [
+      "Her death at the hands of Ruthven"
+    ],
+    "evidence": [],
+    "evidence_location": "document",
+    "answer_type": "abstractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0206",
+    "doc_id": "doc_069",
+    "original_question": "What rule do crawlers abide by when determining which sites to record?",
+    "answer": "robots exclusion standard",
+    "aliases": [],
+    "evidence": [
+      "In 1996 Brewster Kahle, with Bruce Gilliat, developed software to crawl and download all publicly accessible World Wide Web pages, the Gopher hierarchy, the Netnews (Usenet) bulletin board system, and downloadable software. The information collected by these \"crawlers\" does not include all the information available on the Internet, since much of the data is restricted by the publisher or stored in databases that are not accessible. These \"crawlers\" also respect the robots exclusion standard for websites whose owners opt for them not to appear in search results or be cached. To overcome inconsistencies in partially cached web sites, Archive-It.org was developed in 2005 by the Internet Archive as a means of allowing institutions and content creators to voluntarily harvest and preserve collections of digital content, and create digital archives."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0207",
+    "doc_id": "doc_069",
+    "original_question": "As of 2003, what was the rate of increase in the amount of data recorded by the Wayback Machine?",
+    "answer": "12 terabytes/month",
+    "aliases": [],
+    "evidence": [
+      "As of 2009[update], the Wayback Machine contained approximately three petabytes of data and was growing at a rate of 100 terabytes each month; the growth rate reported in 2003 was 12 terabytes/month. The data is stored on PetaBox rack systems manufactured by Capricorn Technologies."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0209",
+    "doc_id": "doc_070",
+    "original_question": "what is the value of operating expenses and other costs concerning the activities , in 2007?",
+    "answer": "4871",
+    "aliases": [],
+    "evidence": [
+      "| sales | $ 8890 | $ 7690 | $ 5245 |",
+      "| operating profit | 761 | 390 | 374 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0210",
+    "doc_id": "doc_070",
+    "original_question": "what was the percentage change in the deffered tax asset balance in 2009 from 2008",
+    "answer": "380.5%",
+    "aliases": [],
+    "evidence": [
+      "the valuation allowance for deferred tax assets as of december 31 , 2008 was $ 72 million .",
+      "the net change in the total valuation allowance for the year ended december 31 , 2009 , was an increase of $ 274 million .",
+      "the increase of $ 274 million consists primarily of : ( 1 ) $ 211 million related to the company 2019s french operations , including a valuation allowance of $ 55 million against net deferred tax assets from current year operations and $ 156 million recorded in the second quarter of 2009 for the establishment of a valuation allowance against previously recorded deferred tax assets , ( 2 ) $ 10 million for net deferred tax assets arising from the company 2019s united king- dom current year operations , and ( 3 ) $ 47 million related to a reduction of previously recorded u.s ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  }
+]

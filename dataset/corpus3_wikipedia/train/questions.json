@@ -1,0 +1,502 @@
+[
+  {
+    "qid": "corpus3_q0001",
+    "doc_id": "doc_001",
+    "question": "About the Wikipedia article \"Order of the British Empire\": What is referred to as the Padma Awards?"
+  },
+  {
+    "qid": "corpus3_q0004",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Greeks\": What is the easiest connection between the Greeks of old and those of today ?"
+  },
+  {
+    "qid": "corpus3_q0007",
+    "doc_id": "doc_003",
+    "question": "About the Wikipedia article \"North Carolina\": What central North carolina cuty was chosen for the capital in 1788?"
+  },
+  {
+    "qid": "corpus3_q0010",
+    "doc_id": "doc_004",
+    "question": "About the Wikipedia article \"Zinc\": When was the Rasaratna Samuccaya written?"
+  },
+  {
+    "qid": "corpus3_q0013",
+    "doc_id": "doc_005",
+    "question": "About the Wikipedia article \"Muammar Gaddafi\": What did Gaddafi insist that the coup be referred to as?"
+  },
+  {
+    "qid": "corpus3_q0016",
+    "doc_id": "doc_006",
+    "question": "About the Wikipedia article \"Gregorian calendar\": When does the Gregorian calendar omit 3 leap days?"
+  },
+  {
+    "qid": "corpus3_q0019",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Old English\": What is another term for the Winchester standard?"
+  },
+  {
+    "qid": "corpus3_q0022",
+    "doc_id": "doc_008",
+    "question": "About the Wikipedia article \"Tibet\": What was divided between warlords and tribes with no dominant centralized authority?"
+  },
+  {
+    "qid": "corpus3_q0025",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Digestion\": What do bacteria use as carbon and energy sources?"
+  },
+  {
+    "qid": "corpus3_q0028",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Aspirated consonant\": Which two dialects lost aspiration at times?"
+  },
+  {
+    "qid": "corpus3_q0031",
+    "doc_id": "doc_011",
+    "question": "About the Wikipedia article \"United Nations Population Fund\": Which U.S. department investigated the allegations?"
+  },
+  {
+    "qid": "corpus3_q0034",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Architecture\": What details did Modernists' do away with?"
+  },
+  {
+    "qid": "corpus3_q0037",
+    "doc_id": "doc_013",
+    "question": "About the Wikipedia article \"Heian period\": What was the name of the new commander Kanmu appointed in the year 797?"
+  },
+  {
+    "qid": "corpus3_q0040",
+    "doc_id": "doc_014",
+    "question": "About the Wikipedia article \"Sino-Tibetan relations during the Ming dynasty\": Who did the Ming cut off all relations with?"
+  },
+  {
+    "qid": "corpus3_q0043",
+    "doc_id": "doc_015",
+    "question": "About the Wikipedia article \"Orthodox Judaism\": What do most Jews consider modern orthodoxy today?"
+  },
+  {
+    "qid": "corpus3_q0046",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Unicode\": Why was a surrogate character mechanism implemented?"
+  },
+  {
+    "qid": "corpus3_q0049",
+    "doc_id": "doc_017",
+    "question": "About the Wikipedia article \"Religion in ancient Rome\": What act  of provincials brought new gods into the military?"
+  },
+  {
+    "qid": "corpus3_q0052",
+    "doc_id": "doc_018",
+    "question": "About the Wikipedia article \"Energy\": What describes the space-and-time dependence of a slowly changing wave function of quantum systems?"
+  },
+  {
+    "qid": "corpus3_q0055",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Queen Victoria\": How long did Lord Salisburys government last?"
+  },
+  {
+    "qid": "corpus3_q0058",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Hokkien\": What year did the Ministry of Education develope tai-lo?"
+  },
+  {
+    "qid": "corpus3_q0061",
+    "doc_id": "doc_021",
+    "question": "About the Wikipedia article \"Central African Republic\": What caused most of the missionaries to leave the country?"
+  },
+  {
+    "qid": "corpus3_q0064",
+    "doc_id": "doc_022",
+    "question": "About the Wikipedia article \"Baptists\": Who thought their self-baptism was invalid?"
+  },
+  {
+    "qid": "corpus3_q0067",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"PlayStation 3\": How many different PS3s can one user access?"
+  },
+  {
+    "qid": "corpus3_q0070",
+    "doc_id": "doc_024",
+    "question": "About the Wikipedia article \"Josip Broz Tito\": How long was Broz in the hospital?"
+  },
+  {
+    "qid": "corpus3_q0073",
+    "doc_id": "doc_025",
+    "question": "About the Wikipedia article \"Intergovernmental Panel on Climate Change\": What was the source of the mistake?"
+  },
+  {
+    "qid": "corpus3_q0076",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Presbyterianism\": What were churches called before the 19th century?"
+  },
+  {
+    "qid": "corpus3_q0079",
+    "doc_id": "doc_027",
+    "question": "About the Wikipedia article \"Islamism\": What status has the Brotherhood obtained in the Islamic world?"
+  },
+  {
+    "qid": "corpus3_q0082",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"Black people\": What else was included in the 1967 referendum?"
+  },
+  {
+    "qid": "corpus3_q0085",
+    "doc_id": "doc_029",
+    "question": "About the Wikipedia article \"Department store\": Who operates the wide range of department stores in these areas?"
+  },
+  {
+    "qid": "corpus3_q0088",
+    "doc_id": "doc_030",
+    "question": "About the Wikipedia article \"Raleigh, North Carolina\": What was Raleigh captured by in the Civil War?"
+  },
+  {
+    "qid": "corpus3_q0091",
+    "doc_id": "doc_031",
+    "question": "About the Wikipedia article \"Dominican Order\": What was a discipline of Albert the Great?"
+  },
+  {
+    "qid": "corpus3_q0094",
+    "doc_id": "doc_032",
+    "question": "About the Wikipedia article \"Beyoncé\": How old was Beyonce when she went to her first Michael Jackson concert as a kid?"
+  },
+  {
+    "qid": "corpus3_q0097",
+    "doc_id": "doc_033",
+    "question": "About the Wikipedia article \"European Union law\": What is the highest court in European Union law?"
+  },
+  {
+    "qid": "corpus3_q0100",
+    "doc_id": "doc_034",
+    "question": "About the Wikipedia article \"Miami\": How many 400+ foot skyscrapers have been built or are in the process of being built in Miami since 2001?"
+  },
+  {
+    "qid": "corpus3_q0103",
+    "doc_id": "doc_035",
+    "question": "About the Wikipedia article \"Film speed\": What is denoted when the specified contrast condition is met?"
+  },
+  {
+    "qid": "corpus3_q0106",
+    "doc_id": "doc_036",
+    "question": "About the Wikipedia article \"Royal assent\": With what bill in Canada did granting assent by writing become effective?"
+  },
+  {
+    "qid": "corpus3_q0109",
+    "doc_id": "doc_037",
+    "question": "About the Wikipedia article \"Elizabeth II\": What was retained in the constitution?"
+  },
+  {
+    "qid": "corpus3_q0112",
+    "doc_id": "doc_038",
+    "question": "About the Wikipedia article \"Dwight D. Eisenhower\": Under what president did the Bay of Pigs Invasion take place?"
+  },
+  {
+    "qid": "corpus3_q0115",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Huguenot\": What is located on the site of The Weaving House currently?"
+  },
+  {
+    "qid": "corpus3_q0118",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Edmund Burke\": The Annual Register covered international events of what type?"
+  },
+  {
+    "qid": "corpus3_q0121",
+    "doc_id": "doc_041",
+    "question": "About the Wikipedia article \"Melbourne\": Which freeway spans the large Bolte Bridge?"
+  },
+  {
+    "qid": "corpus3_q0124",
+    "doc_id": "doc_042",
+    "question": "About the Wikipedia article \"Spanish language in the United States\": Are Arizona and New Mexico residents speaking Spanish or English?"
+  },
+  {
+    "qid": "corpus3_q0127",
+    "doc_id": "doc_043",
+    "question": "About the Wikipedia article \"LaserDisc\": What company did the early Laserdisc researchers later found?"
+  },
+  {
+    "qid": "corpus3_q0130",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Philadelphia\": What party does the mayor represent?"
+  },
+  {
+    "qid": "corpus3_q0133",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Insect\": What deep-fried insect is part of the normal diet in some cultures?"
+  },
+  {
+    "qid": "corpus3_q0136",
+    "doc_id": "doc_046",
+    "question": "About the Wikipedia article \"Israel\": What became a symbol of the Zionist reconstruction?"
+  },
+  {
+    "qid": "corpus3_q0139",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Punjab, Pakistan\": When did Ranjit Singh die?"
+  },
+  {
+    "qid": "corpus3_q0142",
+    "doc_id": "doc_048",
+    "question": "About the Wikipedia article \"Saint Helena\": Where were slaves initially brought from to the island?"
+  },
+  {
+    "qid": "corpus3_q0145",
+    "doc_id": "doc_049",
+    "question": "About the Wikipedia article \"Richard Feynman\": In his book, Feynman was shown playing what instrument?"
+  },
+  {
+    "qid": "corpus3_q0148",
+    "doc_id": "doc_050",
+    "question": "About the Wikipedia article \"East Prussia\": In what year were the prince electors elect them selves as King?"
+  },
+  {
+    "qid": "corpus3_q0151",
+    "doc_id": "doc_051",
+    "question": "About the Wikipedia article \"ASCII\": What what happening to the words that were sent from programmers?"
+  },
+  {
+    "qid": "corpus3_q0154",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Mandolin\": Why is the F-5 mandolin more expensive?"
+  },
+  {
+    "qid": "corpus3_q0157",
+    "doc_id": "doc_053",
+    "question": "About the Wikipedia article \"Tucson, Arizona\": How many people per square mile are there in Tucson?"
+  },
+  {
+    "qid": "corpus3_q0160",
+    "doc_id": "doc_054",
+    "question": "About the Wikipedia article \"Pitch (music)\": Harmonics are an important class of what?"
+  },
+  {
+    "qid": "corpus3_q0163",
+    "doc_id": "doc_055",
+    "question": "About the Wikipedia article \"British Empire\": What did England rename New Netherland to?"
+  },
+  {
+    "qid": "corpus3_q0166",
+    "doc_id": "doc_056",
+    "question": "About the Wikipedia article \"Comics\": When did Hosokibara create Nihon Manga-Shi?"
+  },
+  {
+    "qid": "corpus3_q0169",
+    "doc_id": "doc_057",
+    "question": "About the Wikipedia article \"Warsaw Pact\": Who was the president of Czechoslovakia during the dissolution of the Warsaw Pact?"
+  },
+  {
+    "qid": "corpus3_q0172",
+    "doc_id": "doc_058",
+    "question": "About the Wikipedia article \"Premier League\": How is the final quarter of the money distributed?"
+  },
+  {
+    "qid": "corpus3_q0175",
+    "doc_id": "doc_059",
+    "question": "About the Wikipedia article \"French and Indian War\": What order did British make of French?"
+  },
+  {
+    "qid": "corpus3_q0178",
+    "doc_id": "doc_060",
+    "question": "About the Wikipedia article \"Guinea-Bissau\": What percentage of the population continues to hold indigenous beliefs?"
+  },
+  {
+    "qid": "corpus3_q0181",
+    "doc_id": "doc_061",
+    "question": "About the Wikipedia article \"Russian Soviet Federative Socialist Republic\": Along with Estonia, what country was taken over by the Russian SFSR in 1944?"
+  },
+  {
+    "qid": "corpus3_q0184",
+    "doc_id": "doc_062",
+    "question": "About the Wikipedia article \"Professional wrestling\": In what instance will a match be declared a draw?"
+  },
+  {
+    "qid": "corpus3_q0187",
+    "doc_id": "doc_063",
+    "question": "About the Wikipedia article \"Predation\": Does aposematism benefit only the organism ddirectly, or the entire population as a whole?"
+  },
+  {
+    "qid": "corpus3_q0190",
+    "doc_id": "doc_064",
+    "question": "About the Wikipedia article \"Genome\": What is an example of an organism that has a portion of its genetic material outside of its chromosomes?"
+  },
+  {
+    "qid": "corpus3_q0193",
+    "doc_id": "doc_065",
+    "question": "About the Wikipedia article \"Capacitor\": What is one value a stiffening capacitor accounts for when used in for car audio purposes?"
+  },
+  {
+    "qid": "corpus3_q0196",
+    "doc_id": "doc_066",
+    "question": "About the Wikipedia article \"Steam engine\": What devices have been credited as the moving force of the Industrial Revolution?"
+  },
+  {
+    "qid": "corpus3_q0199",
+    "doc_id": "doc_067",
+    "question": "About the Wikipedia article \"USB\": Who was one of the original MoU signers?"
+  },
+  {
+    "qid": "corpus3_q0202",
+    "doc_id": "doc_068",
+    "question": "About the Wikipedia article \"Imperial College London\": Which award is named after the discoverer of the dye?"
+  },
+  {
+    "qid": "corpus3_q0205",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Appalachian Mountains\": Which species is commonly found more in spruce-fir forests?"
+  },
+  {
+    "qid": "corpus3_q0208",
+    "doc_id": "doc_070",
+    "question": "About the Wikipedia article \"United States Air Force\": Who created the first version of the US Air Force in 1907?"
+  },
+  {
+    "qid": "corpus3_q0211",
+    "doc_id": "doc_071",
+    "question": "About the Wikipedia article \"Anthropology\": Who was the Polish-British founder of Anthropology?"
+  },
+  {
+    "qid": "corpus3_q0214",
+    "doc_id": "doc_072",
+    "question": "About the Wikipedia article \"John, King of England\": The collapse of the Angevin Empire contributed to the growth in power of what dynasty?"
+  },
+  {
+    "qid": "corpus3_q0217",
+    "doc_id": "doc_073",
+    "question": "About the Wikipedia article \"Printed circuit board\": What company developed the first electronic circuit that could be mass produced and was durable enough to be fired from a gun?"
+  },
+  {
+    "qid": "corpus3_q0220",
+    "doc_id": "doc_074",
+    "question": "About the Wikipedia article \"Swaziland\": What has the Real growth in GDP since 2001 in Swaziland in percentage?"
+  },
+  {
+    "qid": "corpus3_q0223",
+    "doc_id": "doc_075",
+    "question": "About the Wikipedia article \"Financial crisis of 2007%E2%80%9308\": What institutions comprise the shadow banking system?"
+  },
+  {
+    "qid": "corpus3_q0226",
+    "doc_id": "doc_076",
+    "question": "About the Wikipedia article \"Emotion\": Who published a work in 1937 on the relationship between emotion and the limbic system?"
+  },
+  {
+    "qid": "corpus3_q0229",
+    "doc_id": "doc_077",
+    "question": "About the Wikipedia article \"Hindu philosophy\": On what was dependent for the choice of methods in gaining knowledge?"
+  },
+  {
+    "qid": "corpus3_q0232",
+    "doc_id": "doc_078",
+    "question": "About the Wikipedia article \"East India Company\": What was the name of EIC headquartes?"
+  },
+  {
+    "qid": "corpus3_q0235",
+    "doc_id": "doc_079",
+    "question": "About the Wikipedia article \"Computer security\": Where are the clicks meant for the top level page routed?"
+  },
+  {
+    "qid": "corpus3_q0238",
+    "doc_id": "doc_080",
+    "question": "About the Wikipedia article \"Alsace\": What were the names of the first two rivers France aggressively went to while expanding eastward?"
+  },
+  {
+    "qid": "corpus3_q0241",
+    "doc_id": "doc_081",
+    "question": "About the Wikipedia article \"Gramophone record\": How did the phonograph differ from the phonautograph?"
+  },
+  {
+    "qid": "corpus3_q0244",
+    "doc_id": "doc_082",
+    "question": "About the Wikipedia article \"Apollo program\": Against what country was Kennedy promising superiority over?"
+  },
+  {
+    "qid": "corpus3_q0247",
+    "doc_id": "doc_083",
+    "question": "About the Wikipedia article \"Rajasthan\": How many square miles is Desert National Park?"
+  },
+  {
+    "qid": "corpus3_q0250",
+    "doc_id": "doc_084",
+    "question": "About the Wikipedia article \"Separation of church and state in the United States\": How many religious proclamations did Madison issue while President?"
+  },
+  {
+    "qid": "corpus3_q0253",
+    "doc_id": "doc_085",
+    "question": "About the Wikipedia article \"Age of Enlightenment\": Who popularised Hume's philosophical concepts?"
+  },
+  {
+    "qid": "corpus3_q0256",
+    "doc_id": "doc_086",
+    "question": "About the Wikipedia article \"Glass\": What were the areas at the center of an old sheet of glass called?"
+  },
+  {
+    "qid": "corpus3_q0259",
+    "doc_id": "doc_087",
+    "question": "About the Wikipedia article \"Computer\": Where did Geoffrey W.A. Dummer work at?"
+  },
+  {
+    "qid": "corpus3_q0262",
+    "doc_id": "doc_088",
+    "question": "About the Wikipedia article \"Mexico City\": What is the nickname of the city that the government is trying to push now?"
+  },
+  {
+    "qid": "corpus3_q0265",
+    "doc_id": "doc_089",
+    "question": "About the Wikipedia article \"Antarctica\": How high could the temperatures have risen to cause the melting?"
+  },
+  {
+    "qid": "corpus3_q0268",
+    "doc_id": "doc_090",
+    "question": "About the Wikipedia article \"Internet service provider\": What do ISPs provide?"
+  },
+  {
+    "qid": "corpus3_q0271",
+    "doc_id": "doc_091",
+    "question": "About the Wikipedia article \"Late Middle Ages\": Which continents did Vasco da Gama circumnavigate in 1498?"
+  },
+  {
+    "qid": "corpus3_q0274",
+    "doc_id": "doc_092",
+    "question": "About the Wikipedia article \"Crucifixion of Jesus\": Who considered this topic in the 17th century?"
+  },
+  {
+    "qid": "corpus3_q0277",
+    "doc_id": "doc_093",
+    "question": "About the Wikipedia article \"New Delhi\": Prior to the expansion of the service sector, what sector was the largest employer in New Delhi?"
+  },
+  {
+    "qid": "corpus3_q0280",
+    "doc_id": "doc_094",
+    "question": "About the Wikipedia article \"Phonology\": What other types of language have the phonological analysis principles been applied to?"
+  },
+  {
+    "qid": "corpus3_q0283",
+    "doc_id": "doc_095",
+    "question": "About the Wikipedia article \"Iran\": ALl of the hostages were completely freed as the result of what treaty?"
+  },
+  {
+    "qid": "corpus3_q0286",
+    "doc_id": "doc_096",
+    "question": "About the Wikipedia article \"Christian\": Who wrote The Case Against Christianity?"
+  },
+  {
+    "qid": "corpus3_q0289",
+    "doc_id": "doc_097",
+    "question": "About the Wikipedia article \"Zhejiang\": When was the Cultural Revolution?"
+  },
+  {
+    "qid": "corpus3_q0292",
+    "doc_id": "doc_098",
+    "question": "About the Wikipedia article \"Elevator\": The invention of elevators brought with it questions of social etiquette and formalities, generally referred to as what?"
+  },
+  {
+    "qid": "corpus3_q0295",
+    "doc_id": "doc_099",
+    "question": "About the Wikipedia article \"Mesozoic\": From what had the ecosystem had to recover?"
+  },
+  {
+    "qid": "corpus3_q0298",
+    "doc_id": "doc_100",
+    "question": "About the Wikipedia article \"Planck constant\": Who published the first thorough investigation of the photoelectric effect?"
+  }
+]

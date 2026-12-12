@@ -1,0 +1,282 @@
+[
+  {
+    "qid": "corpus2_q0002",
+    "doc_id": "doc_001",
+    "question": "About the book \"Lothair (novel)\": What church does Lothair almost join?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0003",
+    "doc_id": "doc_001",
+    "question": "About the book \"Lothair (novel)\": What is the country that the nobleman Lothair is from?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0005",
+    "doc_id": "doc_002",
+    "question": "About the book \"Boon (novel)\": What were the two humorous symbolic tales entitled?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0006",
+    "doc_id": "doc_002",
+    "question": "About the book \"Boon (novel)\": Which view of Henry James is attacked?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0008",
+    "doc_id": "doc_003",
+    "question": "About the book \"Thuvia, Maid of Mars\": Who kidnapped Thuvia?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0009",
+    "doc_id": "doc_003",
+    "question": "About the book \"Thuvia, Maid of Mars\": Who is Thuvia promised to?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0011",
+    "doc_id": "doc_004",
+    "question": "About the book \"Ruth (novel)\": What job does Ruth do for Mr. Bradshaw?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0012",
+    "doc_id": "doc_004",
+    "question": "About the book \"Ruth (novel)\": What does Mr. Benson stop Ruth from doing?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0014",
+    "doc_id": "doc_005",
+    "question": "About the book \"The Playboy of the Western World\": With whom does Pegeen fall in love?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0015",
+    "doc_id": "doc_005",
+    "question": "About the book \"The Playboy of the Western World\": What does Christy attempt to do for the second time?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0017",
+    "doc_id": "doc_006",
+    "question": "About the book \"Moll Flanders\": What does Moll do to land a husband?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0018",
+    "doc_id": "doc_006",
+    "question": "About the book \"Moll Flanders\": How many men does Moll con before she turns to a life of theft?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0020",
+    "doc_id": "doc_007",
+    "question": "About the book \"He Walked Around the Horses\": In the alternate universe, which colony was Bathurst Lt Governor of?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0021",
+    "doc_id": "doc_007",
+    "question": "About the book \"He Walked Around the Horses\": Who was killed during the battle of Quebec?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0023",
+    "doc_id": "doc_008",
+    "question": "About the book \"Justice (play)\": Why was Falder worried about Ruth?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0024",
+    "doc_id": "doc_008",
+    "question": "About the book \"Justice (play)\": What does Frome beg of the jury?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0026",
+    "doc_id": "doc_009",
+    "question": "About the book \"L'Œuvre\": Why is there an outcry in the artistic community?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0027",
+    "doc_id": "doc_009",
+    "question": "About the book \"L'Œuvre\": What is Sandoz's occupation?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0029",
+    "doc_id": "doc_010",
+    "question": "About the book \"The Man Who Fell to Earth (novel)\": What is the purpose of Thomas Jerome Newton constructing a spaceship on Earth?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0030",
+    "doc_id": "doc_010",
+    "question": "About the book \"The Man Who Fell to Earth (novel)\": What is the current population of Anthea?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0032",
+    "doc_id": "doc_011",
+    "question": "About the book \"Romola\": What does Fra Luca warn Romola about?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0033",
+    "doc_id": "doc_011",
+    "question": "About the book \"Romola\": What gave Romola a new meaning in life?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0035",
+    "doc_id": "doc_012",
+    "question": "About the book \"Tancred (novel)\": Who masterminded the kidnapping of Tancred?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0036",
+    "doc_id": "doc_012",
+    "question": "About the book \"Tancred (novel)\": Where is Tancred from?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0038",
+    "doc_id": "doc_013",
+    "question": "About the book \"Rilla of Ingleside\": What illness did  Rilla's brother Walter have?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0039",
+    "doc_id": "doc_013",
+    "question": "About the book \"Rilla of Ingleside\": Where does  Dog Monday wait?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0041",
+    "doc_id": "doc_014",
+    "question": "About the book \"The Lady, or the Tiger?\": Why has the prisoner been brought to trial?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0042",
+    "doc_id": "doc_014",
+    "question": "About the book \"The Lady, or the Tiger?\": What is the outcome of a trail for someone deemed innocent?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0044",
+    "doc_id": "doc_015",
+    "question": "About the book \"The Cossacks (novel)\": What is Olenin on a quest to find?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0045",
+    "doc_id": "doc_015",
+    "question": "About the book \"The Cossacks (novel)\": Whom is Maryanka engaged to when Dmitri Olenin meets her?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0047",
+    "doc_id": "doc_016",
+    "question": "About the book \"Pellucidar (novel)\": What does David name the unknown location?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0048",
+    "doc_id": "doc_016",
+    "question": "About the book \"Pellucidar (novel)\": Who is David's captive?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0050",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Spoilers (Beach novel)\": Why did Cherry Malotte move to the Alaskan Territory?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0051",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Spoilers (Beach novel)\": Why are Roy Glenister and Dextry headed to the Alaska Territory?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0053",
+    "doc_id": "doc_018",
+    "question": "About the book \"The Pilot and His Wife\": Why doesn't Elisabeth marry Salve early on in the story?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0054",
+    "doc_id": "doc_018",
+    "question": "About the book \"The Pilot and His Wife\": Who is loved in return?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0056",
+    "doc_id": "doc_019",
+    "question": "About the book \"The Condition of the Working Class in England\": Where did Engles go that made his thinking even more radiacal?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0057",
+    "doc_id": "doc_019",
+    "question": "About the book \"The Condition of the Working Class in England\": How many children in Carlisle (out of 1,000) died before the age of five after the introduction of mills?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0059",
+    "doc_id": "doc_020",
+    "question": "About the book \"Youth (Conrad short story)\": From where to where was the Judea supposed to transport 600 tons of coal?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0060",
+    "doc_id": "doc_020",
+    "question": "About the book \"Youth (Conrad short story)\": Why does the crew decline the steamer's help?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  }
+]

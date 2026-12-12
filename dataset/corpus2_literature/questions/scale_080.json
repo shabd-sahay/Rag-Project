@@ -1,0 +1,1122 @@
+[
+  {
+    "qid": "corpus2_q0002",
+    "doc_id": "doc_001",
+    "question": "About the book \"Lothair (novel)\": What church does Lothair almost join?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0003",
+    "doc_id": "doc_001",
+    "question": "About the book \"Lothair (novel)\": What is the country that the nobleman Lothair is from?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0005",
+    "doc_id": "doc_002",
+    "question": "About the book \"Boon (novel)\": What were the two humorous symbolic tales entitled?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0006",
+    "doc_id": "doc_002",
+    "question": "About the book \"Boon (novel)\": Which view of Henry James is attacked?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0008",
+    "doc_id": "doc_003",
+    "question": "About the book \"Thuvia, Maid of Mars\": Who kidnapped Thuvia?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0009",
+    "doc_id": "doc_003",
+    "question": "About the book \"Thuvia, Maid of Mars\": Who is Thuvia promised to?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0011",
+    "doc_id": "doc_004",
+    "question": "About the book \"Ruth (novel)\": What job does Ruth do for Mr. Bradshaw?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0012",
+    "doc_id": "doc_004",
+    "question": "About the book \"Ruth (novel)\": What does Mr. Benson stop Ruth from doing?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0014",
+    "doc_id": "doc_005",
+    "question": "About the book \"The Playboy of the Western World\": With whom does Pegeen fall in love?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0015",
+    "doc_id": "doc_005",
+    "question": "About the book \"The Playboy of the Western World\": What does Christy attempt to do for the second time?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0017",
+    "doc_id": "doc_006",
+    "question": "About the book \"Moll Flanders\": What does Moll do to land a husband?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0018",
+    "doc_id": "doc_006",
+    "question": "About the book \"Moll Flanders\": How many men does Moll con before she turns to a life of theft?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0020",
+    "doc_id": "doc_007",
+    "question": "About the book \"He Walked Around the Horses\": In the alternate universe, which colony was Bathurst Lt Governor of?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0021",
+    "doc_id": "doc_007",
+    "question": "About the book \"He Walked Around the Horses\": Who was killed during the battle of Quebec?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0023",
+    "doc_id": "doc_008",
+    "question": "About the book \"Justice (play)\": Why was Falder worried about Ruth?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0024",
+    "doc_id": "doc_008",
+    "question": "About the book \"Justice (play)\": What does Frome beg of the jury?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0026",
+    "doc_id": "doc_009",
+    "question": "About the book \"L'Œuvre\": Why is there an outcry in the artistic community?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0027",
+    "doc_id": "doc_009",
+    "question": "About the book \"L'Œuvre\": What is Sandoz's occupation?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0029",
+    "doc_id": "doc_010",
+    "question": "About the book \"The Man Who Fell to Earth (novel)\": What is the purpose of Thomas Jerome Newton constructing a spaceship on Earth?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0030",
+    "doc_id": "doc_010",
+    "question": "About the book \"The Man Who Fell to Earth (novel)\": What is the current population of Anthea?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0032",
+    "doc_id": "doc_011",
+    "question": "About the book \"Romola\": What does Fra Luca warn Romola about?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0033",
+    "doc_id": "doc_011",
+    "question": "About the book \"Romola\": What gave Romola a new meaning in life?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0035",
+    "doc_id": "doc_012",
+    "question": "About the book \"Tancred (novel)\": Who masterminded the kidnapping of Tancred?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0036",
+    "doc_id": "doc_012",
+    "question": "About the book \"Tancred (novel)\": Where is Tancred from?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0038",
+    "doc_id": "doc_013",
+    "question": "About the book \"Rilla of Ingleside\": What illness did  Rilla's brother Walter have?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0039",
+    "doc_id": "doc_013",
+    "question": "About the book \"Rilla of Ingleside\": Where does  Dog Monday wait?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0041",
+    "doc_id": "doc_014",
+    "question": "About the book \"The Lady, or the Tiger?\": Why has the prisoner been brought to trial?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0042",
+    "doc_id": "doc_014",
+    "question": "About the book \"The Lady, or the Tiger?\": What is the outcome of a trail for someone deemed innocent?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0044",
+    "doc_id": "doc_015",
+    "question": "About the book \"The Cossacks (novel)\": What is Olenin on a quest to find?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0045",
+    "doc_id": "doc_015",
+    "question": "About the book \"The Cossacks (novel)\": Whom is Maryanka engaged to when Dmitri Olenin meets her?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0047",
+    "doc_id": "doc_016",
+    "question": "About the book \"Pellucidar (novel)\": What does David name the unknown location?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0048",
+    "doc_id": "doc_016",
+    "question": "About the book \"Pellucidar (novel)\": Who is David's captive?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0050",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Spoilers (Beach novel)\": Why did Cherry Malotte move to the Alaskan Territory?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0051",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Spoilers (Beach novel)\": Why are Roy Glenister and Dextry headed to the Alaska Territory?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0053",
+    "doc_id": "doc_018",
+    "question": "About the book \"The Pilot and His Wife\": Why doesn't Elisabeth marry Salve early on in the story?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0054",
+    "doc_id": "doc_018",
+    "question": "About the book \"The Pilot and His Wife\": Who is loved in return?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0056",
+    "doc_id": "doc_019",
+    "question": "About the book \"The Condition of the Working Class in England\": Where did Engles go that made his thinking even more radiacal?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0057",
+    "doc_id": "doc_019",
+    "question": "About the book \"The Condition of the Working Class in England\": How many children in Carlisle (out of 1,000) died before the age of five after the introduction of mills?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0059",
+    "doc_id": "doc_020",
+    "question": "About the book \"Youth (Conrad short story)\": From where to where was the Judea supposed to transport 600 tons of coal?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0060",
+    "doc_id": "doc_020",
+    "question": "About the book \"Youth (Conrad short story)\": Why does the crew decline the steamer's help?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus2_q0062",
+    "doc_id": "doc_021",
+    "question": "About the book \"The Time Traders\": Who was the lone survivor of the bombing of Ross and Ashe's outpost in Southern Britain?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0063",
+    "doc_id": "doc_021",
+    "question": "About the book \"The Time Traders\": What is left on the beach to keep the Baldies from being able to trace the Americans to their base?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0065",
+    "doc_id": "doc_022",
+    "question": "About the book \"Anne of Avonlea\": What are the twins' names?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0066",
+    "doc_id": "doc_022",
+    "question": "About the book \"Anne of Avonlea\": Where does Anne teach?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0068",
+    "doc_id": "doc_023",
+    "question": "About the book \"The Legend of Sleepy Hollow\": Who does the story imply that the ghost really was?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0069",
+    "doc_id": "doc_023",
+    "question": "About the book \"The Legend of Sleepy Hollow\": At the harvest party, what are Crane's true intentions?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0071",
+    "doc_id": "doc_024",
+    "question": "About the book \"Agricola (book)\": What were two of Agricola's jobs?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0072",
+    "doc_id": "doc_024",
+    "question": "About the book \"Agricola (book)\": Which Emperor is hated?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0074",
+    "doc_id": "doc_025",
+    "question": "About the book \"Mary: A Fiction\": Why did Mary marry Charles?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0075",
+    "doc_id": "doc_025",
+    "question": "About the book \"Mary: A Fiction\": Where does Mary travel with Ann in hopes of making her better?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0077",
+    "doc_id": "doc_026",
+    "question": "About the book \"Marianela (novel)\": Who does Nela love?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0078",
+    "doc_id": "doc_026",
+    "question": "About the book \"Marianela (novel)\": Who does Nela believe Florentina is when she first sees het?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0080",
+    "doc_id": "doc_027",
+    "question": "About the book \"The Call of the Wild\": Who was Buck's very first owner in the story?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0081",
+    "doc_id": "doc_027",
+    "question": "About the book \"The Call of the Wild\": Who is the outdoors-man who noticed the dogs being poorly treated?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0083",
+    "doc_id": "doc_028",
+    "question": "About the book \"Goblin Market\": What does Lizzie plan to use to pay for the goblin fruit?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0084",
+    "doc_id": "doc_028",
+    "question": "About the book \"Goblin Market\": What does Laura realize the next day while getting water?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0086",
+    "doc_id": "doc_029",
+    "question": "About the book \"Venus in Furs\": In what ways does Severin encourage Wanda to treat him?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0087",
+    "doc_id": "doc_029",
+    "question": "About the book \"Venus in Furs\": What is Wanda's initial response to Severin's request to be her slave?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0089",
+    "doc_id": "doc_030",
+    "question": "About the book \"The Cask of Amontillado\": Who cannot tell amontillado from sherry?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0090",
+    "doc_id": "doc_030",
+    "question": "About the book \"The Cask of Amontillado\": What is Montresor's family motto?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0092",
+    "doc_id": "doc_031",
+    "question": "About the book \"Siddhartha (novel)\": Who causes Siddhartha to rethink his lifestyle of poverty and simplicity?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0093",
+    "doc_id": "doc_031",
+    "question": "About the book \"Siddhartha (novel)\": Why does Siddhartha not join the Buddhist order when his friend does?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0095",
+    "doc_id": "doc_032",
+    "question": "About the book \"The House on the Borderland\": What was found in the ruins of the house by the lake?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0096",
+    "doc_id": "doc_032",
+    "question": "About the book \"The House on the Borderland\": When do the travellers return to Kraighton?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0098",
+    "doc_id": "doc_033",
+    "question": "About the book \"Innocent: Her Fancy and His Fact\": Where does Innocent depart to?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0099",
+    "doc_id": "doc_033",
+    "question": "About the book \"Innocent: Her Fancy and His Fact\": What happens to Lady Blythe after she confesses?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0101",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Eagle Cliff\": What causes Barrett to flee the scene of the accident after he hits the old lady?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0102",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Eagle Cliff\": How did Barrett end up on the island?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0104",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Way of the World\": What is bigamy?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0105",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Way of the World\": Why couldn't Waitwell marry Mrs.Wishfort?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0107",
+    "doc_id": "doc_036",
+    "question": "About the book \"The New Paul and Virginia\": Why has Paul Darnley been avoiding going home?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0108",
+    "doc_id": "doc_036",
+    "question": "About the book \"The New Paul and Virginia\": Who is Virginia travelling to see?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0110",
+    "doc_id": "doc_037",
+    "question": "About the book \"Desperate Remedies\": Why did Manston introduce an imposter?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0111",
+    "doc_id": "doc_037",
+    "question": "About the book \"Desperate Remedies\": Who does cytherea love and what is his profession?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0113",
+    "doc_id": "doc_038",
+    "question": "About the book \"Mule Bone\": Who does Daisy work for?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0114",
+    "doc_id": "doc_038",
+    "question": "About the book \"Mule Bone\": What did Jim use to knock out Dave?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0116",
+    "doc_id": "doc_039",
+    "question": "About the book \"The Shewing-Up of Blanco Posnet\": Why did Blanco assert that he can't be convicted?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0117",
+    "doc_id": "doc_039",
+    "question": "About the book \"The Shewing-Up of Blanco Posnet\": What does Blanco's brother do now after previously being a drunkard?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0119",
+    "doc_id": "doc_040",
+    "question": "About the book \"Bliss (short story)\": Who is the main character of this story?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0120",
+    "doc_id": "doc_040",
+    "question": "About the book \"Bliss (short story)\": Who hosts the dinner party?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0122",
+    "doc_id": "doc_041",
+    "question": "About the book \"The Kreutzer Sonata\": How many children do Pozdnyshev and his wife have?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0123",
+    "doc_id": "doc_041",
+    "question": "About the book \"The Kreutzer Sonata\": Who complains that some music is strong enough to change one's self?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0125",
+    "doc_id": "doc_042",
+    "question": "About the book \"The Sorrows of Satan\": What does friend from Australia offer him?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0126",
+    "doc_id": "doc_042",
+    "question": "About the book \"The Sorrows of Satan\": Why does a solicitor contact him?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0128",
+    "doc_id": "doc_043",
+    "question": "About the book \"The Revenge of Bussy D'Ambois\": Who is Bussy's brother?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0129",
+    "doc_id": "doc_043",
+    "question": "About the book \"The Revenge of Bussy D'Ambois\": Who does Clermont's strongest allegiance lie with?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0131",
+    "doc_id": "doc_044",
+    "question": "About the book \"Crito\": What city is described when talking about the laws of man?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0132",
+    "doc_id": "doc_044",
+    "question": "About the book \"Crito\": What was Socrates' response to Crito's first point?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0134",
+    "doc_id": "doc_045",
+    "question": "About the book \"Search the Sky\": What is the name of Dr. Sam Jones' planet?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0135",
+    "doc_id": "doc_045",
+    "question": "About the book \"Search the Sky\": What is the solution to this problem?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0137",
+    "doc_id": "doc_046",
+    "question": "About the book \"Jack the Giant Killer\": How many gifts does the three headed giant give Jack?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0138",
+    "doc_id": "doc_046",
+    "question": "About the book \"Jack the Giant Killer\": The sorcerer has transformed the Duke's daughter into what animal?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0140",
+    "doc_id": "doc_047",
+    "question": "About the book \"Seventeen (Tarkington novel)\": How old is William sister's Jane?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0141",
+    "doc_id": "doc_047",
+    "question": "About the book \"Seventeen (Tarkington novel)\": What is thee name of the Baxter's handyman?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0143",
+    "doc_id": "doc_048",
+    "question": "About the book \"The Research Magnificent\": Who made a promise to see after?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0144",
+    "doc_id": "doc_048",
+    "question": "About the book \"The Research Magnificent\": WHO WAS THE LADY MARAYNE TO WILLIAM BENHAM?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0146",
+    "doc_id": "doc_049",
+    "question": "About the book \"The Wheels of Chance\": What is the real name of the Young Lady in Grey?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0147",
+    "doc_id": "doc_049",
+    "question": "About the book \"The Wheels of Chance\": What is  Hoopdriver's occupation?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0149",
+    "doc_id": "doc_050",
+    "question": "About the book \"The Duke's Children\": What has happened to the government that the Duke is a part of?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0150",
+    "doc_id": "doc_050",
+    "question": "About the book \"The Duke's Children\": Who was Lady Glencora's closest confidant?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0152",
+    "doc_id": "doc_051",
+    "question": "About the book \"The Witch of Atlas\": What was the witch able to forsee for mankind?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0153",
+    "doc_id": "doc_051",
+    "question": "About the book \"The Witch of Atlas\": Who is the Bull god?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0155",
+    "doc_id": "doc_052",
+    "question": "About the book \"The Hour of the Dragon\": Which empire is Xaltotun from?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0156",
+    "doc_id": "doc_052",
+    "question": "About the book \"The Hour of the Dragon\": Who do the conspirators resurrect?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0158",
+    "doc_id": "doc_053",
+    "question": "About the book \"Overruled (play)\": Why does Mrs Juno continue an affair with Gregory?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0159",
+    "doc_id": "doc_053",
+    "question": "About the book \"Overruled (play)\": What happens when Gregory and Mrs. Juno confront their spouses?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0161",
+    "doc_id": "doc_054",
+    "question": "About the book \"Barchester Towers\": Where is Dr Stanhope ordered to come back from?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0162",
+    "doc_id": "doc_054",
+    "question": "About the book \"Barchester Towers\": How has Dr. Stanhope spent his time in Italy?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0164",
+    "doc_id": "doc_055",
+    "question": "About the book \"Lisbeth Longfrock\": Where did the skirt come from?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0165",
+    "doc_id": "doc_055",
+    "question": "About the book \"Lisbeth Longfrock\": Besides working, how does Lisbeth spend her summer at the mountain pasture?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0167",
+    "doc_id": "doc_056",
+    "question": "About the book \"Savrola\": With whom does Savrola flee?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0168",
+    "doc_id": "doc_056",
+    "question": "About the book \"Savrola\": What event caused conflict in  the Country of Laurania?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0170",
+    "doc_id": "doc_057",
+    "question": "About the book \"The Great Stone Face (Hawthorne)\": Where did this legend come from?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0171",
+    "doc_id": "doc_057",
+    "question": "About the book \"The Great Stone Face (Hawthorne)\": Why did Ernest choose this site to give the sermon?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0173",
+    "doc_id": "doc_058",
+    "question": "About the book \"Border, Breed nor Birth\": How did El Hassan gain David's genuine loyalty?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0174",
+    "doc_id": "doc_058",
+    "question": "About the book \"Border, Breed nor Birth\": What does Dr. Crawford offer to the Taureg warriers to win their loyalty?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0176",
+    "doc_id": "doc_059",
+    "question": "About the book \"The Rivals\": Why does Jack agree to fight Sir Lucius?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0177",
+    "doc_id": "doc_059",
+    "question": "About the book \"The Rivals\": Why do Faulkand and Julia frequently quarrel?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0179",
+    "doc_id": "doc_060",
+    "question": "About the book \"Beyond the Black River\": Who is Slasher?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0180",
+    "doc_id": "doc_060",
+    "question": "About the book \"Beyond the Black River\": Who gets captured by the Picts and tied up?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0182",
+    "doc_id": "doc_061",
+    "question": "About the book \"Felix Holt, the Radical\": What does Rev. Lyon do to Rev. Debarry?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0183",
+    "doc_id": "doc_061",
+    "question": "About the book \"Felix Holt, the Radical\": How is Jermyn related to Harold?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0185",
+    "doc_id": "doc_062",
+    "question": "About the book \"Rebecca of Sunnybrook Farm\": Why is Rebecca moving in with her aunts?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0186",
+    "doc_id": "doc_062",
+    "question": "About the book \"Rebecca of Sunnybrook Farm\": Where is Rebecca moving to?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0188",
+    "doc_id": "doc_063",
+    "question": "About the book \"The Defenders (short story)\": Why does Talyor think the leady is not being truthful about surface conditions?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0189",
+    "doc_id": "doc_063",
+    "question": "About the book \"The Defenders (short story)\": Why did the robots choose not to fight once the humans left?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0191",
+    "doc_id": "doc_064",
+    "question": "About the book \"Tarzan and the Jewels of Opar\": Why did Albert follow Tarzan?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0192",
+    "doc_id": "doc_064",
+    "question": "About the book \"Tarzan and the Jewels of Opar\": Who is Albert Werper?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0194",
+    "doc_id": "doc_065",
+    "question": "About the book \"The Great Shadow\": Who does Jim take a liking to?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0195",
+    "doc_id": "doc_065",
+    "question": "About the book \"The Great Shadow\": How far away from Waterloo does Jim and Jack walk?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0197",
+    "doc_id": "doc_066",
+    "question": "About the book \"A Voyage to Arcturus\": Whom is known on Earth as Pain?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0198",
+    "doc_id": "doc_066",
+    "question": "About the book \"A Voyage to Arcturus\": Why does Maskull accept to go to Tormance with Krag and Nightspore?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0200",
+    "doc_id": "doc_067",
+    "question": "About the book \"A Sentimental Journey Through France and Italy\": What happened if you were caught without your passport?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0201",
+    "doc_id": "doc_067",
+    "question": "About the book \"A Sentimental Journey Through France and Italy\": What item did the Monk give to Yorick?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0203",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Magnificent Ambersons\": What event is the primary cause of the Amberson family's decreased fortune?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0204",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Magnificent Ambersons\": For whom is Isabel forming a growing affection?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0206",
+    "doc_id": "doc_069",
+    "question": "About the book \"Rose in Bloom\": Why did her aunts want Rose to marry one of her cousins?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0207",
+    "doc_id": "doc_069",
+    "question": "About the book \"Rose in Bloom\": Who comes home with a cultured singing ability?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0209",
+    "doc_id": "doc_070",
+    "question": "About the book \"Anne of the Island\": Where do Anne and Philippa stay after their first year in college?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0210",
+    "doc_id": "doc_070",
+    "question": "About the book \"Anne of the Island\": When does Anne realize her true feelings for Gilbert?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0212",
+    "doc_id": "doc_071",
+    "question": "About the book \"Orlando Furioso\": Why did Agramante invade Europe?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0213",
+    "doc_id": "doc_071",
+    "question": "About the book \"Orlando Furioso\": Who takes Ruggiero captive?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0215",
+    "doc_id": "doc_072",
+    "question": "About the book \"The Inca of Perusalem\": Whom did Ermyntrude pretend to be?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0216",
+    "doc_id": "doc_072",
+    "question": "About the book \"The Inca of Perusalem\": Who is Ermyntrude's father?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0218",
+    "doc_id": "doc_073",
+    "question": "About the book \"The Princess and the Goblin\": Who is Princess Irene's nursemaid?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0219",
+    "doc_id": "doc_073",
+    "question": "About the book \"The Princess and the Goblin\": Who rescues Princess Irene and Lootie from the Goblins?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0221",
+    "doc_id": "doc_074",
+    "question": "About the book \"The American Senator\": Who does Arabella Trefoil agree to marry after John Morton dies?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0222",
+    "doc_id": "doc_074",
+    "question": "About the book \"The American Senator\": Why doesn't Reginald initially propose marriage to Mary?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0224",
+    "doc_id": "doc_075",
+    "question": "About the book \"Coming Attraction\": Which part of Manhattan is left uninhabitable by the Soviet \"Hell Bomb\"?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0225",
+    "doc_id": "doc_075",
+    "question": "About the book \"Coming Attraction\": What does Turner think the electronic equipment will be used for?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0227",
+    "doc_id": "doc_076",
+    "question": "About the book \"Immensee (novella)\": What is the age difference between Reinhard and Elisabeth?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0228",
+    "doc_id": "doc_076",
+    "question": "About the book \"Immensee (novella)\": Why is Elisabeth upset when Reinhard gets her letters at Christmas?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0230",
+    "doc_id": "doc_077",
+    "question": "About the book \"The Firm of Girdlestone\": Who is John Girdle stone's son?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0231",
+    "doc_id": "doc_077",
+    "question": "About the book \"The Firm of Girdlestone\": Whose influence does John Girdlestone hope to use some day?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0233",
+    "doc_id": "doc_078",
+    "question": "About the book \"Riders to the Sea\": When did Cathleen know Michael was dead?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0234",
+    "doc_id": "doc_078",
+    "question": "About the book \"Riders to the Sea\": What do Nora and Cathleen receive from the dead corpse?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0236",
+    "doc_id": "doc_079",
+    "question": "About the book \"This Side of Paradise\": Who does Amory begin a romantic relationship with?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0237",
+    "doc_id": "doc_079",
+    "question": "About the book \"This Side of Paradise\": The relationship with Rosalind fails because of what?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0239",
+    "doc_id": "doc_080",
+    "question": "About the book \"An Ideal Husband\": What was missing from the letter?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus2_q0240",
+    "doc_id": "doc_080",
+    "question": "About the book \"An Ideal Husband\": What color was the letter from Lady Chiltern?",
+    "added_at_scale": 80,
+    "in_fixed_set": false
+  }
+]

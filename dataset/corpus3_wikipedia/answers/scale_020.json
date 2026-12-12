@@ -1,0 +1,562 @@
+[
+  {
+    "qid": "corpus3_q0002",
+    "doc_id": "doc_001",
+    "original_question": "Who can individuals derive precedence from?",
+    "answer": "fathers or husbands",
+    "aliases": [],
+    "evidence": [
+      "Members of all classes of the Order are assigned positions in the order of precedence. Wives of male members of all classes also feature on the order of precedence, as do sons, daughters and daughters-in-law of Knights Grand Cross and Knights Commander; relatives of Ladies of the Order, however, are not assigned any special precedence. As a general rule, individuals can derive precedence from their fathers or husbands, but not from their mothers or wives (see order of precedence in England and Wales for the exact positions)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0003",
+    "doc_id": "doc_001",
+    "original_question": "What kind of medal was replaced in 1974?",
+    "answer": "Queen's Gallantry Medal",
+    "aliases": [],
+    "evidence": [
+      "Any individual made a member of the Order for gallantry could wear an emblem of two crossed silver oak leaves on the same riband, ribbon or bow as the badge. It could not be awarded posthumously and was effectively replaced in 1974 with the Queen's Gallantry Medal. If recipients of the Order of the British Empire for Gallantry received promotion within the Order, whether for gallantry or otherwise, they continued to wear also the insignia of the lower grade with the oak leaves. However, they only used the post-nominal letters of the higher grade."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0005",
+    "doc_id": "doc_002",
+    "original_question": "How many people that are of Greek ascendancy live elsewhere than Greece ?",
+    "answer": "total number of Greeks living outside Greece and Cyprus today is a contentious issue",
+    "aliases": [],
+    "evidence": [
+      "The total number of Greeks living outside Greece and Cyprus today is a contentious issue. Where Census figures are available, they show around 3 million Greeks outside Greece and Cyprus. Estimates provided by the SAE - World Council of Hellenes Abroad put the figure at around 7 million worldwide. According to George Prevelakis of Sorbonne University, the number is closer to just below 5 million. Integration, intermarriage, and loss of the Greek language influence the self-identification of the Omogeneia. Important centres of the New Greek Diaspora today are London, New York, Melbourne and Toronto. In 2010, the Hellenic Parliament introduced a law that enables Diaspora Greeks in Greece to vote in the elections of the Greek state. This law was later repealed in early 2014."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0006",
+    "doc_id": "doc_002",
+    "original_question": "How much evidence of the link between the languages is currently available ?",
+    "answer": "linguists to propose a hypothetical closer relationship between Greek and Armenian, although evidence remains scant.",
+    "aliases": [],
+    "evidence": [
+      "The evolution of Proto-Greek should be considered within the context of an early Paleo-Balkan sprachbund that makes it difficult to delineate exact boundaries between individual languages. The characteristically Greek representation of word-initial laryngeals by prothetic vowels is shared, for one, by the Armenian language, which also seems to share some other phonological and morphological peculiarities of Greek; this has led some linguists to propose a hypothetical closer relationship between Greek and Armenian, although evidence remains scant."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0008",
+    "doc_id": "doc_003",
+    "original_question": "What was the first museum in the country to be formed by legislature?",
+    "answer": "North Carolina Museum of Art",
+    "aliases": [],
+    "evidence": [
+      "North Carolina has rich traditions in art, music, and cuisine. The nonprofit arts and culture industry generates $1.2 billion in direct economic activity in North Carolina, supporting more than 43,600 full-time equivalent jobs and generating $119 million in revenue for local governments and the state of North Carolina. North Carolina established the North Carolina Museum of Art as the first major museum collection in the country to be formed by state legislation and funding and continues to bring millions into the NC economy. Also see this list of museums in North Carolina."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0009",
+    "doc_id": "doc_003",
+    "original_question": "What did the KKK target with violence and terrorism at the polls?",
+    "answer": "black voting",
+    "aliases": [],
+    "evidence": [
+      "With the defeat of the Confederacy in 1865, the Reconstruction Era began. The United States abolished slavery without compensation to slaveholders or reparations to freedmen. A Republican Party coalition of black freedmen, northern carpetbaggers and local scalawags controlled state government for three years. The white conservative Democrats regained control of the state legislature in 1870, in part by Ku Klux Klan violence and terrorism at the polls, to suppress black voting. Republicans were elected to the governorship until 1876, when the Red Shirts, a paramilitary organization that arose in 1874 and was allied with the Democratic Party, helped suppress black voting. More than 150 black Americans were murdered in electoral violence in 1876."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0011",
+    "doc_id": "doc_004",
+    "original_question": "What is the boiling point of zinc?",
+    "answer": "907 °C",
+    "aliases": [],
+    "evidence": [
+      "Zinc is a bluish-white, lustrous, diamagnetic metal, though most common commercial grades of the metal have a dull finish. It is somewhat less dense than iron and has a hexagonal crystal structure, with a distorted form of hexagonal close packing, in which each atom has six nearest neighbors (at 265.9 pm) in its own plane and six others at a greater distance of 290.6 pm. The metal is hard and brittle at most temperatures but becomes malleable between 100 and 150 °C. Above 210 °C, the metal becomes brittle again and can be pulverized by beating. Zinc is a fair conductor of electricity. For a metal, zinc has relatively low melting (419.5 °C) and boiling points (907 °C). Its melting point is the lowest of all the transition metals aside from mercury and cadmium."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0012",
+    "doc_id": "doc_004",
+    "original_question": "At what temperature to zinc become brittle?",
+    "answer": "210 °C",
+    "aliases": [],
+    "evidence": [
+      "Zinc is a bluish-white, lustrous, diamagnetic metal, though most common commercial grades of the metal have a dull finish. It is somewhat less dense than iron and has a hexagonal crystal structure, with a distorted form of hexagonal close packing, in which each atom has six nearest neighbors (at 265.9 pm) in its own plane and six others at a greater distance of 290.6 pm. The metal is hard and brittle at most temperatures but becomes malleable between 100 and 150 °C. Above 210 °C, the metal becomes brittle again and can be pulverized by beating. Zinc is a fair conductor of electricity. For a metal, zinc has relatively low melting (419.5 °C) and boiling points (907 °C). Its melting point is the lowest of all the transition metals aside from mercury and cadmium."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0014",
+    "doc_id": "doc_005",
+    "original_question": "At what prison did extrajudicial executions occur according to HRW?",
+    "answer": "Abu Salim",
+    "aliases": [],
+    "evidence": [
+      "Critics labelled Gaddafi \"despotic, cruel, arrogant, vain and stupid\", with western governments and press presenting him as the \"vicious dictator of an oppressed people\". During the Reagan administration, the United States regarded him as \"Public Enemy No. 1\" and Reagan famously dubbed him the \"mad dog of the Middle East\". According to critics, the Libyan people lived in a climate of fear under Gaddafi's administration, due to his government's pervasive surveillance of civilians. Gaddafi's Libya was typically described by western commentators as \"a police state\". Opponents were critical of Libya's human rights abuses; according to Human Rights Watch (HRW) and others, hundreds of arrested political opponents often failed to receive a fair trial, and were sometimes subjected to torture or extrajudicial execution, most notably in the Abu Salim prison, including an alleged massacre on 29 June 1996 in which HRW estimated that 1,270 prisoners were massacred. Dissidents abroad or \"stray dogs\" were also publicly threatened with death and sometimes killed by government hit squads. His government's treatment of non-Arab Libyans has also came in for criticism from human rights activists, with native Berbers, Italians, Jews, refugees, and foreign workers all facing persecution in Gaddafist Libya. According to journalist Annick Cojean and psychologist Seham Sergewa, Gaddafi and senior officials raped and imprisoned hundreds or thousands of young women and reportedly raped several of his female bodyguards. Gaddafi's government was frequently criticized for not being democratic, with Freedom House consistently giving Libya under Gaddafi the \"Not Free\" ranking for civil liberties and political rights."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0015",
+    "doc_id": "doc_005",
+    "original_question": "Along with Lamin Khalifah Fhimah, who was suspected of the attack on Pan Am Flight 103?",
+    "answer": "Abdelbaset al-Megrahi",
+    "aliases": [],
+    "evidence": [
+      "In 1989, Gaddafi was overjoyed by the foundation of the Arab Maghreb Union, uniting Libya in an economic pact with Mauritania, Morocco, Tunisia and Algeria, viewing it as beginnings of a new Pan-Arab union. Meanwhile, Libya stepped up its support for anti-western militants such as the Provisional IRA, and in 1988, Pan Am Flight 103 was blown up over Lockerbie in Scotland, killing 243 passengers and 16 crew members, plus 11 people on the ground. British police investigations identified two Libyans – Abdelbaset al-Megrahi and Lamin Khalifah Fhimah – as the chief suspects, and in November 1991 issued a declaration demanding that Libya hand them over. When Gaddafi refused, citing the Montreal Convention, the United Nations (UN) imposed Resolution 748 in March 1992, initiating economic sanctions against Libya which had deep repercussions for the country's economy. The country suffered an estimated $900 million financial loss as a result. Further problems arose with the west when in January 1989, two Libyan warplanes were shot down by the U.S. off the Libyan coast. Many African states opposed the UN sanctions, with Mandela criticising them on a visit to Gaddafi in October 1997, when he praised Libya for its work in fighting apartheid and awarded Gaddafi the Order of Good Hope. They would only be suspended in 1998 when Libya agreed to allow the extradition of the suspects to the Scottish Court in the Netherlands, in a process overseen by Mandela."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0017",
+    "doc_id": "doc_006",
+    "original_question": "When did England finally change the tax year to 6 April?",
+    "answer": "1800",
+    "aliases": [],
+    "evidence": [
+      "Most Western European countries changed the start of the year to 1 January before they adopted the Gregorian calendar. For example, Scotland changed the start of the Scottish New Year to 1 January in 1600 (this means that 1599 was a short year). England, Ireland and the British colonies changed the start of the year to 1 January in 1752 (so 1751 was a short year with only 282 days) though in England the start of the tax year remained at 25 March (O.S.), 5 April (N.S.) till 1800, when it moved to 6 April. Later in 1752 in September the Gregorian calendar was introduced throughout Britain and the British colonies (see the section Adoption). These two reforms were implemented by the Calendar (New Style) Act 1750."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0018",
+    "doc_id": "doc_006",
+    "original_question": "If you need a date of four days less, what do you subtract from the Julian calendar?",
+    "answer": "-4",
+    "aliases": [],
+    "evidence": [
+      "Up to February 28 in the calendar you are converting from add one day less or subtract one day more than the calculated value. Remember to give February the appropriate number of days for the calendar you are converting into. When you are subtracting days to move from Julian to Gregorian be careful, when calculating the Gregorian equivalent of February 29 (Julian), to remember that February 29 is discounted. Thus if the calculated value is -4 the Gregorian equivalent of this date is February 24."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0020",
+    "doc_id": "doc_007",
+    "original_question": "From what language did Old English borrow some words?",
+    "answer": "Latin",
+    "aliases": [],
+    "evidence": [
+      "Old English contained a certain number of loanwords from Latin, which was the scholarly and diplomatic lingua franca of Western Europe. It is sometimes possible to give approximate dates for the borrowing of individual Latin words based on which patterns of sound change they have undergone. Some Latin words had already been borrowed into the Germanic languages before the ancestral Angles and Saxons left continental Europe for Britain. More entered the language when the Anglo-Saxons were converted to Christianity and Latin-speaking priests became influential. It was also through Irish Christian missionaries that the Latin alphabet was introduced and adapted for the writing of Old English, replacing the earlier runic system. Nonetheless, the largest transfer of Latin-based (mainly Old French) words into English occurred after the Norman Conquest of 1066, and thus in the Middle English rather than the Old English period."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0021",
+    "doc_id": "doc_007",
+    "original_question": "In what century did the Latin alphabet replace the runic system in Old English writing?",
+    "answer": "9th",
+    "aliases": [],
+    "evidence": [
+      "Old English is one of the West Germanic languages, and its closest relatives are Old Frisian and Old Saxon. Like other old Germanic languages, it is very different from Modern English and difficult for Modern English speakers to understand without study. Old English grammar is quite similar to that of modern German: nouns, adjectives, pronouns, and verbs have many inflectional endings and forms, and word order is much freer. The oldest Old English inscriptions were written using a runic system, but from about the 9th century this was replaced by a version of the Latin alphabet."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0023",
+    "doc_id": "doc_008",
+    "original_question": "How many shrines exist in the Potala Palace?",
+    "answer": "10,000",
+    "aliases": [],
+    "evidence": [
+      "Standing at 117 metres (384 feet) in height and 360 metres (1,180 feet) in width, the Potala Palace is the most important example of Tibetan architecture. Formerly the residence of the Dalai Lama, it contains over one thousand rooms within thirteen stories, and houses portraits of the past Dalai Lamas and statues of the Buddha. It is divided between the outer White Palace, which serves as the administrative quarters, and the inner Red Quarters, which houses the assembly hall of the Lamas, chapels, 10,000 shrines, and a vast library of Buddhist scriptures. The Potala Palace is a World Heritage Site, as is Norbulingka, the former summer residence of the Dalai Lama."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0024",
+    "doc_id": "doc_008",
+    "original_question": "When was Kham incorporated into neighboring Chinese provinces?",
+    "answer": "1728",
+    "aliases": [],
+    "evidence": [
+      "Qing dynasty rule in Tibet began with their 1720 expedition to the country when they expelled the invading Dzungars. Amdo came under Qing control in 1724, and eastern Kham was incorporated into neighbouring Chinese provinces in 1728. Meanwhile, the Qing government sent resident commissioners called Ambans to Lhasa. In 1750 the Ambans and the majority of the Han Chinese and Manchus living in Lhasa were killed in a riot, and Qing troops arrived quickly and suppressed the rebels in the next year. Like the preceding Yuan dynasty, the Manchus of the Qing dynasty exerted military and administrative control of the region, while granting it a degree of political autonomy. The Qing commander publicly executed a number of supporters of the rebels and, as in 1723 and 1728, made changes in the political structure and drew up a formal organization plan. The Qing now restored the Dalai Lama as ruler, leading the governing council called Kashag, but elevated the role of Ambans to include more direct involvement in Tibetan internal affairs. At the same time the Qing took steps to counterbalance the power of the aristocracy by adding officials recruited from the clergy to key posts."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0026",
+    "doc_id": "doc_009",
+    "original_question": "Where does protein digestion occur?",
+    "answer": "in the stomach and duodenum",
+    "aliases": [],
+    "evidence": [
+      "Protein digestion occurs in the stomach and duodenum in which 3 main enzymes, pepsin secreted by the stomach and trypsin and chymotrypsin secreted by the pancreas, break down food proteins into polypeptides that are then broken down by various exopeptidases and dipeptidases into amino acids. The digestive enzymes however are mostly secreted as their inactive precursors, the zymogens. For example, trypsin is secreted by pancreas in the form of trypsinogen, which is activated in the duodenum by enterokinase to form trypsin. Trypsin then cleaves proteins to smaller polypeptides."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0027",
+    "doc_id": "doc_009",
+    "original_question": "What is one molecule of fat?",
+    "answer": "a triglyceride",
+    "aliases": [],
+    "evidence": [
+      "Digestion of some fats can begin in the mouth where lingual lipase breaks down some short chain lipids into diglycerides. However fats are mainly digested in the small intestine. The presence of fat in the small intestine produces hormones that stimulate the release of pancreatic lipase from the pancreas and bile from the liver which helps in the emulsification of fats for absorption of fatty acids. Complete digestion of one molecule of fat (a triglyceride) results a mixture of fatty acids, mono- and di-glycerides, as well as some undigested triglycerides, but no free glycerol molecules."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0029",
+    "doc_id": "doc_010",
+    "original_question": "What language has two-way distinctions between aspirated and voiced?",
+    "answer": "Western Armenian",
+    "aliases": [],
+    "evidence": [
+      "Western Armenian has a two-way distinction between aspirated and voiced: /tʰ d/. Western Armenian aspirated /tʰ/ corresponds to Eastern Armenian aspirated /tʰ/ and voiced /d/, and Western voiced /d/ corresponds to Eastern voiceless /t/."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0030",
+    "doc_id": "doc_010",
+    "original_question": "Voiced aspirated consonants are what type?",
+    "answer": "breathy-voiced",
+    "aliases": [],
+    "evidence": [
+      "Voiced consonants are seldom actually aspirated. Symbols for voiced consonants followed by ⟨◌ʰ⟩, such as ⟨bʰ⟩, typically represent consonants with breathy voiced release (see below). In the grammatical tradition of Sanskrit, aspirated consonants are called voiceless aspirated, and breathy-voiced consonants are called voiced aspirated."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0032",
+    "doc_id": "doc_011",
+    "original_question": "How much funding was blocked?",
+    "answer": "$244 million",
+    "aliases": [],
+    "evidence": [
+      "President Bush denied funding to the UNFPA. Over the course of the Bush Administration, a total of $244 million in Congressionally approved funding was blocked by the Executive Branch."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0033",
+    "doc_id": "doc_011",
+    "original_question": "What is the topic of the fifth goal?",
+    "answer": "gender equality",
+    "aliases": [],
+    "evidence": [
+      "The Sustainable Development Goals are ambitious, and they will require enormous efforts across countries, continents, industries and disciplines - but they are achievable. UNFPA is working with governments, partners and other UN agencies to directly tackle many of these goals - in particular Goal 3 on health, Goal 4 on education and Goal 5 on gender equality - and contributes in a variety of ways to achieving many of the rest. "
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0035",
+    "doc_id": "doc_012",
+    "original_question": "Who was the new movement meant to suit the needs of?",
+    "answer": "the middle and working classes",
+    "aliases": [],
+    "evidence": [
+      "When modern architecture was first practiced, it was an avant-garde movement with moral, philosophical, and aesthetic underpinnings. Immediately after World War I, pioneering modernist architects sought to develop a completely new style appropriate for a new post-war social and economic order, focused on meeting the needs of the middle and working classes. They rejected the architectural practice of the academic refinement of historical styles which served the rapidly declining aristocratic order. The approach of the Modernist architects was to reduce buildings to pure forms, removing historical references and ornament in favor of functionalist details. Buildings displayed their functional and structural elements, exposing steel beams and concrete surfaces instead of hiding them behind decorative forms."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0036",
+    "doc_id": "doc_012",
+    "original_question": "What was most significant in architecture according to Ruskin?",
+    "answer": "the aesthetic",
+    "aliases": [],
+    "evidence": [
+      "For Ruskin, the aesthetic was of overriding significance. His work goes on to state that a building is not truly a work of architecture unless it is in some way \"adorned\". For Ruskin, a well-constructed, well-proportioned, functional building needed string courses or rustication, at the very least."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0038",
+    "doc_id": "doc_013",
+    "original_question": "What famous poem with an unknown author was written during the Heian period?",
+    "answer": "Iroha",
+    "aliases": [],
+    "evidence": [
+      "The lyrics of the modern Japanese national anthem, Kimi ga Yo, were written in the Heian period, as was The Tale of Genji by Murasaki Shikibu, one of the first novels ever written. Murasaki Shikibu's contemporary and rival Sei Shōnagon's revealing observations and musings as an attendant in the Empress' court were recorded collectively as The Pillow Book in the 990s, which revealed the quotidian capital lifestyle. The Heian period produced a flowering of poetry including works of Ariwara no Narihira, Ono no Komachi, Izumi Shikibu, Murasaki Shikibu, Saigyō and Fujiwara no Teika. The famous Japanese poem known as the Iroha (いろは), of uncertain authorship, was also written during the Heian period."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0039",
+    "doc_id": "doc_013",
+    "original_question": "Tendai Buddhism suggested that enlightenment was accessible to who?",
+    "answer": "every creature",
+    "aliases": [],
+    "evidence": [
+      "Buddhism began to spread throughout Japan during the Heian period, primarily through two major esoteric sects, Tendai and Shingon. Tendai originated in China and is based on the Lotus Sutra, one of the most important sutras of Mahayana Buddhism; Saichō was key to its transmission to Japan. Shingon is the Japanese transmission of the Chinese Chen Yen school. Shingon, brought to Japan by the monk Kūkai, emphasizes Esoteric Buddhism. Both Kūkai and Saichō aimed to connect state and religion and establish support from the aristocracy, leading to the notion of 'aristocratic Buddhism'. An important element of Tendai doctrine was the suggestion that enlightenment was accessible to \"every creature\". Saichō also sought independent ordination for Tendai monks. A close relationship developed between the Tendai monastery complex on Mount Hiei and the imperial court in its new capital at the foot of the mountain. As a result, Tendai emphasized great reverence for the emperor and the nation. Kammu himself was a notable patron of the otherworldly Tendai sect, which rose to great power over the ensuing centuries. Kūkai greatly impressed the emperors who succeeded Emperor Kammu, and also generations of Japanese, not only with his holiness but also with his poetry, calligraphy, painting, and sculpture. Shingon, through its use of \"rich symbols, rituals and mandalas\" held a wide-ranging appeal."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0041",
+    "doc_id": "doc_014",
+    "original_question": "When did the Kangxi Emperor occupy Lhasa?",
+    "answer": "1720",
+    "aliases": [],
+    "evidence": [
+      "When the Dzungar Mongols attempted to spread their territory from what is now Xinjiang into Tibet, the Kangxi Emperor (r. 1661–1722) responded to Tibetan pleas for aid with his own expedition to Tibet, occupying Lhasa in 1720. By 1751, during the reign of the Qianlong Emperor (r. 1735–1796), a protectorate and permanent Qing dynasty garrison was established in Tibet. As of 1751, Albert Kolb writes that \"Chinese claims to suzerainty over Tibet date from this time.\""
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0042",
+    "doc_id": "doc_014",
+    "original_question": "Who was Genghis Khan's successor?",
+    "answer": "Ögedei Khan",
+    "aliases": [],
+    "evidence": [
+      "In 1207, the Mongol ruler Genghis Khan (r. 1206–1227) conquered and subjugated the ethnic Tangut state of the Western Xia (1038–1227). In the same year, he established diplomatic relations with Tibet by sending envoys there. The conquest of the Western Xia alarmed Tibetan rulers, who decided to pay tribute to the Mongols. However, when they ceased to pay tribute after Genghis Khan's death, his successor Ögedei Khan (r. 1229–1241) launched an invasion into Tibet."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0044",
+    "doc_id": "doc_015",
+    "original_question": "Why are the codes and responsa different in regards to details?",
+    "answer": "philosophical differences",
+    "aliases": [],
+    "evidence": [
+      "For guidance in practical application of Jewish law, the majority of Orthodox Jews appeal to the Shulchan Aruch (\"Code of Jewish Law\" composed in the 16th century by Rabbi Joseph Caro) together with its surrounding commentaries. Thus, at a general level, there is a large degree of uniformity amongst all Orthodox Jews. Concerning the details, however, there is often variance: decisions may be based on various of the standardized codes of Jewish Law that have been developed over the centuries, as well as on the various responsa. These codes and responsa may differ from each other as regards detail (and reflecting the above philosophical differences, as regards the weight assigned to these). By and large, however, the differences result from the historic dispersal of the Jews and the consequent development of differences among regions in their practices (see minhag)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0045",
+    "doc_id": "doc_015",
+    "original_question": "What besides Modern Orthodox Judaism does Orthodox Judaism consist of?",
+    "answer": "Haredi Judaism",
+    "aliases": [],
+    "evidence": [
+      "Orthodox Judaism is the approach to religious Judaism which subscribes to a tradition of mass revelation and adheres to the interpretation and application of the laws and ethics of the Torah as legislated in the Talmudic texts by the Tanaim and Amoraim. These texts were subsequently developed and applied by later authorities, known as the Gaonim, Rishonim, and Acharonim. Orthodox Judaism generally includes Modern Orthodox Judaism (אורתודוקסיה מודרנית) and Ultra-Orthodox or Haredi Judaism (יהדות חרדית), but complete within is a wide range of philosophies. Although Orthodox Judaism would probably be considered the mainstream expression of Judaism prior to the 19th century, for some Orthodox Judaism is a modern self-identification that distinguishes it from traditional pre-modern Judaism."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0047",
+    "doc_id": "doc_016",
+    "original_question": "Traditional character encodings don't allow what type of computer processing?",
+    "answer": "multilingual computer processing",
+    "aliases": [],
+    "evidence": [
+      "Unicode has the explicit aim of transcending the limitations of traditional character encodings, such as those defined by the ISO 8859 standard, which find wide usage in various countries of the world but remain largely incompatible with each other. Many traditional character encodings share a common problem in that they allow bilingual computer processing (usually using Latin characters and the local script), but not multilingual computer processing (computer processing of arbitrary scripts mixed with each other)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0048",
+    "doc_id": "doc_016",
+    "original_question": "what version of python can be used with UTF-32?",
+    "answer": "2.2",
+    "aliases": [],
+    "evidence": [
+      "In UTF-32 and UCS-4, one 32-bit code value serves as a fairly direct representation of any character's code point (although the endianness, which varies across different platforms, affects how the code value manifests as an octet sequence). In the other encodings, each code point may be represented by a variable number of code values. UTF-32 is widely used as an internal representation of text in programs (as opposed to stored or transmitted text), since every Unix operating system that uses the gcc compilers to generate software uses it as the standard \"wide character\" encoding. Some programming languages, such as Seed7, use UTF-32 as internal representation for strings and characters. Recent versions of the Python programming language (beginning with 2.2) may also be configured to use UTF-32 as the representation for Unicode strings, effectively disseminating such encoding in high-level coded software."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0050",
+    "doc_id": "doc_017",
+    "original_question": "From whom was Rome asking for protection?",
+    "answer": "Hannibal",
+    "aliases": [],
+    "evidence": [
+      "Extraordinary circumstances called for extraordinary sacrifice: in one of the many crises of the Second Punic War, Jupiter Capitolinus was promised every animal born that spring (see ver sacrum), to be rendered after five more years of protection from Hannibal and his allies. The \"contract\" with Jupiter is exceptionally detailed. All due care would be taken of the animals. If any died or were stolen before the scheduled sacrifice, they would count as already sacrificed, since they had already been consecrated. Normally, if the gods failed to keep their side of the bargain, the offered sacrifice would be withheld. In the imperial period, sacrifice was withheld following Trajan's death because the gods had not kept the Emperor safe for the stipulated period. In Pompeii, the Genius of the living emperor was offered a bull: presumably a standard practise in Imperial cult, though minor offerings (incense and wine) were also made."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0051",
+    "doc_id": "doc_017",
+    "original_question": "What pleas were rejected by the empire?",
+    "answer": "religious tolerance",
+    "aliases": [],
+    "evidence": [
+      "The emperor Julian made a short-lived attempt to revive traditional and Hellenistic religion and to affirm the special status of Judaism, but in 380 under Theodosius I, Nicene Christianity became the official state religion of the Roman Empire. Pleas for religious tolerance from traditionalists such as the senator Symmachus (d. 402) were rejected. Christianity became increasingly popular. Heretics as well as non-Christians were subject to exclusion from public life or persecution, but Rome's original religious hierarchy and many aspects of its ritual influenced Christian forms, and many pre-Christian beliefs and practices survived in Christian festivals and local traditions."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0053",
+    "doc_id": "doc_018",
+    "original_question": "What does any living organism rely on to be able to grow and reproduce?",
+    "answer": "an external source of energy",
+    "aliases": [],
+    "evidence": [
+      "Any living organism relies on an external source of energy—radiation from the Sun in the case of green plants, chemical energy in some form in the case of animals—to be able to grow and reproduce. The daily 1500–2000 Calories (6–8 MJ) recommended for a human adult are taken as a combination of oxygen and food molecules, the latter mostly carbohydrates and fats, of which glucose (C6H12O6) and stearin (C57H110O6) are convenient examples. The food molecules are oxidised to carbon dioxide and water in the mitochondria"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0054",
+    "doc_id": "doc_018",
+    "original_question": "What is often determined by entropy considerations?",
+    "answer": "direction of transformations in energy",
+    "aliases": [],
+    "evidence": [
+      "There are strict limits to how efficiently heat can be converted into work in a cyclic process, e.g. in a heat engine, as described by Carnot's theorem and the second law of thermodynamics. However, some energy transformations can be quite efficient. The direction of transformations in energy (what kind of energy is transformed to what other kind) is often determined by entropy (equal energy spread among all available degrees of freedom) considerations. In practice all energy transformations are permitted on a small scale, but certain larger transformations are not permitted because it is statistically unlikely that energy or matter will randomly move into more concentrated forms or smaller spaces."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0056",
+    "doc_id": "doc_019",
+    "original_question": "What languages did Victoria take lessons in?",
+    "answer": "French, German, Italian, and Latin",
+    "aliases": [],
+    "evidence": [
+      "Victoria later described her childhood as \"rather melancholy\". Her mother was extremely protective, and Victoria was raised largely isolated from other children under the so-called \"Kensington System\", an elaborate set of rules and protocols devised by the Duchess and her ambitious and domineering comptroller, Sir John Conroy, who was rumoured to be the Duchess's lover. The system prevented the princess from meeting people whom her mother and Conroy deemed undesirable (including most of her father's family), and was designed to render her weak and dependent upon them. The Duchess avoided the court because she was scandalised by the presence of King William's bastard children, and perhaps prompted the emergence of Victorian morality by insisting that her daughter avoid any appearance of sexual impropriety. Victoria shared a bedroom with her mother every night, studied with private tutors to a regular timetable, and spent her play-hours with her dolls and her King Charles spaniel, Dash. Her lessons included French, German, Italian, and Latin, but she spoke only English at home."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0057",
+    "doc_id": "doc_019",
+    "original_question": "The Dutchesses brother Leopold was the King of what country?",
+    "answer": "the Belgians",
+    "aliases": [],
+    "evidence": [
+      "By 1836, the Duchess's brother, Leopold, who had been King of the Belgians since 1831, hoped to marry his niece to his nephew, Prince Albert of Saxe-Coburg and Gotha. Leopold, Victoria's mother, and Albert's father (Ernest I, Duke of Saxe-Coburg and Gotha) were siblings. Leopold arranged for Victoria's mother to invite her Coburg relatives to visit her in May 1836, with the purpose of introducing Victoria to Albert. William IV, however, disapproved of any match with the Coburgs, and instead favoured the suit of Prince Alexander of the Netherlands, second son of the Prince of Orange. Victoria was aware of the various matrimonial plans and critically appraised a parade of eligible princes. According to her diary, she enjoyed Albert's company from the beginning. After the visit she wrote, \"[Albert] is extremely handsome; his hair is about the same colour as mine; his eyes are large and blue, and he has a beautiful nose and a very sweet mouth with fine teeth; but the charm of his countenance is his expression, which is most delightful.\" Alexander, on the other hand, was \"very plain\"."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0059",
+    "doc_id": "doc_020",
+    "original_question": "Chinese spoken in Wu was influenced by Chinese spoken where?",
+    "answer": "the state of Chu",
+    "aliases": [],
+    "evidence": [
+      "Quite a few words from the variety of Old Chinese spoken in the state of Wu (where the ancestral language of Min and Wu dialect families originated and which was likely influenced by the Chinese spoken in the state of Chu which itself was not founded by Chinese speakers),[citation needed] and later words from Middle Chinese as well, have retained the original meanings in Hokkien, while many of their counterparts in Mandarin Chinese have either fallen out of daily use, have been substituted with other words (some of which are borrowed from other languages while others are new developments), or have developed newer meanings. The same may be said of Hokkien as well, since some lexical meaning evolved in step with Mandarin while others are wholly innovative developments."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus3_q0060",
+    "doc_id": "doc_020",
+    "original_question": "During what dynasty did the Xiamen dialect develope?",
+    "answer": "late Ming dynasty",
+    "aliases": [],
+    "evidence": [
+      "Xiamen dialect, sometimes known as Amoy, is the main dialect spoken in the Chinese city of Xiamen and its surrounding regions of Tong'an and Xiang'an, both of which are now included in the Greater Xiamen area. This dialect developed in the late Ming dynasty when Xiamen was increasingly taking over Quanzhou's position as the main port of trade in southeastern China. Quanzhou traders began travelling southwards to Xiamen to carry on their businesses while Zhangzhou peasants began traveling northwards to Xiamen in search of job opportunities. It is at this time when a need for a common language arose. The Quanzhou and Zhangzhou varieties are similar in many ways (as can be seen from the common place of Henan Luoyang where they originated), but due to differences in accents, communication can be a problem. Quanzhou businessmen considered their speech to be the prestige accent and considered Zhangzhou's to be a village dialect. Over the centuries, dialect leveling occurred and the two speeches mixed to produce the Amoy dialect."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  }
+]

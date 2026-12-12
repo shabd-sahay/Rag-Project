@@ -1,0 +1,902 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "Contextual Recurrent Units for Cloze-style Reading Comprehension",
+    "source": "qasper",
+    "source_id": "1911.05960",
+    "position": 1,
+    "added_at_scale": 20,
+    "words": 4262
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "Neural Cross-Lingual Relation Extraction Based on Bilingual Word Embedding Mapping",
+    "source": "qasper",
+    "source_id": "1911.00069",
+    "position": 2,
+    "added_at_scale": 20,
+    "words": 4562
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "A Novel ILP Framework for Summarizing Content with High Lexical Variety",
+    "source": "qasper",
+    "source_id": "1807.09671",
+    "position": 3,
+    "added_at_scale": 20,
+    "words": 7590
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "Fine-Grained Named Entity Recognition using ELMo and Wikidata",
+    "source": "qasper",
+    "source_id": "1904.10503",
+    "position": 4,
+    "added_at_scale": 20,
+    "words": 2649
+  },
+  {
+    "doc_id": "doc_005",
+    "title": "To Tune or Not To Tune? How About the Best of Both Worlds?",
+    "source": "qasper",
+    "source_id": "1907.05338",
+    "position": 5,
+    "added_at_scale": 20,
+    "words": 3424
+  },
+  {
+    "doc_id": "doc_006",
+    "title": "Reducing Gender Bias in Abusive Language Detection",
+    "source": "qasper",
+    "source_id": "1808.07231",
+    "position": 6,
+    "added_at_scale": 20,
+    "words": 2666
+  },
+  {
+    "doc_id": "doc_007",
+    "title": "Feature-Dependent Confusion Matrices for Low-Resource NER Labeling with Noisy Labels",
+    "source": "qasper",
+    "source_id": "1910.06061",
+    "position": 7,
+    "added_at_scale": 20,
+    "words": 2544
+  },
+  {
+    "doc_id": "doc_008",
+    "title": "Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter",
+    "source": "qasper",
+    "source_id": "1901.05389",
+    "position": 8,
+    "added_at_scale": 20,
+    "words": 5864
+  },
+  {
+    "doc_id": "doc_009",
+    "title": "SocialNLP EmotionX 2019 Challenge Overview: Predicting Emotions in Spoken Dialogues and Chats",
+    "source": "qasper",
+    "source_id": "1909.07734",
+    "position": 9,
+    "added_at_scale": 20,
+    "words": 2457
+  },
+  {
+    "doc_id": "doc_010",
+    "title": "Unsupervised Question Decomposition for Question Answering",
+    "source": "qasper",
+    "source_id": "2002.09758",
+    "position": 10,
+    "added_at_scale": 20,
+    "words": 6916
+  },
+  {
+    "doc_id": "doc_011",
+    "title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+    "source": "qasper",
+    "source_id": "2004.01820",
+    "position": 11,
+    "added_at_scale": 20,
+    "words": 6575
+  },
+  {
+    "doc_id": "doc_012",
+    "title": "Sentiment Analysis of Code-Mixed Indian Languages: An Overview of SAIL_Code-Mixed Shared Task @ICON-2017",
+    "source": "qasper",
+    "source_id": "1803.06745",
+    "position": 12,
+    "added_at_scale": 20,
+    "words": 2602
+  },
+  {
+    "doc_id": "doc_013",
+    "title": "A Focus on Neural Machine Translation for African Languages",
+    "source": "qasper",
+    "source_id": "1906.05685",
+    "position": 13,
+    "added_at_scale": 20,
+    "words": 3705
+  },
+  {
+    "doc_id": "doc_014",
+    "title": "Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets",
+    "source": "qasper",
+    "source_id": "2002.04181",
+    "position": 14,
+    "added_at_scale": 20,
+    "words": 1644
+  },
+  {
+    "doc_id": "doc_015",
+    "title": "Different Absorption from the Same Sharing: Sifted Multi-task Learning for Fake News Detection",
+    "source": "qasper",
+    "source_id": "1909.01720",
+    "position": 15,
+    "added_at_scale": 20,
+    "words": 4418
+  },
+  {
+    "doc_id": "doc_016",
+    "title": "Tweet2Vec: Learning Tweet Embeddings Using Character-level CNN-LSTM Encoder-Decoder",
+    "source": "qasper",
+    "source_id": "1607.07514",
+    "position": 16,
+    "added_at_scale": 20,
+    "words": 2708
+  },
+  {
+    "doc_id": "doc_017",
+    "title": "A Hierarchical Model for Data-to-Text Generation",
+    "source": "qasper",
+    "source_id": "1912.10011",
+    "position": 17,
+    "added_at_scale": 20,
+    "words": 4979
+  },
+  {
+    "doc_id": "doc_018",
+    "title": "TLT-school: a Corpus of Non Native Children Speech",
+    "source": "qasper",
+    "source_id": "2001.08051",
+    "position": 18,
+    "added_at_scale": 20,
+    "words": 4159
+  },
+  {
+    "doc_id": "doc_019",
+    "title": "A Lost Croatian Cybernetic Machine Translation Program",
+    "source": "qasper",
+    "source_id": "1908.08917",
+    "position": 19,
+    "added_at_scale": 20,
+    "words": 4459
+  },
+  {
+    "doc_id": "doc_020",
+    "title": "Event Outcome Prediction using Sentiment Analysis and Crowd Wisdom in Microblog Feeds",
+    "source": "qasper",
+    "source_id": "1912.05066",
+    "position": 20,
+    "added_at_scale": 20,
+    "words": 5793
+  },
+  {
+    "doc_id": "doc_021",
+    "title": "Semantic Web for Machine Translation: Challenges and Directions",
+    "source": "qasper",
+    "source_id": "1907.10676",
+    "position": 21,
+    "added_at_scale": 30,
+    "words": 3379
+  },
+  {
+    "doc_id": "doc_022",
+    "title": "How Language-Neutral is Multilingual BERT?",
+    "source": "qasper",
+    "source_id": "1911.03310",
+    "position": 22,
+    "added_at_scale": 30,
+    "words": 2303
+  },
+  {
+    "doc_id": "doc_023",
+    "title": "A Deep Learning Architecture for De-identification of Patient Notes: Implementation and Evaluation",
+    "source": "qasper",
+    "source_id": "1810.01570",
+    "position": 23,
+    "added_at_scale": 30,
+    "words": 4733
+  },
+  {
+    "doc_id": "doc_024",
+    "title": "Text Summarization using Abstract Meaning Representation",
+    "source": "qasper",
+    "source_id": "1706.01678",
+    "position": 24,
+    "added_at_scale": 30,
+    "words": 4729
+  },
+  {
+    "doc_id": "doc_025",
+    "title": "Automatic Judgment Prediction via Legal Reading Comprehension",
+    "source": "qasper",
+    "source_id": "1809.06537",
+    "position": 25,
+    "added_at_scale": 30,
+    "words": 4368
+  },
+  {
+    "doc_id": "doc_026",
+    "title": "A Study on Neural Network Language Modeling",
+    "source": "qasper",
+    "source_id": "1708.07252",
+    "position": 26,
+    "added_at_scale": 30,
+    "words": 6432
+  },
+  {
+    "doc_id": "doc_027",
+    "title": "Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group",
+    "source": "qasper",
+    "source_id": "1912.03804",
+    "position": 27,
+    "added_at_scale": 30,
+    "words": 3919
+  },
+  {
+    "doc_id": "doc_028",
+    "title": "Question Answering on Freebase via Relation Extraction and Textual Evidence",
+    "source": "qasper",
+    "source_id": "1603.00957",
+    "position": 28,
+    "added_at_scale": 30,
+    "words": 5184
+  },
+  {
+    "doc_id": "doc_029",
+    "title": "Clotho: An Audio Captioning Dataset",
+    "source": "qasper",
+    "source_id": "1910.09387",
+    "position": 29,
+    "added_at_scale": 30,
+    "words": 3505
+  },
+  {
+    "doc_id": "doc_030",
+    "title": "Humor Detection: A Transformer Gets the Last Laugh",
+    "source": "qasper",
+    "source_id": "1909.00252",
+    "position": 30,
+    "added_at_scale": 30,
+    "words": 2242
+  },
+  {
+    "doc_id": "doc_031",
+    "title": "e-SNLI-VE-2.0: Corrected Visual-Textual Entailment with Natural Language Explanations",
+    "source": "qasper",
+    "source_id": "2004.03744",
+    "position": 31,
+    "added_at_scale": 40,
+    "words": 5185
+  },
+  {
+    "doc_id": "doc_032",
+    "title": "\"Wait, I'm Still Talking!\"Predicting the Dialogue Interaction Behavior Using Imagine-Then-Arbitrate Model",
+    "source": "qasper",
+    "source_id": "2002.09616",
+    "position": 32,
+    "added_at_scale": 40,
+    "words": 3856
+  },
+  {
+    "doc_id": "doc_033",
+    "title": "Transformer Transducer: A Streamable Speech Recognition Model with Transformer Encoders and RNN-T Loss",
+    "source": "qasper",
+    "source_id": "2002.02562",
+    "position": 33,
+    "added_at_scale": 40,
+    "words": 3147
+  },
+  {
+    "doc_id": "doc_034",
+    "title": "A Neural Approach to Discourse Relation Signal Detection",
+    "source": "qasper",
+    "source_id": "2001.02380",
+    "position": 34,
+    "added_at_scale": 40,
+    "words": 13174
+  },
+  {
+    "doc_id": "doc_035",
+    "title": "Harnessing Cognitive Features for Sarcasm Detection",
+    "source": "qasper",
+    "source_id": "1701.05574",
+    "position": 35,
+    "added_at_scale": 40,
+    "words": 3919
+  },
+  {
+    "doc_id": "doc_036",
+    "title": "A multi-layer approach to disinformation detection on Twitter",
+    "source": "qasper",
+    "source_id": "2002.12612",
+    "position": 36,
+    "added_at_scale": 40,
+    "words": 5379
+  },
+  {
+    "doc_id": "doc_037",
+    "title": "Detecting Online Hate Speech Using Context Aware Models",
+    "source": "qasper",
+    "source_id": "1710.07395",
+    "position": 37,
+    "added_at_scale": 40,
+    "words": 3161
+  },
+  {
+    "doc_id": "doc_038",
+    "title": "Characterizing Political Fake News in Twitter by its Meta-Data",
+    "source": "qasper",
+    "source_id": "1712.05999",
+    "position": 38,
+    "added_at_scale": 40,
+    "words": 3683
+  },
+  {
+    "doc_id": "doc_039",
+    "title": "A Multi-level Neural Network for Implicit Causality Detection in Web Texts",
+    "source": "qasper",
+    "source_id": "1908.07822",
+    "position": 39,
+    "added_at_scale": 40,
+    "words": 4705
+  },
+  {
+    "doc_id": "doc_040",
+    "title": "A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks",
+    "source": "qasper",
+    "source_id": "1610.08815",
+    "position": 40,
+    "added_at_scale": 40,
+    "words": 5160
+  },
+  {
+    "doc_id": "doc_041",
+    "title": "Comparative Studies of Detecting Abusive Language on Twitter",
+    "source": "qasper",
+    "source_id": "1808.10245",
+    "position": 41,
+    "added_at_scale": 50,
+    "words": 2221
+  },
+  {
+    "doc_id": "doc_042",
+    "title": "Collecting Indicators of Compromise from Unstructured Text of Cybersecurity Articles using Neural-Based Sequence Labelling",
+    "source": "qasper",
+    "source_id": "1907.02636",
+    "position": 42,
+    "added_at_scale": 50,
+    "words": 4496
+  },
+  {
+    "doc_id": "doc_043",
+    "title": "Correcting Length Bias in Neural Machine Translation",
+    "source": "qasper",
+    "source_id": "1808.10006",
+    "position": 43,
+    "added_at_scale": 50,
+    "words": 4498
+  },
+  {
+    "doc_id": "doc_044",
+    "title": "TexTrolls: Identifying Russian Trolls on Twitter from a Textual Perspective",
+    "source": "qasper",
+    "source_id": "1910.01340",
+    "position": 44,
+    "added_at_scale": 50,
+    "words": 3920
+  },
+  {
+    "doc_id": "doc_045",
+    "title": "Combating Adversarial Misspellings with Robust Word Recognition",
+    "source": "qasper",
+    "source_id": "1905.11268",
+    "position": 45,
+    "added_at_scale": 50,
+    "words": 4527
+  },
+  {
+    "doc_id": "doc_046",
+    "title": "Sentiment Analysis of Twitter Data for Predicting Stock Market Movements",
+    "source": "qasper",
+    "source_id": "1610.09225",
+    "position": 46,
+    "added_at_scale": 50,
+    "words": 2831
+  },
+  {
+    "doc_id": "doc_047",
+    "title": "From English To Foreign Languages: Transferring Pre-trained Language Models",
+    "source": "qasper",
+    "source_id": "2002.07306",
+    "position": 47,
+    "added_at_scale": 50,
+    "words": 3732
+  },
+  {
+    "doc_id": "doc_048",
+    "title": "\"What is Relevant in a Text Document?\": An Interpretable Machine Learning Approach",
+    "source": "qasper",
+    "source_id": "1612.07843",
+    "position": 48,
+    "added_at_scale": 50,
+    "words": 8794
+  },
+  {
+    "doc_id": "doc_049",
+    "title": "Conversational Intent Understanding for Passengers in Autonomous Vehicles",
+    "source": "qasper",
+    "source_id": "1901.04899",
+    "position": 49,
+    "added_at_scale": 50,
+    "words": 826
+  },
+  {
+    "doc_id": "doc_050",
+    "title": "Arabic Offensive Language on Twitter: Analysis and Experiments",
+    "source": "qasper",
+    "source_id": "2004.02192",
+    "position": 50,
+    "added_at_scale": 50,
+    "words": 4755
+  },
+  {
+    "doc_id": "doc_051",
+    "title": "A Benchmark Dataset for Learning to Intervene in Online Hate Speech",
+    "source": "qasper",
+    "source_id": "1909.04251",
+    "position": 51,
+    "added_at_scale": 60,
+    "words": 4708
+  },
+  {
+    "doc_id": "doc_052",
+    "title": "Going Beneath the Surface: Evaluating Image Captioning for Grammaticality, Truthfulness and Diversity",
+    "source": "qasper",
+    "source_id": "1912.08960",
+    "position": 52,
+    "added_at_scale": 60,
+    "words": 3862
+  },
+  {
+    "doc_id": "doc_053",
+    "title": "A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking",
+    "source": "qasper",
+    "source_id": "1911.01214",
+    "position": 53,
+    "added_at_scale": 60,
+    "words": 5721
+  },
+  {
+    "doc_id": "doc_054",
+    "title": "Contextualize, Show and Tell: A Neural Visual Storyteller",
+    "source": "qasper",
+    "source_id": "1806.00738",
+    "position": 54,
+    "added_at_scale": 60,
+    "words": 1592
+  },
+  {
+    "doc_id": "doc_055",
+    "title": "Language Technology Programme for Icelandic 2019-2023",
+    "source": "qasper",
+    "source_id": "2003.09244",
+    "position": 55,
+    "added_at_scale": 60,
+    "words": 6008
+  },
+  {
+    "doc_id": "doc_056",
+    "title": "Continuous multilinguality with language vectors",
+    "source": "qasper",
+    "source_id": "1612.07486",
+    "position": 56,
+    "added_at_scale": 60,
+    "words": 2303
+  },
+  {
+    "doc_id": "doc_057",
+    "title": "Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation",
+    "source": "qasper",
+    "source_id": "1911.03842",
+    "position": 57,
+    "added_at_scale": 60,
+    "words": 3542
+  },
+  {
+    "doc_id": "doc_058",
+    "title": "CrossWOZ: A Large-Scale Chinese Cross-Domain Task-Oriented Dialogue Dataset",
+    "source": "qasper",
+    "source_id": "2002.11893",
+    "position": 58,
+    "added_at_scale": 60,
+    "words": 5803
+  },
+  {
+    "doc_id": "doc_059",
+    "title": "Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns",
+    "source": "qasper",
+    "source_id": "1911.05652",
+    "position": 59,
+    "added_at_scale": 60,
+    "words": 2721
+  },
+  {
+    "doc_id": "doc_060",
+    "title": "ViGGO: A Video Game Corpus for Data-To-Text Generation in Open-Domain Conversation",
+    "source": "qasper",
+    "source_id": "1910.12129",
+    "position": 60,
+    "added_at_scale": 60,
+    "words": 3660
+  },
+  {
+    "doc_id": "doc_061",
+    "title": "KeyVec: Key-semantics Preserving Document Representations",
+    "source": "qasper",
+    "source_id": "1709.09749",
+    "position": 61,
+    "added_at_scale": 70,
+    "words": 2112
+  },
+  {
+    "doc_id": "doc_062",
+    "title": "What Does My QA Model Know? Devising Controlled Probes using Expert Knowledge",
+    "source": "qasper",
+    "source_id": "1912.13337",
+    "position": 62,
+    "added_at_scale": 70,
+    "words": 6960
+  },
+  {
+    "doc_id": "doc_063",
+    "title": "An Investigation into the Effectiveness of Enhancement in ASR Training and Test for Chime-5 Dinner Party Transcription",
+    "source": "qasper",
+    "source_id": "1909.12208",
+    "position": 63,
+    "added_at_scale": 70,
+    "words": 4171
+  },
+  {
+    "doc_id": "doc_064",
+    "title": "Modeling Multi-Action Policy for Task-Oriented Dialogues",
+    "source": "qasper",
+    "source_id": "1908.11546",
+    "position": 64,
+    "added_at_scale": 70,
+    "words": 2717
+  },
+  {
+    "doc_id": "doc_065",
+    "title": "Finding Street Gang Members on Twitter",
+    "source": "qasper",
+    "source_id": "1610.09516",
+    "position": 65,
+    "added_at_scale": 70,
+    "words": 6177
+  },
+  {
+    "doc_id": "doc_066",
+    "title": "Discriminating between similar languages in Twitter using label propagation",
+    "source": "qasper",
+    "source_id": "1607.05408",
+    "position": 66,
+    "added_at_scale": 70,
+    "words": 965
+  },
+  {
+    "doc_id": "doc_067",
+    "title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+    "source": "qasper",
+    "source_id": "1708.01065",
+    "position": 67,
+    "added_at_scale": 70,
+    "words": 3520
+  },
+  {
+    "doc_id": "doc_068",
+    "title": "Reinforcing an Image Caption Generator Using Off-Line Human Feedback",
+    "source": "qasper",
+    "source_id": "1911.09753",
+    "position": 68,
+    "added_at_scale": 70,
+    "words": 5145
+  },
+  {
+    "doc_id": "doc_069",
+    "title": "Procedural Reasoning Networks for Understanding Multimodal Procedures",
+    "source": "qasper",
+    "source_id": "1909.08859",
+    "position": 69,
+    "added_at_scale": 70,
+    "words": 4497
+  },
+  {
+    "doc_id": "doc_070",
+    "title": "An Annotation Scheme of A Large-scale Multi-party Dialogues Dataset for Discourse Parsing and Machine Comprehension",
+    "source": "qasper",
+    "source_id": "1911.03514",
+    "position": 70,
+    "added_at_scale": 70,
+    "words": 1734
+  },
+  {
+    "doc_id": "doc_071",
+    "title": "How to Do Simultaneous Translation Better with Consecutive Neural Machine Translation?",
+    "source": "qasper",
+    "source_id": "1911.03154",
+    "position": 71,
+    "added_at_scale": 80,
+    "words": 4358
+  },
+  {
+    "doc_id": "doc_072",
+    "title": "A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts",
+    "source": "qasper",
+    "source_id": "2001.05493",
+    "position": 72,
+    "added_at_scale": 80,
+    "words": 4380
+  },
+  {
+    "doc_id": "doc_073",
+    "title": "Learning Distributed Representations of Sentences from Unlabelled Data",
+    "source": "qasper",
+    "source_id": "1602.03483",
+    "position": 73,
+    "added_at_scale": 80,
+    "words": 3777
+  },
+  {
+    "doc_id": "doc_074",
+    "title": "UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning",
+    "source": "qasper",
+    "source_id": "2002.00175",
+    "position": 74,
+    "added_at_scale": 80,
+    "words": 3281
+  },
+  {
+    "doc_id": "doc_075",
+    "title": "Torch-Struct: Deep Structured Prediction Library",
+    "source": "qasper",
+    "source_id": "2002.00876",
+    "position": 75,
+    "added_at_scale": 80,
+    "words": 3020
+  },
+  {
+    "doc_id": "doc_076",
+    "title": "Towards Multimodal Emotion Recognition in German Speech Events in Cars using Transfer Learning",
+    "source": "qasper",
+    "source_id": "1909.02764",
+    "position": 76,
+    "added_at_scale": 80,
+    "words": 4359
+  },
+  {
+    "doc_id": "doc_077",
+    "title": "Learning to Rank Scientific Documents from the Crowd",
+    "source": "qasper",
+    "source_id": "1611.01400",
+    "position": 77,
+    "added_at_scale": 80,
+    "words": 5823
+  },
+  {
+    "doc_id": "doc_078",
+    "title": "The Effect of Context on Metaphor Paraphrase Aptness Judgments",
+    "source": "qasper",
+    "source_id": "1809.01060",
+    "position": 78,
+    "added_at_scale": 80,
+    "words": 4324
+  },
+  {
+    "doc_id": "doc_079",
+    "title": "Expeditious Generation of Knowledge Graph Embeddings",
+    "source": "qasper",
+    "source_id": "1803.07828",
+    "position": 79,
+    "added_at_scale": 80,
+    "words": 3265
+  },
+  {
+    "doc_id": "doc_080",
+    "title": "Embracing data abundance: BookTest Dataset for Reading Comprehension",
+    "source": "qasper",
+    "source_id": "1610.00956",
+    "position": 80,
+    "added_at_scale": 80,
+    "words": 4498
+  },
+  {
+    "doc_id": "doc_081",
+    "title": "GameWikiSum: a Novel Large Multi-Document Summarization Dataset",
+    "source": "qasper",
+    "source_id": "2002.06851",
+    "position": 81,
+    "added_at_scale": 90,
+    "words": 2660
+  },
+  {
+    "doc_id": "doc_082",
+    "title": "End-to-End Multi-View Networks for Text Classification",
+    "source": "qasper",
+    "source_id": "1704.05907",
+    "position": 82,
+    "added_at_scale": 90,
+    "words": 2203
+  },
+  {
+    "doc_id": "doc_083",
+    "title": "Sentence Simplification with Memory-Augmented Neural Networks",
+    "source": "qasper",
+    "source_id": "1804.07445",
+    "position": 83,
+    "added_at_scale": 90,
+    "words": 2530
+  },
+  {
+    "doc_id": "doc_084",
+    "title": "Iterative Policy Learning in End-to-End Trainable Task-Oriented Neural Dialog Models",
+    "source": "qasper",
+    "source_id": "1709.06136",
+    "position": 84,
+    "added_at_scale": 90,
+    "words": 4013
+  },
+  {
+    "doc_id": "doc_085",
+    "title": "Text Understanding with the Attention Sum Reader Network",
+    "source": "qasper",
+    "source_id": "1603.01547",
+    "position": 85,
+    "added_at_scale": 90,
+    "words": 4286
+  },
+  {
+    "doc_id": "doc_086",
+    "title": "Generating Classical Chinese Poems from Vernacular Chinese",
+    "source": "qasper",
+    "source_id": "1909.00279",
+    "position": 86,
+    "added_at_scale": 90,
+    "words": 4274
+  },
+  {
+    "doc_id": "doc_087",
+    "title": "Using Whole Document Context in Neural Machine Translation",
+    "source": "qasper",
+    "source_id": "1910.07481",
+    "position": 87,
+    "added_at_scale": 90,
+    "words": 3132
+  },
+  {
+    "doc_id": "doc_088",
+    "title": "Informative and Controllable Opinion Summarization",
+    "source": "qasper",
+    "source_id": "1909.02322",
+    "position": 88,
+    "added_at_scale": 90,
+    "words": 4222
+  },
+  {
+    "doc_id": "doc_089",
+    "title": "A Neural Approach to Irony Generation",
+    "source": "qasper",
+    "source_id": "1909.06200",
+    "position": 89,
+    "added_at_scale": 90,
+    "words": 4923
+  },
+  {
+    "doc_id": "doc_090",
+    "title": "Learning to Recover Reasoning Chains for Multi-Hop Question Answering via Cooperative Games",
+    "source": "qasper",
+    "source_id": "2004.02393",
+    "position": 90,
+    "added_at_scale": 90,
+    "words": 3031
+  },
+  {
+    "doc_id": "doc_091",
+    "title": "Optimizing Differentiable Relaxations of Coreference Evaluation Metrics",
+    "source": "qasper",
+    "source_id": "1704.04451",
+    "position": 91,
+    "added_at_scale": 100,
+    "words": 3453
+  },
+  {
+    "doc_id": "doc_092",
+    "title": "Learning to Detect Opinion Snippet for Aspect-Based Sentiment Analysis",
+    "source": "qasper",
+    "source_id": "1909.11297",
+    "position": 92,
+    "added_at_scale": 100,
+    "words": 4253
+  },
+  {
+    "doc_id": "doc_093",
+    "title": "Toward Unsupervised Text Content Manipulation",
+    "source": "qasper",
+    "source_id": "1901.09501",
+    "position": 93,
+    "added_at_scale": 100,
+    "words": 4217
+  },
+  {
+    "doc_id": "doc_094",
+    "title": "Classification Betters Regression in Query-based Multi-document Summarisation Techniques for Question Answering: Macquarie University at BioASQ7b",
+    "source": "qasper",
+    "source_id": "1909.00542",
+    "position": 94,
+    "added_at_scale": 100,
+    "words": 2906
+  },
+  {
+    "doc_id": "doc_095",
+    "title": "A Crowd-based Evaluation of Abuse Response Strategies in Conversational Agents",
+    "source": "qasper",
+    "source_id": "1909.04387",
+    "position": 95,
+    "added_at_scale": 100,
+    "words": 1918
+  },
+  {
+    "doc_id": "doc_096",
+    "title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+    "source": "qasper",
+    "source_id": "1909.01860",
+    "position": 96,
+    "added_at_scale": 100,
+    "words": 2197
+  },
+  {
+    "doc_id": "doc_097",
+    "title": "On the State of the Art of Evaluation in Neural Language Models",
+    "source": "qasper",
+    "source_id": "1707.05589",
+    "position": 97,
+    "added_at_scale": 100,
+    "words": 3405
+  },
+  {
+    "doc_id": "doc_098",
+    "title": "Learning Autocomplete Systems as a Communication Game",
+    "source": "qasper",
+    "source_id": "1911.06964",
+    "position": 98,
+    "added_at_scale": 100,
+    "words": 2150
+  },
+  {
+    "doc_id": "doc_099",
+    "title": "Context-Aware Monolingual Repair for Neural Machine Translation",
+    "source": "qasper",
+    "source_id": "1909.01383",
+    "position": 99,
+    "added_at_scale": 100,
+    "words": 4220
+  },
+  {
+    "doc_id": "doc_100",
+    "title": "Word frequency and sentiment analysis of twitter messages during Coronavirus pandemic",
+    "source": "qasper",
+    "source_id": "2004.03925",
+    "position": 100,
+    "added_at_scale": 100,
+    "words": 2580
+  }
+]

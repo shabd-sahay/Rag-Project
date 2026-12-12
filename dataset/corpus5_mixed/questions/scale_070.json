@@ -1,0 +1,982 @@
+[
+  {
+    "qid": "corpus5_q0002",
+    "doc_id": "doc_001",
+    "question": "About the book \"The Adventure of the Devil's Foot\": What were Mortimer's brothers doing while their sister lay dead?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0003",
+    "doc_id": "doc_001",
+    "question": "About the book \"The Adventure of the Devil's Foot\": Why are Holmes and Dr. Watson in Cornwall?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0005",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Somerset\": What archaic name was mentioned in 878",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0006",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Somerset\": What are some uses for Blue Lias",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0008",
+    "doc_id": "doc_003",
+    "question": "About the paper \"Dynamic Memory Networks for Visual and Textual Question Answering\": How does the model circumvent the lack of supporting facts during training?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0009",
+    "doc_id": "doc_003",
+    "question": "About the paper \"Dynamic Memory Networks for Visual and Textual Question Answering\": Does the DMN+ model establish state-of-the-art ?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0011",
+    "doc_id": "doc_004",
+    "question": "About the book \"A Laodicean\": Who is William Dare's father?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0012",
+    "doc_id": "doc_004",
+    "question": "About the book \"A Laodicean\": What happens to Paula's castle?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0014",
+    "doc_id": "doc_005",
+    "question": "About the HOLX 2011 annual report: what is the total percentage of unamortized discount relative to the principal amount of notes?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0015",
+    "doc_id": "doc_005",
+    "question": "About the HOLX 2011 annual report: what percent of future minimum lease payments are projected to be paid off in 2016?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0017",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce\": Does the query-bag matching model use a neural network?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0018",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce\": What datasets are used in experiments?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0020",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Political philosophy\": What was the governing body of the Hindu states?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0021",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Political philosophy\": What is often considered valuable for generating a new set of philosophical problems?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0023",
+    "doc_id": "doc_008",
+    "question": "About the MRO 2009 annual report: what was the lowest yearly revenues applicable to discontinued operations?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0024",
+    "doc_id": "doc_008",
+    "question": "About the MRO 2009 annual report: what would the effect on other postretirement benefit obligations be if there was a 2-percent point decrease?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0026",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Wood\": What adjective describes how our eyes function without a tool like a microscope to help?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0027",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Wood\": Which parts of tools are sometimes made out of wood?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0029",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Memory\": Do the people studied in different research perform as well after stress as they did before becoming in contact with stressful situations?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0030",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Memory\": Which drugs seemed to help someone remember earlier events?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0032",
+    "doc_id": "doc_011",
+    "question": "About the book \"The House of the Seven Gables\": Why was Clifford depressed?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0033",
+    "doc_id": "doc_011",
+    "question": "About the book \"The House of the Seven Gables\": How long did Clifford serve time for man slaughter ?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0035",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Sichuan\": What was the new monthly minimum wage in Sichuan by January 2008?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0036",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Sichuan\": The Shu were an ally of who, according to the Book of Documents?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0038",
+    "doc_id": "doc_013",
+    "question": "About the MMM 2005 annual report: what was the percent of the accounts receivable of the net assets acquired",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0039",
+    "doc_id": "doc_013",
+    "question": "About the MMM 2005 annual report: what was the percentage change in the net cash used in financing activities from 2004 to 2005",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0041",
+    "doc_id": "doc_014",
+    "question": "About the paper \"HotelRec: a Novel Very Large-Scale Hotel Recommendation Dataset\": Did they experiment on this dataset?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0042",
+    "doc_id": "doc_014",
+    "question": "About the paper \"HotelRec: a Novel Very Large-Scale Hotel Recommendation Dataset\": Are the recommendations specific to a region?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0044",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Few-shot Natural Language Generation for Task-Oriented Dialog\": What automatic metrics are used to measure performance of the system?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0045",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Few-shot Natural Language Generation for Task-Oriented Dialog\": What was the criteria for human evaluation?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0047",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Iranian languages\": What language displaced Middle Iranian as the court's official tongue?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0048",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Iranian languages\": Who first used the term Irano-Aryan?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0050",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Time Machine\": What does the Traveller see freezing ?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0051",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Time Machine\": What kind of diet do the Eloi have?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0053",
+    "doc_id": "doc_018",
+    "question": "About the book \"Summer (novel)\": Which suspicion does Dr. Merkel confirm?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0054",
+    "doc_id": "doc_018",
+    "question": "About the book \"Summer (novel)\": What does Mr. Royall tell Harney when he notices how close Harney and Charity become?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0056",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Force\": Whose First Law of Motion says that unless acted upon be forces, objects would continue to move at a constant velocity?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0057",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Force\": What magnetic and electric force acts on a charge?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0059",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Xbox 360\": What can people owning both a PC and 360 do?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0060",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Xbox 360\": The Zune video marketplace was merged with what Live feature?",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus5_q0062",
+    "doc_id": "doc_021",
+    "question": "About the RE 2014 annual report: what was the change in the reinsurance receivables and premium receivables from 2014 to 2013 in thousands",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0063",
+    "doc_id": "doc_021",
+    "question": "About the RE 2014 annual report: what are the total pre-tax catastrophe losses in the last 3 years?\\\\n",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0065",
+    "doc_id": "doc_022",
+    "question": "About the STT 2007 annual report: what are the total consolidated assets in 2006?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0066",
+    "doc_id": "doc_022",
+    "question": "About the STT 2007 annual report: what was the value of the company's consolidated total assets , in millions of dollars , as of december 31 , 2007?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0068",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"Hyderabad\": In what region of Hyderabad is Mecca Masjid?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0069",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"Hyderabad\": What was the Hyderabad region known as under the Chalukya dynasty?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0071",
+    "doc_id": "doc_024",
+    "question": "About the book \"César Birotteau\": What is the name of his perfume shop?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0072",
+    "doc_id": "doc_024",
+    "question": "About the book \"César Birotteau\": In which year did the story start?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0074",
+    "doc_id": "doc_025",
+    "question": "About the book \"Our Southern Highlanders\": What does the mountain dialect discusses?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0075",
+    "doc_id": "doc_025",
+    "question": "About the book \"Our Southern Highlanders\": Who are Mr. and Mrs. Ferris?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0077",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Victoria (Australia)\": Where was the 1857 riot?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0078",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Victoria (Australia)\": How many tonnes of tomatoes does Victoria produce?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0080",
+    "doc_id": "doc_027",
+    "question": "About the HII 2015 annual report: what is the current tax examination period in california , in years?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0081",
+    "doc_id": "doc_027",
+    "question": "About the HII 2015 annual report: what portion of the equity compensation plans approved by security holders is to be issued upon exercise of outstanding options warrants and rights?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0083",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"The Legend of Zelda: Twilight Princess\": What sound do users here when uncovering secrets in the game?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0084",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"The Legend of Zelda: Twilight Princess\": In what areas is the content of the GameStop bonus CD provided for all versions of the game?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0086",
+    "doc_id": "doc_029",
+    "question": "About the paper \"FacTweet: Profiling Fake News Twitter Accounts\": What baselines do they compare to?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0087",
+    "doc_id": "doc_029",
+    "question": "About the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How big is the dataset used in this work?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0089",
+    "doc_id": "doc_030",
+    "question": "About the ADI 2015 annual report: what percent of the leases was paid off in 2016?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0090",
+    "doc_id": "doc_030",
+    "question": "About the ADI 2015 annual report: what percent of the restricted stock was lost due to restrictions lapsed in the 2014 period?",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0092",
+    "doc_id": "doc_031",
+    "question": "About the MRO 2013 annual report: were significant additions to proved undeveloped reserves during 2013 in the eagle ford greater than the bakken?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0093",
+    "doc_id": "doc_031",
+    "question": "About the MRO 2013 annual report: what were total adjustments to valuation allowances in millions?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0095",
+    "doc_id": "doc_032",
+    "question": "About the paper \"Adversarial NLI: A New Benchmark for Natural Language Understanding\": What data sources do they use for creating their dataset?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0096",
+    "doc_id": "doc_032",
+    "question": "About the paper \"Adversarial NLI: A New Benchmark for Natural Language Understanding\": Do they use active learning to create their dataset?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0098",
+    "doc_id": "doc_033",
+    "question": "About the book \"The Vortex Blaster\": What happens to a vortex if you don't get all the factors correct?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0099",
+    "doc_id": "doc_033",
+    "question": "About the book \"The Vortex Blaster\": What happens to Neal's family?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0101",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Tale of Ginger and Pickles\": What good will the Dormouses not exchange for returns?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0102",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Tale of Ginger and Pickles\": How did the customers pay Ginger and Pickles?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0104",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Jew of Malta\": What is the name of the Turkish slave that is purchased?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0105",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Jew of Malta\": Why is Barabas angry at the Maltese governor?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0107",
+    "doc_id": "doc_036",
+    "question": "About the paper \"Shallow Discourse Annotation for Chinese TED Talks\": How are resources adapted to properties of Chinese text?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0108",
+    "doc_id": "doc_036",
+    "question": "About the paper \"Shallow Discourse Annotation for Chinese TED Talks\": Do they build a model to recognize discourse relations on their dataset?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0110",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification\": What are the source and target domains?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0111",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification\": How many labels do the datasets have?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0113",
+    "doc_id": "doc_038",
+    "question": "About the IPG 2014 annual report: what is the average interest income for 2013 and 2014 , in millions?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0114",
+    "doc_id": "doc_038",
+    "question": "About the IPG 2014 annual report: what was the total amount of share repurchase authorized in 2015 and 2014 by the board in milions",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0116",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Grape\": What type of food are grapes?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0117",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Grape\": Which book of the Bible talks about the use of wine during Jewish feasts?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0119",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Southeast Asia\": Name some important commodities that originated in Southeast asian region?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0120",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Southeast Asia\": Where did the Austronesian people settle down in Indonesia?",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0122",
+    "doc_id": "doc_041",
+    "question": "About the DISCA 2014 annual report: what was the percentage cumulative total shareholder return on disca common stock for the five year period ended december 31 , 2014?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0123",
+    "doc_id": "doc_041",
+    "question": "About the DISCA 2014 annual report: after 4 years , did the series c outperform the s&p 500?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0125",
+    "doc_id": "doc_042",
+    "question": "About the paper \"Named Entities in Medical Case Reports: Corpus and Experiments\": How many documents are in the new corpus?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0126",
+    "doc_id": "doc_042",
+    "question": "About the paper \"Named Entities in Medical Case Reports: Corpus and Experiments\": What baseline systems are proposed?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0128",
+    "doc_id": "doc_043",
+    "question": "About the APTV 2014 annual report: what is the lowest return for the first month of the investment?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0129",
+    "doc_id": "doc_043",
+    "question": "About the APTV 2014 annual report: what was the percentage total return for delphi automotive plc for the five years ended december 31 2014?\\\\n",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0131",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Genocide\": In which war-era country was the Holocaust immortalized?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0132",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Genocide\": What 2001 case was declared genocide by the International Criminal Tribune for the Former Yugoslavia (ICTY)?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0134",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Federal Aviation Administration\": How much did the FAA propose to fine Southwest for failing to inspect older planes?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0135",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Federal Aviation Administration\": What agency would now act like the CAA?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0137",
+    "doc_id": "doc_046",
+    "question": "About the PNC 2016 annual report: for the period october 1 2013 31 , total shares purchased as part of publicly announced programs were what percent of total shares purchased?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0138",
+    "doc_id": "doc_046",
+    "question": "About the PNC 2016 annual report: for the fourth quarter of 2016 , what was the total amount spent to repurchase shares ( in thousands ) ?\\\\n",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0140",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Protestantism\": What Protestant church has members around the world?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0141",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Protestantism\": What religions were English scientists in the 17th century?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0143",
+    "doc_id": "doc_048",
+    "question": "About the book \"The House of the Wolfings\": What possession of Thiodolph's is actually cursed?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0144",
+    "doc_id": "doc_048",
+    "question": "About the book \"The House of the Wolfings\": Into what three sections is the forest of Mirkwood divided into?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0146",
+    "doc_id": "doc_049",
+    "question": "About the paper \"Modeling German Verb Argument Structures: LSTMs vs. Humans\": Does the paper list other heuristic biases in the LSTMs?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0147",
+    "doc_id": "doc_049",
+    "question": "About the paper \"Modeling German Verb Argument Structures: LSTMs vs. Humans\": Are the orders of case assignment biases motivated by frequency considerations?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0149",
+    "doc_id": "doc_050",
+    "question": "About the AAP 2006 annual report: what is the percentage increase in inventories due to the adoption of lifo in 2005?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0150",
+    "doc_id": "doc_050",
+    "question": "About the AAP 2006 annual report: what is the percentage increase in inventories due to the adoption of lifo in 2006?",
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0152",
+    "doc_id": "doc_051",
+    "question": "About the book \"Rainbow Valley\": Anne returns from a trip to London to find news?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0153",
+    "doc_id": "doc_051",
+    "question": "About the book \"Rainbow Valley\": What is Carl's full name?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0155",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Pope Paul VI\": What Italian Prime Minister attacked Montini for his political stances?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0156",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Pope Paul VI\": In what year was the Catholic-Orthodox joint declaration read?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0158",
+    "doc_id": "doc_053",
+    "question": "About the RCL 2013 annual report: in 2010 what was the percent of the global cruise guests on the european cruise",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0159",
+    "doc_id": "doc_053",
+    "question": "About the RCL 2013 annual report: how many of the total global cruise guests are not from north america or europe?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0161",
+    "doc_id": "doc_054",
+    "question": "About the book \"Orator (Cicero)\": What does Cicero tell Romans to search and discover in Orator?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0162",
+    "doc_id": "doc_054",
+    "question": "About the book \"Orator (Cicero)\": What does Cicero claim the perfect orator creates?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0164",
+    "doc_id": "doc_055",
+    "question": "About the STZ 2005 annual report: what portion of the net asset acquired is related to goodwill?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0165",
+    "doc_id": "doc_055",
+    "question": "About the STZ 2005 annual report: of the two acquisitions , was the purchase price of the hardy acquisition greater than the mondavi acquisition?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0167",
+    "doc_id": "doc_056",
+    "question": "About the book \"The Fatal Dowry\": What happens to the younger Charalois in the court room?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0168",
+    "doc_id": "doc_056",
+    "question": "About the book \"The Fatal Dowry\": Why did General Charalois get into debt?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0170",
+    "doc_id": "doc_057",
+    "question": "About the paper \"Hotel2vec: Learning Attribute-Aware Hotel Embeddings with Self-Supervision\": how was the experiment evaluated?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0171",
+    "doc_id": "doc_057",
+    "question": "About the paper \"Hotel2vec: Learning Attribute-Aware Hotel Embeddings with Self-Supervision\": what is the cold-start problem?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0173",
+    "doc_id": "doc_058",
+    "question": "About the book \"Liza of Lambeth\": What does the crowd do when Mrs. Blakeston fights with Liza on the street?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0174",
+    "doc_id": "doc_058",
+    "question": "About the book \"Liza of Lambeth\": Whose Jubilee is occurring?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0176",
+    "doc_id": "doc_059",
+    "question": "About the paper \"Controlling Utterance Length in NMT-based Word Segmentation with Attention\": Which language family does Mboshi belong to?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0177",
+    "doc_id": "doc_059",
+    "question": "About the paper \"Controlling Utterance Length in NMT-based Word Segmentation with Attention\": Does the paper report any alignment-only baseline?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0179",
+    "doc_id": "doc_060",
+    "question": "About the paper \"Attention-based method for categorizing different types of online harassment language\": What types of online harassment are studied?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0180",
+    "doc_id": "doc_060",
+    "question": "About the paper \"Attention-based method for categorizing different types of online harassment language\": What were the datasets used in this paper?",
+    "added_at_scale": 60,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0182",
+    "doc_id": "doc_061",
+    "question": "About the book \"Mrs. Frisby and the Rats of NIMH\": Why are some rats interested in establishing a new farming colony?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0183",
+    "doc_id": "doc_061",
+    "question": "About the book \"Mrs. Frisby and the Rats of NIMH\": Who helped the rats escape from NIMH?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0185",
+    "doc_id": "doc_062",
+    "question": "About the paper \"MGNC-CNN: A Simple Approach to Exploiting Multiple Word Embeddings for Sentence Classification\": What dataset/corpus is this evaluated over?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0186",
+    "doc_id": "doc_062",
+    "question": "About the paper \"MGNC-CNN: A Simple Approach to Exploiting Multiple Word Embeddings for Sentence Classification\": How much faster is training time for MGNC-CNN over the baselines?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0188",
+    "doc_id": "doc_063",
+    "question": "About the AMT 2002 annual report: what is the total expected payments for principal of long- term debt , including capital leases in the next 24 months?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0189",
+    "doc_id": "doc_063",
+    "question": "About the AMT 2002 annual report: as of december 312002 what was the percent of the total future minimum rental receipts due in 2004",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0191",
+    "doc_id": "doc_064",
+    "question": "About the V 2009 annual report: what is the total net assets of the company?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0192",
+    "doc_id": "doc_064",
+    "question": "About the V 2009 annual report: what was the percent of the net assets acquired allocated to current assets",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0194",
+    "doc_id": "doc_065",
+    "question": "About the JPM 2005 annual report: without the commercial banking segment , what would 2005 operating income have been reduced to , in us$ m?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0195",
+    "doc_id": "doc_065",
+    "question": "About the JPM 2005 annual report: for the year ended december 31 2005 , what was the midpoint earnings exposure between a 100bp and 200bp change in interest rates ( in us$ m ) ?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0197",
+    "doc_id": "doc_066",
+    "question": "About the CE 2010 annual report: what is the total number of shares subject to outstanding awards from both 2004 and 2009",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0198",
+    "doc_id": "doc_066",
+    "question": "About the CE 2010 annual report: in 2010 what was the percent of the new cases as part of the total",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0200",
+    "doc_id": "doc_067",
+    "question": "About the book \"Earth Spirit (play)\": Who was responsible for Lulu's death in London?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0201",
+    "doc_id": "doc_067",
+    "question": "About the book \"Earth Spirit (play)\": How did Dr. Goll die?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0203",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Vampyre\": What kills Ianthe?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0204",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Vampyre\": What was Aubrey helpless to protect his sister from?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0206",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Wayback Machine\": What rule do crawlers abide by when determining which sites to record?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0207",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Wayback Machine\": As of 2003, what was the rate of increase in the amount of data recorded by the Wayback Machine?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0209",
+    "doc_id": "doc_070",
+    "question": "About the IP 2009 annual report: what is the value of operating expenses and other costs concerning the activities , in 2007?",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus5_q0210",
+    "doc_id": "doc_070",
+    "question": "About the IP 2009 annual report: what was the percentage change in the deffered tax asset balance in 2009 from 2008",
+    "added_at_scale": 70,
+    "in_fixed_set": false
+  }
+]

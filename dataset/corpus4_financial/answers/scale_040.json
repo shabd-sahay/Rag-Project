@@ -1,0 +1,1172 @@
+[
+  {
+    "qid": "corpus4_q0002",
+    "doc_id": "doc_001",
+    "original_question": "what was total liability reflected as other long-term liabilities in the accompanying consolidated balance sheets for december 31 , 2012 and 2011 in millions?",
+    "answer": "121321",
+    "aliases": [],
+    "evidence": [
+      "the liability balance includes amounts reflected as other long-term liabilities in the accompanying consolidated balance sheets totaling $ 74360 and $ 46961 as of december 31 , 2012 and 2011 , respectively .",
+      "| increases in current period tax positions | 46961 |"
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0003",
+    "doc_id": "doc_001",
+    "original_question": "as of december 312012 what was the percentage change in tax positions from 2011 and favorable or unfavorable?",
+    "answer": "-9.5%",
+    "aliases": [],
+    "evidence": [
+      "| decreases in current period tax positions | -2059 ( 2059 ) |",
+      "| balance at december 31 2011 | $ 21579 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0005",
+    "doc_id": "doc_002",
+    "original_question": "what percentage of the net inflows primarily from institutional investors was due to the transfer from retirement funds to target-date trusts?",
+    "answer": "10%",
+    "aliases": [],
+    "evidence": [
+      "net inflows , primarily from institutional investors , were $ 13.2 billion during 2008 , including the $ 1.3 billion transferred from the retirement funds to target-date trusts ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0006",
+    "doc_id": "doc_002",
+    "original_question": "what was the change in capital gain distributions received between 2007 and 2008 as a percent of the capital gain distributions received in 2007?",
+    "answer": "-33%",
+    "aliases": [],
+    "evidence": [
+      "| capital gain distributions received | $ 22.1 | $ 5.6 | $ -16.5 ( 16.5 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0008",
+    "doc_id": "doc_003",
+    "original_question": "for the five years ended 12/31/2006 what is the performance difference of the class b common stock of united parcel service , inc . and the s&p 500 index?",
+    "answer": "13.9%",
+    "aliases": [],
+    "evidence": [
+      "| united parcel service inc . | $ 100.00 | $ 117.19 | $ 140.49 | $ 163.54 | $ 146.35 | $ 148.92 |",
+      "| s&p 500 index | $ 100.00 | $ 77.90 | $ 100.24 | $ 111.15 | $ 116.61 | $ 135.02 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0009",
+    "doc_id": "doc_003",
+    "original_question": "for the five years ended 12/31/2006 what is the performance difference of the class b common stock of united parcel service , inc . and the dow jones transportation average?",
+    "answer": "-33.84%",
+    "aliases": [],
+    "evidence": [
+      "| united parcel service inc . | $ 100.00 | $ 117.19 | $ 140.49 | $ 163.54 | $ 146.35 | $ 148.92 |",
+      "| dow jones transportation average | $ 100.00 | $ 88.52 | $ 116.70 | $ 149.06 | $ 166.42 | $ 182.76 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0011",
+    "doc_id": "doc_004",
+    "original_question": "what is the percentage change in 401 ( k ) contributed amounts from 2003 to 2004?",
+    "answer": "-35.4%",
+    "aliases": [],
+    "evidence": [
+      "the company contributed approximately $ 533000 , $ 825000 and $ 979000 to the plan for the years ended december 31 , 2004 , 2003 and 2002 , respectively ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0012",
+    "doc_id": "doc_004",
+    "original_question": "what is the percentage change in amortization expense from from 2007 to 2008?",
+    "answer": "4.2%",
+    "aliases": [],
+    "evidence": [
+      "the company expects to record amortization expense of approximately $ 97.8 million , $ 95.9 million , $ 92.0 million , $ 90.5 million and $ 88.8 million , respectively , for the years ended december 31 , 2005 , 2006 , 2007 , 2008 and 2009 , respectively ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0014",
+    "doc_id": "doc_005",
+    "original_question": "what was the percentage change in the allowance for uncollectible accounts from year end 2004 to 2005?",
+    "answer": "-26%",
+    "aliases": [],
+    "evidence": [
+      "| allowances end of year | $ 343 | $ 462 | $ 607 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0015",
+    "doc_id": "doc_005",
+    "original_question": "what was the average 3 year balance in allowance for doubtful accounts , in millions?",
+    "answer": "471",
+    "aliases": [],
+    "evidence": [
+      "| allowances end of year | $ 343 | $ 462 | $ 607 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0017",
+    "doc_id": "doc_006",
+    "original_question": "based on the schedule of the company 2019s future minimum payments as of december 312015 what was the percent of the amount due in 2016 to the total",
+    "answer": "14.7%",
+    "aliases": [],
+    "evidence": [
+      "| total future minimum sponsorship and other payments | $ 858543 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0018",
+    "doc_id": "doc_006",
+    "original_question": "what was the ratio of the acquisition related costs recognized in 2015 to 2014",
+    "answer": "0.75",
+    "aliases": [],
+    "evidence": [
+      "simplify the presentation of deferred income taxes and reduce complexity without decreasing the usefulness of information provided to users of financial statements .",
+      "the company recognized $ 0.6 million and $ 0.8 million in acquisition related costs that were expensed during the three months ended march 31 , 2015 and december 31 , 2014 , respectively ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0020",
+    "doc_id": "doc_007",
+    "original_question": "what was the average rental expense , net of sublease income from 2004 to 2006 in millions",
+    "answer": "232",
+    "aliases": [],
+    "evidence": [
+      "rental expense , net of sublease income , was $ 241 million in 2006 , $ 250 million in 2005 and $ 205 million in 2004 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0021",
+    "doc_id": "doc_007",
+    "original_question": "how much did the lease obligations drop from 2004 to 2011?",
+    "answer": "$ 193 million",
+    "aliases": [],
+    "evidence": [
+      "| lease obligations | 2328 | 351 | 281 | 209 | 178 | 158 | 1151 |",
+      "at december 31 , 2006 , future minimum lease obligations , net of minimum sublease rentals , totaled $ 2.3 billion .",
+      "rental expense , net of sublease income , was $ 241 million in 2006 , $ 250 million in 2005 and $ 205 million in 2004 .",
+      "| purchase obligations | 1035 | 326 | 120 | 26 | 12 | 12 | 539 |"
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "text",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0023",
+    "doc_id": "doc_008",
+    "original_question": "in 2004 , did retail financial services have a greater roe than card services?",
+    "answer": "yes",
+    "aliases": [],
+    "evidence": [
+      "| retail financial services | 2199 | 1547 | 42 | 24 | 37 |",
+      "| card services | 1274 | 683 | 87 | 17 | 20 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "text",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0024",
+    "doc_id": "doc_008",
+    "original_question": "in 2004 what was the ratio of the investment bank to the retail financial services operations operating earnings",
+    "answer": "1.34",
+    "aliases": [],
+    "evidence": [
+      "| investment bank | $ 2948 | $ 2805 | 5% ( 5 % ) | 17% ( 17 % ) | 15% ( 15 % ) |",
+      "| retail financial services | 2199 | 1547 | 42 | 24 | 37 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0026",
+    "doc_id": "doc_009",
+    "original_question": "what was the percentage change in rent expense for operating leases with terms exceeding one month from 2011 to 2012?",
+    "answer": "-1%",
+    "aliases": [],
+    "evidence": [
+      "rent expense for operating leases with terms exceeding one month was $ 618 million in 2013 , $ 631 million in 2012 , and $ 637 million in 2011 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0027",
+    "doc_id": "doc_009",
+    "original_question": "as of december 312012 what was the percent of the total total freight revenues from agriculture",
+    "answer": "16.7%",
+    "aliases": [],
+    "evidence": [
+      "| agricultural | $ 3276 | $ 3280 | $ 3324 |",
+      "| total freight revenues | $ 20684 | $ 19686 | $ 18508 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0029",
+    "doc_id": "doc_010",
+    "original_question": "for the textron 2019s tools and test equipment business acquisition what was the ratio of price paid to annual sales?",
+    "answer": "1.72",
+    "aliases": [],
+    "evidence": [
+      "on july 2 , 2018 , the company completed the acquisition of textron 2019s tools and test equipment business for $ 810 , net of cash acquired .",
+      "this business , with annual sales of approximately $ 470 , is a manufacturer of electrical and utility tools , diagnostics , and test and measurement instruments , and is reported in the tools & home products segment ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0030",
+    "doc_id": "doc_010",
+    "original_question": "what was the percentage change in capital expenditures between 2017 and 2018?",
+    "answer": "30%",
+    "aliases": [],
+    "evidence": [
+      "| capital expenditures | $ 447 | 476 | 617 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0032",
+    "doc_id": "doc_011",
+    "original_question": "what was the percent of the total gains that was from the sales of land",
+    "answer": "10.1%",
+    "aliases": [],
+    "evidence": [
+      "| gain on land sales | 5080 | 9165 |",
+      "| impairment adjustment | -4800 ( 4800 ) | -540 ( 540 ) |",
+      "| total | $ 45708 | $ 60692 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0033",
+    "doc_id": "doc_011",
+    "original_question": "what is the percent change in general and administrative expense from 2001 to 2002?",
+    "answer": "62.8%",
+    "aliases": [],
+    "evidence": [
+      "management 2019s discussion and analysis of financial conditionand results of operations d u k e r e a l t y c o r p o r a t i o n 1 1 2 0 0 2 a n n u a l r e p o r t 2022 interest expense on the company 2019s secured debt decreased from $ 30.8 million in 2001 to $ 22.9 million in 2002 as the company paid off $ 13.5 million of secured debt throughout 2002 and experienced lower borrowings on its secured line of credit during 2002 compared to 2001 .",
+      "general and administrative expense general and administrative expense increased from $ 15.6 million in 2001 to $ 25.4 million for the year ended december 31 , 2002 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0035",
+    "doc_id": "doc_012",
+    "original_question": "what is the difference in millions of subscribers between discovery channel international subscribers and animal planet international subscribers?",
+    "answer": "47",
+    "aliases": [],
+    "evidence": [
+      "| animal planet | 166 | discovery kids | 37 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0036",
+    "doc_id": "doc_012",
+    "original_question": "did the b series stock outperform the a series based on 5 year total return?",
+    "answer": "no",
+    "aliases": [],
+    "evidence": [
+      "| disca | $ 102.53 | $ 222.09 | $ 301.96 | $ 296.67 |",
+      "| discb | $ 78.53 | $ 162.82 | $ 225.95 | $ 217.56 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "text",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0038",
+    "doc_id": "doc_013",
+    "original_question": "for the weighted average useful life ( years ) of intangibles , was the life of purchased technology greater than localization?",
+    "answer": "yes",
+    "aliases": [],
+    "evidence": [
+      "| purchased technology | 7 |",
+      "| localization | 1 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "text",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0039",
+    "doc_id": "doc_013",
+    "original_question": "what is the yearly amortization rate related to the purchased technology?",
+    "answer": "14.3%",
+    "aliases": [],
+    "evidence": [
+      "| purchased technology | 7 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0041",
+    "doc_id": "doc_014",
+    "original_question": "as of december 31 , 2013 what was the ratio of the goodwill to the other intangible assets net of amortization",
+    "answer": "9",
+    "aliases": [],
+    "evidence": [
+      "the specific allowance for these individually impaired loans represents the forecasted losses over the estimated remaining life of the loan , including the economic concession to the borrower .",
+      "goodwill and other intangible assets net of amortization were $ 1.8 billion and $ 0.2 billion , respectively , at december 31 , 2013 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0042",
+    "doc_id": "doc_014",
+    "original_question": "at december 31 , 2013 what was the ratio of square feet of our office in alpharetta , georgia to the jersey city new jersey",
+    "answer": "2.37",
+    "aliases": [],
+    "evidence": [
+      "| jersey city new jersey | 107000 |",
+      "| alpharetta georgia | 254000 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0044",
+    "doc_id": "doc_015",
+    "original_question": "what percentage of total miles were other main line in 2014?",
+    "answer": "14%",
+    "aliases": [],
+    "evidence": [
+      "| other main line | 6943 | 6766 |",
+      "| total miles | 51172 | 50861 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0045",
+    "doc_id": "doc_015",
+    "original_question": "depreciation was up how much in total for 2013 and 2012?",
+    "answer": "8%",
+    "aliases": [],
+    "evidence": [
+      "depreciation was up 7% ( 7 % ) compared to 2013 .",
+      "depreciation was up 1% ( 1 % ) in 2013 compared to 2012 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0047",
+    "doc_id": "doc_016",
+    "original_question": "in 2016 what was the ratio of the us to the international qualified and non-qualified pension benefits",
+    "answer": "4.8",
+    "aliases": [],
+    "evidence": [
+      "| 2016 benefit payments | $ 987 | $ 205 | $ 141 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0048",
+    "doc_id": "doc_016",
+    "original_question": "what was the net foreign exchange rate in 2015 in millions",
+    "answer": "19",
+    "aliases": [],
+    "evidence": [
+      "| foreign exchange rates | $ -254 ( 254 ) | $ -164 ( 164 ) | $ 273 | $ 173 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0050",
+    "doc_id": "doc_017",
+    "original_question": "what was the percentage change in research and development 2013 total from 2014 to 2015?",
+    "answer": "-1%",
+    "aliases": [],
+    "evidence": [
+      "| research and development 2013 total | $ 505 | $ 509 | $ 479 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0051",
+    "doc_id": "doc_017",
+    "original_question": "what were average advertising costs for the three year period , in millions?",
+    "answer": "275",
+    "aliases": [],
+    "evidence": [
+      "advertising costs advertising costs are expensed as incurred and totaled $ 324 million , $ 297 million and $ 235 million in 2015 , 2014 and 2013 , respectively ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0053",
+    "doc_id": "doc_018",
+    "original_question": "what was the difference in total return percentage beteween e*trade financial corporation and the s&p 500 index for the five years ended 12/14?",
+    "answer": "-67.33",
+    "aliases": [],
+    "evidence": [
+      "| e*trade financial corporation | 100.00 | 90.91 | 45.23 | 50.85 | 111.59 | 137.81 |",
+      "| s&p 500 index | 100.00 | 115.06 | 117.49 | 136.30 | 180.44 | 205.14 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0054",
+    "doc_id": "doc_018",
+    "original_question": "what was the total return percentage for e*trade financial corporation for the five years ended 12/14?",
+    "answer": "37.81%",
+    "aliases": [],
+    "evidence": [
+      "| e*trade financial corporation | 100.00 | 90.91 | 45.23 | 50.85 | 111.59 | 137.81 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0056",
+    "doc_id": "doc_019",
+    "original_question": "what was the lowest amount of research and development credit net in the three year period , in millions?",
+    "answer": "-26",
+    "aliases": [],
+    "evidence": [
+      "| research and development credit net | -26 ( 26 ) | -5 ( 5 ) | -7 ( 7 ) |",
+      "note 7 2014shareholders 2019 equity preferred stock the company has 5 million shares of authorized preferred stock , none of which is outstanding ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0057",
+    "doc_id": "doc_019",
+    "original_question": "what was the average research and development expense for fye 2003-2005 , in millions ? $ 534 $ 489 $ 471",
+    "answer": "501",
+    "aliases": [],
+    "evidence": [
+      "| research and development | $ 534 | $ 489 | $ 471 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0059",
+    "doc_id": "doc_020",
+    "original_question": "what was the company's share of the value of the 521 fifth avenue acquisition based on the transaction cost?",
+    "answer": "122604300",
+    "aliases": [],
+    "evidence": [
+      "in january a0 2011 , we purchased city investment fund , or cif 2019s , 49.9% ( 49.9 % ) a0interest in 521 a0fifth avenue , thereby assum- ing full ownership of the 460000 a0 square foot ( unaudited ) building .",
+      "the transaction valued the consolidated interests at approximately $ 245.7 a0 million , excluding $ 4.5 a0 million of cash and other assets acquired ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0060",
+    "doc_id": "doc_020",
+    "original_question": "for the september 2012 redemption of 4000000 shares of series c preferred stock at a redemption price , what percentage were the costs to redeem the series c preferred stock?",
+    "answer": "6.3%",
+    "aliases": [],
+    "evidence": [
+      "in september a0 2012 , we redeemed 4000000 a0 shares , or $ 100.0 a0 million , of series c preferred stock at a redemp- tion price of $ 25.00 a0 per share plus a0 $ 0.3707 in accumu- lated and unpaid dividends on such preferred stock through september a0 24 , 2012 .",
+      "we recognized $ 6.3 a0 million of costs to partially redeem the series c preferred stock ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus4_q0062",
+    "doc_id": "doc_021",
+    "original_question": "what was the percent of the withheld shares repurchased in october during the three-month period",
+    "answer": "59.1%",
+    "aliases": [],
+    "evidence": [
+      "we repurchased 13566 withheld shares in october 2012 , 1419 withheld shares in november 2012 and 7959 withheld shares in december 2012 , for a total of 22944 withheld shares during the three-month period ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0063",
+    "doc_id": "doc_021",
+    "original_question": "what percentage of total shares were purchased in october?",
+    "answer": "0.0958%",
+    "aliases": [],
+    "evidence": [
+      "| october 1 - 31 | 13566 | $ 10.26 | 0 | $ 148858924 |",
+      "| total | 14156696 | $ 10.53 | 14133752 |  |",
+      "total number of shares ( or units ) purchased 1 average price paid per share ( or unit ) 2 total number of shares ( or units ) purchased as part of publicly announced plans or programs 3 maximum number ( or approximate dollar value ) of shares ( or units ) that may yet be purchased under the plans or programs 3 ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0065",
+    "doc_id": "doc_022",
+    "original_question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "answer": "19.1%",
+    "aliases": [],
+    "evidence": [
+      "| january 1 2012 to march 31 2012 | $ 37.79 | $ 29.26 |",
+      "| october 1 2011 to december 31 2011 | $ 31.16 | $ 24.57 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0066",
+    "doc_id": "doc_022",
+    "original_question": "for the period of october 1 2011 to december 31 2011 , what was the difference between high and low share price?",
+    "answer": "6.59",
+    "aliases": [],
+    "evidence": [
+      "| october 1 2011 to december 31 2011 | $ 31.16 | $ 24.57 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0068",
+    "doc_id": "doc_023",
+    "original_question": "as of december 31 , 2016 what was the ratio of receivables from brokers dealers and clearing organizations to payables to brokers dealers and clearing organizations?",
+    "answer": ".93",
+    "aliases": [],
+    "evidence": [
+      "| receivables from brokers dealers and clearing organizations | 18513 | 17248 |",
+      "| payables to brokers dealers and clearing organizations | 19915 | 18069 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0069",
+    "doc_id": "doc_023",
+    "original_question": "what was the change in billions of hqa from december 31 , 2015 to december 31 , 2016?",
+    "answer": "14.5",
+    "aliases": [],
+    "evidence": [
+      "| hqla | $ 403.7 | $ 403.8 | $ 389.2 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0071",
+    "doc_id": "doc_024",
+    "original_question": "what was the three year average cash conversion cycle in days?",
+    "answer": "21.7",
+    "aliases": [],
+    "evidence": [
+      "| cash conversion cycle | 21 | 21 | 23 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0072",
+    "doc_id": "doc_024",
+    "original_question": "what was the minimum amount of foreign currency translation loss , in millions?",
+    "answer": "-6.3",
+    "aliases": [],
+    "evidence": [
+      "| foreign currency translation | $ -61.1 ( 61.1 ) | $ -16.6 ( 16.6 ) | $ -6.3 ( 6.3 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0074",
+    "doc_id": "doc_025",
+    "original_question": "what was the change in advertising costs from 2001 to 2002?",
+    "answer": "210000",
+    "aliases": [],
+    "evidence": [
+      "advertising costs were approximately $ 440000 for 2003 , $ 267000 for 2002 and $ 57000 for 2001 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0075",
+    "doc_id": "doc_025",
+    "original_question": "what was the percent of the decline in the weighted average risk-free interest rate from 2002 to 2003",
+    "answer": "-18.8%",
+    "aliases": [],
+    "evidence": [
+      "| weighted average risk-free interest rate | 3.03% ( 3.03 % ) | 3.73% ( 3.73 % ) | 4.65% ( 4.65 % ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0077",
+    "doc_id": "doc_026",
+    "original_question": "what is the growth rate in the number of stores during 2012?",
+    "answer": "3.4%",
+    "aliases": [],
+    "evidence": [
+      "| ending stores | 3576 | 3460 | 3369 | 3264 | 3243 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0078",
+    "doc_id": "doc_026",
+    "original_question": "what was the average annual creation of new stores for aap from 2008 to 2012?",
+    "answer": "101 stores created per year",
+    "aliases": [],
+    "evidence": [
+      "| new stores ( 1 ) | 116 | 95 | 110 | 75 | 109 |",
+      "the following table sets forth information concerning increases in the total number of our aap stores during the past five years: .",
+      "( 1 ) does not include stores that opened as relocations of previously existing stores within the same general market area or substantial renovations of stores ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "text",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0080",
+    "doc_id": "doc_027",
+    "original_question": "what was the percentage change in the net cash from operating activities from 2008 to 2009",
+    "answer": "14.1%",
+    "aliases": [],
+    "evidence": [
+      "| net cash from operating activities | $ 206588 | $ 181001 | $ 174247 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0081",
+    "doc_id": "doc_027",
+    "original_question": "of the cash used in investing activities for the fiscal year ended june 2009 , what percentage was from contingent consideration paid on prior years 2019 acquisitions?",
+    "answer": "5.1%",
+    "aliases": [],
+    "evidence": [
+      "this decrease is largely the result of fiscal 2010 annual software maintenance billings being provided to customers earlier than in the prior year , which allowed more cash to be collected before the end of the fiscal year than in previous years .",
+      "cash used in investing activities for the fiscal year ended june 2009 was $ 59227 and includes $ 3027 in contingent consideration paid on prior years 2019 acquisitions ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0083",
+    "doc_id": "doc_028",
+    "original_question": "what portion of the ipo net proceeds was used for redemptions of class b and class c ( series i ) common stock on march 2008?",
+    "answer": "70.2%",
+    "aliases": [],
+    "evidence": [
+      "| net ipo proceeds | $ 19.1 |",
+      "| march 2008 redemptions of class b and class c ( series i ) common stock | -13.4 ( 13.4 ) |",
+      "the company used $ 13.4 billion of net proceeds from the ipo to redeem 154738487 shares of class b common stock and 159657751 shares of class c ( series i ) common stock at a redemption price of $ 42.77 per share ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0084",
+    "doc_id": "doc_028",
+    "original_question": "what is the difference in the number of class usa stock of pre and after true-up?",
+    "answer": "26138609",
+    "aliases": [],
+    "evidence": [
+      "| class usa ( 1 ) | class b ( 2 ) | 426390481 | 0.93870 | 400251872 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0086",
+    "doc_id": "doc_029",
+    "original_question": "what percentage of total purchase commitments for energy are currently in 2007?",
+    "answer": "36%",
+    "aliases": [],
+    "evidence": [
+      "| 2007 | 1364 |",
+      "| total | $ 3772 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0087",
+    "doc_id": "doc_029",
+    "original_question": "what were operating expenses in 2003?",
+    "answer": "1638.6",
+    "aliases": [],
+    "evidence": [
+      "| net sales | $ 1890.1 | $ 1735.5 | $ 154.6 |",
+      "| income before interest and taxes | $ 140.5 | $ 96.9 | $ 43.6 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0089",
+    "doc_id": "doc_030",
+    "original_question": "by how many percentage points did the health care cost trend rate for next year increase in 2017?",
+    "answer": "0.75",
+    "aliases": [],
+    "evidence": [
+      "| assumed health care cost trend rate for next year | 7.50% ( 7.50 % ) | 6.75% ( 6.75 % ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0090",
+    "doc_id": "doc_030",
+    "original_question": "what is the net value of liabilities and investments related to these plans that are reported in the balance sheet at the end of 2017?",
+    "answer": "-19",
+    "aliases": [],
+    "evidence": [
+      "as of december 31 , 2017 , we held $ 236 million in mutual funds related to these plans that are recorded in long-term investments on our consolidated balance sheets , and serve as an economic hedge against changes in fair values of our other deferred compensation liabilities .",
+      "as of december 31 , 2017 , our liability to participants of the deferred compensation plans was $ 255 million and is recorded in other long-term liabilities on our consolidated balance sheets ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0092",
+    "doc_id": "doc_031",
+    "original_question": "what percentage of company's properties are located in united states?",
+    "answer": "61.2%",
+    "aliases": [],
+    "evidence": [
+      "| total | 4309 | 2732 | 7041 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0093",
+    "doc_id": "doc_031",
+    "original_question": "what percentage of company's properties are leased?",
+    "answer": "23.7%",
+    "aliases": [],
+    "evidence": [
+      "| leased | 564 | 1103 | 1667 |",
+      "| total | 4309 | 2732 | 7041 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0095",
+    "doc_id": "doc_032",
+    "original_question": "in 2012 what was the percent of the total second generation capital expenditures by reportable operating segment that was office related",
+    "answer": "47.1%",
+    "aliases": [],
+    "evidence": [
+      "| office | 46600 | 30092 | 63933 |",
+      "| total | $ 91798 | $ 63884 | $ 99264 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0096",
+    "doc_id": "doc_032",
+    "original_question": "what was the percent of the debt maturities outstanding at december 31 , 2013 that was unsecured debt",
+    "answer": "72.1%",
+    "aliases": [],
+    "evidence": [
+      "debt maturities debt outstanding at december 31 , 2013 had a face value totaling $ 4.3 billion with a weighted average interest rate of 5.49% ( 5.49 % ) and with maturity dates ranging between 2014 and 2028 .",
+      "of this total amount , we had $ 3.1 billion of unsecured debt , $ 1.1 billion of secured debt and $ 88.0 million outstanding on the drlp unsecured line of credit at december 31 , 2013 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0098",
+    "doc_id": "doc_033",
+    "original_question": "in 2018 what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2016 is due to maturities of long-term debt?",
+    "answer": "49%",
+    "aliases": [],
+    "evidence": [
+      "| maturities of long-term debt ( a ) | $ 239 | $ 690 | $ 433 | $ 179 | $ 612 | $ 9161 |",
+      "| total ( c ) | $ 3523 | $ 1416 | $ 1027 | $ 725 | $ 1110 | $ 11618 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0099",
+    "doc_id": "doc_033",
+    "original_question": "in 2016 what was the percent of the contractual obligations for future payments for purchase obligations due in 2017",
+    "answer": "89.8%",
+    "aliases": [],
+    "evidence": [
+      "| purchase obligations ( b ) | 3165 | 635 | 525 | 495 | 460 | 2332 |",
+      "| total ( c ) | $ 3523 | $ 1416 | $ 1027 | $ 725 | $ 1110 | $ 11618 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0101",
+    "doc_id": "doc_034",
+    "original_question": "for future minimum lease payments under noncancelable operating leases having remaining terms in excess of one year as of september 26 , 2015 , what percentage are due after 5 years?",
+    "answer": "41.3%",
+    "aliases": [],
+    "evidence": [
+      "| thereafter | 2592 |",
+      "| total | $ 6271 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0102",
+    "doc_id": "doc_034",
+    "original_question": "what percentage of future minimum lease payments under noncancelable operating leases are due after 2020?",
+    "answer": "41%",
+    "aliases": [],
+    "evidence": [
+      "| thereafter | 2592 |",
+      "| total | $ 6271 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0104",
+    "doc_id": "doc_035",
+    "original_question": "what is the combined equity compensation plans approved by security holders",
+    "answer": "6033117",
+    "aliases": [],
+    "evidence": [
+      "| total | 1955024 | $ 36.06 | 4078093 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0105",
+    "doc_id": "doc_035",
+    "original_question": "what portion of equity compensation plan is to be issued upon exercise of outstanding options warrants and rights?",
+    "answer": "32.4%",
+    "aliases": [],
+    "evidence": [
+      "| equity compensation plans approved by security holders | 1955024 | $ 36.06 | 4078093 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0107",
+    "doc_id": "doc_036",
+    "original_question": "what is the current postretirement benefit obligation?",
+    "answer": "8300",
+    "aliases": [],
+    "evidence": [
+      "| effect on postretirement benefit obligation | $ 83 | $ -87 ( 87 ) |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0108",
+    "doc_id": "doc_036",
+    "original_question": "what is the roi of an investment in ups in 2004 and sold in 2006?",
+    "answer": "-8.9%",
+    "aliases": [],
+    "evidence": [
+      "| united parcel service inc . | $ 100.00 | $ 89.49 | $ 91.06 | $ 87.88 | $ 70.48 | $ 75.95 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0110",
+    "doc_id": "doc_037",
+    "original_question": "what is the percentage change in the weight of smokeless products in operating income from 2016 to 2017?",
+    "answer": "0.8%",
+    "aliases": [],
+    "evidence": [
+      "| smokeless products | 13.2 | 13.1 | 12.8 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0111",
+    "doc_id": "doc_037",
+    "original_question": "what is the growth rate in net earnings attributable to altria group inc . in 2017?",
+    "answer": "-28.2%",
+    "aliases": [],
+    "evidence": [
+      "| net earnings attributable to altria group inc . | $ 10222 | $ 14239 | $ 5241 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0113",
+    "doc_id": "doc_038",
+    "original_question": "what was the total expense related to contribution plans from 2008 to 2010",
+    "answer": "$ 101.1 million",
+    "aliases": [],
+    "evidence": [
+      "the total expense related to the defined contribution plan for u.s .",
+      "employees was $ 20.5 million in fiscal 2010 , $ 21.5 million in fiscal 2009 and $ 22.6 million in fiscal 2008 .",
+      "employees was $ 11.7 million in fiscal 2010 , $ 10.9 million in fiscal 2009 and $ 13.9 million in fiscal 2008 .",
+      "during fiscal 2009 , the measurement date of the plan 2019s funded status was changed from september 30 to the company 2019s fiscal year end ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "text",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0114",
+    "doc_id": "doc_038",
+    "original_question": "how is the net cash flow from operations affected by the change in liability of interest and penalties in 2010?",
+    "answer": "1.8",
+    "aliases": [],
+    "evidence": [
+      "in addition , as of october 30 , 2010 and october 31 , 2009 , the company had a liability of approximately $ 9.8 million and $ 8.0 million , respectively , for interest and penalties ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0116",
+    "doc_id": "doc_039",
+    "original_question": "how many sales did the north america account for in 2009?",
+    "answer": "$ 3994.56",
+    "aliases": [],
+    "evidence": [
+      "| segment net sales | $ 7008 | $ 8093 | $ 7729 | ( 13 ) % (  % ) | 5% ( 5 % ) |",
+      "net sales in north america continued to comprise a significant portion of the segment 2019s business , accounting for approximately 58% ( 58 % ) of the segment 2019s net sales in 2009 , compared to approximately 57% ( 57 % ) in 2008 ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0117",
+    "doc_id": "doc_039",
+    "original_question": "what was the aggerate net sales in 2008?",
+    "answer": "$ 4135",
+    "aliases": [],
+    "evidence": [
+      "| segment net sales | $ 7963 | $ 10086 | $ 10014 | ( 21 ) % (  % ) | 1% ( 1 % ) |",
+      "in 2008 , aggregate net sales to the segment 2019s five largest customers accounted for approximately 41% ( 41 % ) of the segment 2019s net sales ."
+    ],
+    "evidence_location": "table+text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0119",
+    "doc_id": "doc_040",
+    "original_question": "what was the percentage total return for delphi automotive plc for the three years ended december 31 2013?\\\\n",
+    "answer": "185.81%",
+    "aliases": [],
+    "evidence": [
+      "| delphi automotive plc ( 1 ) | $ 100.00 | $ 100.98 | $ 179.33 | $ 285.81 |"
+    ],
+    "evidence_location": "table",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus4_q0120",
+    "doc_id": "doc_040",
+    "original_question": "what is the increase in the dividend in total for the year of 2014?",
+    "answer": "$ 0.32",
+    "aliases": [],
+    "evidence": [
+      "the board of directors declared a regular quarterly cash dividend of $ 0.17 per ordinary share that was paid in each quarter of 2013 .",
+      "in addition , in january 2014 , the board of directors declared a regular quarterly cash dividend of $ 0.25 per ordinary share , payable on february 27 , 2014 to shareholders of record at the close of business on february 18 , 2014 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "numeric",
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  }
+]

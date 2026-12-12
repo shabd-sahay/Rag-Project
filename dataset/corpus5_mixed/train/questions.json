@@ -1,0 +1,502 @@
+[
+  {
+    "qid": "corpus5_q0001",
+    "doc_id": "doc_001",
+    "question": "About the book \"The Adventure of the Devil's Foot\": Who died in this story?"
+  },
+  {
+    "qid": "corpus5_q0004",
+    "doc_id": "doc_002",
+    "question": "About the Wikipedia article \"Somerset\": What towns grew around the weaving Industry"
+  },
+  {
+    "qid": "corpus5_q0007",
+    "doc_id": "doc_003",
+    "question": "About the paper \"Dynamic Memory Networks for Visual and Textual Question Answering\": What does supporting fact supervision mean?"
+  },
+  {
+    "qid": "corpus5_q0010",
+    "doc_id": "doc_004",
+    "question": "About the book \"A Laodicean\": Who is William Dare to Captain De Stancy?"
+  },
+  {
+    "qid": "corpus5_q0013",
+    "doc_id": "doc_005",
+    "question": "About the HOLX 2011 annual report: what portion of the sentinelle medical's purchase price is related to contingent consideration?"
+  },
+  {
+    "qid": "corpus5_q0016",
+    "doc_id": "doc_006",
+    "question": "About the paper \"Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce\": Is model compared to some baseline?"
+  },
+  {
+    "qid": "corpus5_q0019",
+    "doc_id": "doc_007",
+    "question": "About the Wikipedia article \"Political philosophy\": Who wrote Anarchy, State, and Utopia?"
+  },
+  {
+    "qid": "corpus5_q0022",
+    "doc_id": "doc_008",
+    "question": "About the MRO 2009 annual report: by what percentage did asset retirement obligations increase from 2008 to 2009?"
+  },
+  {
+    "qid": "corpus5_q0025",
+    "doc_id": "doc_009",
+    "question": "About the Wikipedia article \"Wood\": What essential liquid is the sapwood tasked with carrying around a tree?"
+  },
+  {
+    "qid": "corpus5_q0028",
+    "doc_id": "doc_010",
+    "question": "About the Wikipedia article \"Memory\": What is a term to describe memory loss?"
+  },
+  {
+    "qid": "corpus5_q0031",
+    "doc_id": "doc_011",
+    "question": "About the book \"The House of the Seven Gables\": What is the name of Hepzibah's brother?"
+  },
+  {
+    "qid": "corpus5_q0034",
+    "doc_id": "doc_012",
+    "question": "About the Wikipedia article \"Sichuan\": Where were the kingdoms of Ba and Shu located?"
+  },
+  {
+    "qid": "corpus5_q0037",
+    "doc_id": "doc_013",
+    "question": "About the MMM 2005 annual report: in 2006 what was the ratio of the long-term debt payments due dealer remarketable securities to the medium-term notes"
+  },
+  {
+    "qid": "corpus5_q0040",
+    "doc_id": "doc_014",
+    "question": "About the paper \"HotelRec: a Novel Very Large-Scale Hotel Recommendation Dataset\": How did they obtain the dataset?"
+  },
+  {
+    "qid": "corpus5_q0043",
+    "doc_id": "doc_015",
+    "question": "About the paper \"Few-shot Natural Language Generation for Task-Oriented Dialog\": What existing methods is SC-GPT compared to?"
+  },
+  {
+    "qid": "corpus5_q0046",
+    "doc_id": "doc_016",
+    "question": "About the Wikipedia article \"Iranian languages\": What area was the name Dari connected to by medieval Iranian thinkers?"
+  },
+  {
+    "qid": "corpus5_q0049",
+    "doc_id": "doc_017",
+    "question": "About the book \"The Time Machine\": Where do the Morloks live?"
+  },
+  {
+    "qid": "corpus5_q0052",
+    "doc_id": "doc_018",
+    "question": "About the book \"Summer (novel)\": When Harney and Charity run into a drunk Mr. Royall, who is with him?"
+  },
+  {
+    "qid": "corpus5_q0055",
+    "doc_id": "doc_019",
+    "question": "About the Wikipedia article \"Force\": What occurs when traveling across a surface at a constant velocity with regard to friction?"
+  },
+  {
+    "qid": "corpus5_q0058",
+    "doc_id": "doc_020",
+    "question": "About the Wikipedia article \"Xbox 360\": What extra features do Xbox Live Gold members get?"
+  },
+  {
+    "qid": "corpus5_q0061",
+    "doc_id": "doc_021",
+    "question": "About the RE 2014 annual report: what was the total reinsurance coverage secured in 2014 in thousands"
+  },
+  {
+    "qid": "corpus5_q0064",
+    "doc_id": "doc_022",
+    "question": "About the STT 2007 annual report: what is the growth rate in the balance of standby letters of credit from 2006 to 2007?"
+  },
+  {
+    "qid": "corpus5_q0067",
+    "doc_id": "doc_023",
+    "question": "About the Wikipedia article \"Hyderabad\": How many medical schools are in Hyderabad?"
+  },
+  {
+    "qid": "corpus5_q0070",
+    "doc_id": "doc_024",
+    "question": "About the book \"César Birotteau\": What are the names of three bankers who refuse financial assistance to Cesar under instructions?"
+  },
+  {
+    "qid": "corpus5_q0073",
+    "doc_id": "doc_025",
+    "question": "About the book \"Our Southern Highlanders\": How did 17 cattle die at Siler's Meadow?"
+  },
+  {
+    "qid": "corpus5_q0076",
+    "doc_id": "doc_026",
+    "question": "About the Wikipedia article \"Victoria (Australia)\": What is the lower house of the Victorian parliament called?"
+  },
+  {
+    "qid": "corpus5_q0079",
+    "doc_id": "doc_027",
+    "question": "About the HII 2015 annual report: what is the current tax examination period in virginia , in years?"
+  },
+  {
+    "qid": "corpus5_q0082",
+    "doc_id": "doc_028",
+    "question": "About the Wikipedia article \"The Legend of Zelda: Twilight Princess\": What kind of scores did Twilight Princess receive from many video game review sources?"
+  },
+  {
+    "qid": "corpus5_q0085",
+    "doc_id": "doc_029",
+    "question": "About the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How did they obtain the dataset?"
+  },
+  {
+    "qid": "corpus5_q0088",
+    "doc_id": "doc_030",
+    "question": "About the ADI 2015 annual report: what was the total amount of money set aside from the market cap for restricted stock in 2014?"
+  },
+  {
+    "qid": "corpus5_q0091",
+    "doc_id": "doc_031",
+    "question": "About the MRO 2013 annual report: corporate and other expenses were what percent of the total capital investment and exploration spending budget?"
+  },
+  {
+    "qid": "corpus5_q0094",
+    "doc_id": "doc_032",
+    "question": "About the paper \"Adversarial NLI: A New Benchmark for Natural Language Understanding\": What are the weaknesses found by non-expert annotators of current state-of-the-art NLI models?"
+  },
+  {
+    "qid": "corpus5_q0097",
+    "doc_id": "doc_033",
+    "question": "About the book \"The Vortex Blaster\": Who does Storm Cloud fall in love with?"
+  },
+  {
+    "qid": "corpus5_q0100",
+    "doc_id": "doc_034",
+    "question": "About the book \"The Tale of Ginger and Pickles\": Why is Pickles afraid of the policeman?"
+  },
+  {
+    "qid": "corpus5_q0103",
+    "doc_id": "doc_035",
+    "question": "About the book \"The Jew of Malta\": What is the name of the Senecan ghost?"
+  },
+  {
+    "qid": "corpus5_q0106",
+    "doc_id": "doc_036",
+    "question": "About the paper \"Shallow Discourse Annotation for Chinese TED Talks\": How high is the inter-annotator agreement?"
+  },
+  {
+    "qid": "corpus5_q0109",
+    "doc_id": "doc_037",
+    "question": "About the paper \"Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification\": What are the baseline methods?"
+  },
+  {
+    "qid": "corpus5_q0112",
+    "doc_id": "doc_038",
+    "question": "About the IPG 2014 annual report: what is the net change in cash for the 2014?"
+  },
+  {
+    "qid": "corpus5_q0115",
+    "doc_id": "doc_039",
+    "question": "About the Wikipedia article \"Grape\": What are grapes that are eaten raw classified as?"
+  },
+  {
+    "qid": "corpus5_q0118",
+    "doc_id": "doc_040",
+    "question": "About the Wikipedia article \"Southeast Asia\": The Khmer Empire was influenced by what?"
+  },
+  {
+    "qid": "corpus5_q0121",
+    "doc_id": "doc_041",
+    "question": "About the DISCA 2014 annual report: what was the percentage cumulative total shareholder return on discb common stock for the five year period ended december 31 , 2014?"
+  },
+  {
+    "qid": "corpus5_q0124",
+    "doc_id": "doc_042",
+    "question": "About the paper \"Named Entities in Medical Case Reports: Corpus and Experiments\": Do they experiment with other tasks?"
+  },
+  {
+    "qid": "corpus5_q0127",
+    "doc_id": "doc_043",
+    "question": "About the APTV 2014 annual report: what percentage of major manufacturing sites are in europe middle east& africa?"
+  },
+  {
+    "qid": "corpus5_q0130",
+    "doc_id": "doc_044",
+    "question": "About the Wikipedia article \"Genocide\": In the judgement, it is stated that the aim of the Genocide Convention, at its most simplest, is preventing the destruction of which victims?"
+  },
+  {
+    "qid": "corpus5_q0133",
+    "doc_id": "doc_045",
+    "question": "About the Wikipedia article \"Federal Aviation Administration\": What helped ATC controllers in their drive ot keep ahead of the postwar boom in commercial air transportation?"
+  },
+  {
+    "qid": "corpus5_q0136",
+    "doc_id": "doc_046",
+    "question": "About the PNC 2016 annual report: was the interest only product balance for the 2017 draw period greater than the 2018 draw period?\\\\n\\\\n"
+  },
+  {
+    "qid": "corpus5_q0139",
+    "doc_id": "doc_047",
+    "question": "About the Wikipedia article \"Protestantism\": What war was waged from 1618 to 1648?"
+  },
+  {
+    "qid": "corpus5_q0142",
+    "doc_id": "doc_048",
+    "question": "About the book \"The House of the Wolfings\": What do the Germanic tribes sacrifice to the Gods?"
+  },
+  {
+    "qid": "corpus5_q0145",
+    "doc_id": "doc_049",
+    "question": "About the paper \"Modeling German Verb Argument Structures: LSTMs vs. Humans\": What are the performances of LSTMs and humans on the task?"
+  },
+  {
+    "qid": "corpus5_q0148",
+    "doc_id": "doc_050",
+    "question": "About the AAP 2006 annual report: what was the total decrease of cost of sales due to the adoption of the lifo method"
+  },
+  {
+    "qid": "corpus5_q0151",
+    "doc_id": "doc_051",
+    "question": "About the book \"Rainbow Valley\": Who does Mr. Meredith want to marry?"
+  },
+  {
+    "qid": "corpus5_q0154",
+    "doc_id": "doc_052",
+    "question": "About the Wikipedia article \"Pope Paul VI\": Who was Montini's alleged lover?"
+  },
+  {
+    "qid": "corpus5_q0157",
+    "doc_id": "doc_053",
+    "question": "About the RCL 2013 annual report: in 2013 , what percentage of global berths came from royal caribbean?"
+  },
+  {
+    "qid": "corpus5_q0160",
+    "doc_id": "doc_054",
+    "question": "About the book \"Orator (Cicero)\": Cicero stated that how many canons are of equal importance?"
+  },
+  {
+    "qid": "corpus5_q0163",
+    "doc_id": "doc_055",
+    "question": "About the STZ 2005 annual report: what is the current ratio for 2004?"
+  },
+  {
+    "qid": "corpus5_q0166",
+    "doc_id": "doc_056",
+    "question": "About the book \"The Fatal Dowry\": Who tries to warn Charalois about Novall and Beaumelle's growing intimacy?"
+  },
+  {
+    "qid": "corpus5_q0169",
+    "doc_id": "doc_057",
+    "question": "About the paper \"Hotel2vec: Learning Attribute-Aware Hotel Embeddings with Self-Supervision\": what other applications did they experiment in?"
+  },
+  {
+    "qid": "corpus5_q0172",
+    "doc_id": "doc_058",
+    "question": "About the book \"Liza of Lambeth\": Who wants to marry Liza?"
+  },
+  {
+    "qid": "corpus5_q0175",
+    "doc_id": "doc_059",
+    "question": "About the paper \"Controlling Utterance Length in NMT-based Word Segmentation with Attention\": What is the dataset used in the paper?"
+  },
+  {
+    "qid": "corpus5_q0178",
+    "doc_id": "doc_060",
+    "question": "About the paper \"Attention-based method for categorizing different types of online harassment language\": What dataset is used for this work?"
+  },
+  {
+    "qid": "corpus5_q0181",
+    "doc_id": "doc_061",
+    "question": "About the book \"Mrs. Frisby and the Rats of NIMH\": Why do 10 rats stay behind when the other evacuate?"
+  },
+  {
+    "qid": "corpus5_q0184",
+    "doc_id": "doc_062",
+    "question": "About the paper \"MGNC-CNN: A Simple Approach to Exploiting Multiple Word Embeddings for Sentence Classification\": What are the comparable alternative architectures?"
+  },
+  {
+    "qid": "corpus5_q0187",
+    "doc_id": "doc_063",
+    "question": "About the AMT 2002 annual report: based on the black-scholes option-pricing model what was the percentage change in the net loss as reported from 2001 to 2002"
+  },
+  {
+    "qid": "corpus5_q0190",
+    "doc_id": "doc_064",
+    "question": "About the V 2009 annual report: of the total purchase consideration , what portion is allocated for visa inc . common stock?"
+  },
+  {
+    "qid": "corpus5_q0193",
+    "doc_id": "doc_065",
+    "question": "About the JPM 2005 annual report: without credit derivatives , what would 2005 total derivatives balance have been , in us$ b?"
+  },
+  {
+    "qid": "corpus5_q0196",
+    "doc_id": "doc_066",
+    "question": "About the CE 2010 annual report: what portion of the total shares subject to outstanding awards is under the 2009 global incentive plan?"
+  },
+  {
+    "qid": "corpus5_q0199",
+    "doc_id": "doc_067",
+    "question": "About the book \"Earth Spirit (play)\": Who introduces the haracters in the prologue?"
+  },
+  {
+    "qid": "corpus5_q0202",
+    "doc_id": "doc_068",
+    "question": "About the book \"The Vampyre\": Where does Aubrey go after leaving Ruthven?"
+  },
+  {
+    "qid": "corpus5_q0205",
+    "doc_id": "doc_069",
+    "question": "About the Wikipedia article \"Wayback Machine\": Which company thought that Wayback Machine data was important for its argument?"
+  },
+  {
+    "qid": "corpus5_q0208",
+    "doc_id": "doc_070",
+    "question": "About the IP 2009 annual report: what was the percentage rent increase between 2008 and 2009?"
+  },
+  {
+    "qid": "corpus5_q0211",
+    "doc_id": "doc_071",
+    "question": "About the paper \"Using Statistical and Semantic Models for Multi-Document Summarization\": Do they compare against state-of-the-art summarization approaches?"
+  },
+  {
+    "qid": "corpus5_q0214",
+    "doc_id": "doc_072",
+    "question": "About the book \"The Age of Innocence\": Who does Newland Archer marry?"
+  },
+  {
+    "qid": "corpus5_q0217",
+    "doc_id": "doc_073",
+    "question": "About the paper \"Assessing the Applicability of Authorship Verification Methods\": Do they report results only on English data?"
+  },
+  {
+    "qid": "corpus5_q0220",
+    "doc_id": "doc_074",
+    "question": "About the book \"The Marriage of William Ashe\": How soon does Ashe propose to Lady Kitty Bristol?"
+  },
+  {
+    "qid": "corpus5_q0223",
+    "doc_id": "doc_075",
+    "question": "About the book \"The Reef (novel)\": Who does Darrow meet on the ship to see Anna?"
+  },
+  {
+    "qid": "corpus5_q0226",
+    "doc_id": "doc_076",
+    "question": "About the paper \"Multi-task Pairwise Neural Ranking for Hashtag Segmentation\": Do the hashtag and SemEval datasets contain only English data?"
+  },
+  {
+    "qid": "corpus5_q0229",
+    "doc_id": "doc_077",
+    "question": "About the book \"Tom Swift and His Photo Telephone\": What does Tom learn about his friend, Mr. Damon?"
+  },
+  {
+    "qid": "corpus5_q0232",
+    "doc_id": "doc_078",
+    "question": "About the JKHY 2017 annual report: what was the percentage change in the s&p 500 stock performance from 2014 to 2015"
+  },
+  {
+    "qid": "corpus5_q0235",
+    "doc_id": "doc_079",
+    "question": "About the book \"The Story of a Bad Boy\": Who does Tom live with up north?"
+  },
+  {
+    "qid": "corpus5_q0238",
+    "doc_id": "doc_080",
+    "question": "About the AAPL 2007 annual report: what was the percentage change in inventory between 2006 and 2007?"
+  },
+  {
+    "qid": "corpus5_q0241",
+    "doc_id": "doc_081",
+    "question": "About the book \"Pierre et Jean\": How does Pierre treat Louise after learning of Louise's infidelity?"
+  },
+  {
+    "qid": "corpus5_q0244",
+    "doc_id": "doc_082",
+    "question": "About the Wikipedia article \"Chinese characters\": What is a commonly seen example?"
+  },
+  {
+    "qid": "corpus5_q0247",
+    "doc_id": "doc_083",
+    "question": "About the paper \"Conflict as an Inverse of Attention in Sequence Relationship\": Which neural architecture do they use as a base for their attention conflict mechanisms?"
+  },
+  {
+    "qid": "corpus5_q0250",
+    "doc_id": "doc_084",
+    "question": "About the AMAT 2013 annual report: what percent of warehouse locations are located in japan ."
+  },
+  {
+    "qid": "corpus5_q0253",
+    "doc_id": "doc_085",
+    "question": "About the Wikipedia article \"Bird\": What percentage of broods produced by incestuously paired females contained extra pair of young?"
+  },
+  {
+    "qid": "corpus5_q0256",
+    "doc_id": "doc_086",
+    "question": "About the paper \"An Unsupervised Word Sense Disambiguation System for Under-Resourced Languages\": Do the authors offer any hypothesis about why the dense mode outperformed the sparse one?"
+  },
+  {
+    "qid": "corpus5_q0259",
+    "doc_id": "doc_087",
+    "question": "About the paper \"Zero-shot Reading Comprehension by Cross-lingual Transfer Learning with Multi-lingual Language Representation Model\": What source-target language pairs were used in this work?"
+  },
+  {
+    "qid": "corpus5_q0262",
+    "doc_id": "doc_088",
+    "question": "About the paper \"QuaRTz: An Open-Domain Dataset of Qualitative Relationship Questions\": What are state-of-the-art models on this dataset?"
+  },
+  {
+    "qid": "corpus5_q0265",
+    "doc_id": "doc_089",
+    "question": "About the Wikipedia article \"Buddhism\": What type of Buddhists believe that personal effort is required to realize rebirth?"
+  },
+  {
+    "qid": "corpus5_q0268",
+    "doc_id": "doc_090",
+    "question": "About the BLK 2015 annual report: what is the growth rate in the balance of total multi assets from 2014 to 2015?"
+  },
+  {
+    "qid": "corpus5_q0271",
+    "doc_id": "doc_091",
+    "question": "About the paper \"Combining Recurrent and Convolutional Neural Networks for Relation Classification\": How does their simple voting scheme work?"
+  },
+  {
+    "qid": "corpus5_q0274",
+    "doc_id": "doc_092",
+    "question": "About the paper \"Recognizing Musical Entities in User-generated Content\": What task-specific features are used?"
+  },
+  {
+    "qid": "corpus5_q0277",
+    "doc_id": "doc_093",
+    "question": "About the paper \"A Stable Variational Autoencoder for Text Modelling\": How do they evaluate generated text quality?"
+  },
+  {
+    "qid": "corpus5_q0280",
+    "doc_id": "doc_094",
+    "question": "About the MSI 2012 annual report: in 2011 what was the average share price applicable to the employee purchases of 2.2 millions"
+  },
+  {
+    "qid": "corpus5_q0283",
+    "doc_id": "doc_095",
+    "question": "About the book \"The Outlaw of Torn\": Who was Frenchman de Vac?"
+  },
+  {
+    "qid": "corpus5_q0286",
+    "doc_id": "doc_096",
+    "question": "About the Wikipedia article \"Florida\": What party dominates South Florida and Miami"
+  },
+  {
+    "qid": "corpus5_q0289",
+    "doc_id": "doc_097",
+    "question": "About the Wikipedia article \"Empiricism\": What are pseudoproblems?"
+  },
+  {
+    "qid": "corpus5_q0292",
+    "doc_id": "doc_098",
+    "question": "About the paper \"How Document Pre-processing affects Keyphrase Extraction Performance\": what levels of document preprocessing are looked at?"
+  },
+  {
+    "qid": "corpus5_q0295",
+    "doc_id": "doc_099",
+    "question": "About the Wikipedia article \"Armenians\": What creatures are often depicted on Armenian carpets?"
+  },
+  {
+    "qid": "corpus5_q0298",
+    "doc_id": "doc_100",
+    "question": "About the Wikipedia article \"IPod\": What did the iPod promote that prompted a big change in the music industry?"
+  }
+]

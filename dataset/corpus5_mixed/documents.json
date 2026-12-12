@@ -1,0 +1,902 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "The Adventure of the Devil's Foot",
+    "source": "narrativeqa",
+    "source_id": "9324c1f58c59e30247032dfa99ef564b7af92293",
+    "position": 1,
+    "added_at_scale": 20,
+    "words": 279
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "Somerset",
+    "source": "squad",
+    "source_id": "Somerset",
+    "position": 2,
+    "added_at_scale": 20,
+    "words": 5421
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "Dynamic Memory Networks for Visual and Textual Question Answering",
+    "source": "qasper",
+    "source_id": "1603.01417",
+    "position": 3,
+    "added_at_scale": 20,
+    "words": 5470
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "A Laodicean",
+    "source": "narrativeqa",
+    "source_id": "b38ea90791d8f8be86027c57edcea26dba5fcb44",
+    "position": 4,
+    "added_at_scale": 20,
+    "words": 323
+  },
+  {
+    "doc_id": "doc_005",
+    "title": "HOLX 2011 annual report",
+    "source": "finqa",
+    "source_id": "HOLX/2011",
+    "position": 5,
+    "added_at_scale": 20,
+    "words": 2164
+  },
+  {
+    "doc_id": "doc_006",
+    "title": "Query-bag Matching with Mutual Coverage for Information-seeking Conversations in E-commerce",
+    "source": "qasper",
+    "source_id": "1911.02747",
+    "position": 6,
+    "added_at_scale": 20,
+    "words": 2952
+  },
+  {
+    "doc_id": "doc_007",
+    "title": "Political philosophy",
+    "source": "squad",
+    "source_id": "Political_philosophy",
+    "position": 7,
+    "added_at_scale": 20,
+    "words": 3032
+  },
+  {
+    "doc_id": "doc_008",
+    "title": "MRO 2009 annual report",
+    "source": "finqa",
+    "source_id": "MRO/2009",
+    "position": 8,
+    "added_at_scale": 20,
+    "words": 9402
+  },
+  {
+    "doc_id": "doc_009",
+    "title": "Wood",
+    "source": "squad",
+    "source_id": "Wood",
+    "position": 9,
+    "added_at_scale": 20,
+    "words": 5457
+  },
+  {
+    "doc_id": "doc_010",
+    "title": "Memory",
+    "source": "squad",
+    "source_id": "Memory",
+    "position": 10,
+    "added_at_scale": 20,
+    "words": 4554
+  },
+  {
+    "doc_id": "doc_011",
+    "title": "The House of the Seven Gables",
+    "source": "narrativeqa",
+    "source_id": "caf8d1c02839b265efafa097df884f48f1b430e1",
+    "position": 11,
+    "added_at_scale": 20,
+    "words": 499
+  },
+  {
+    "doc_id": "doc_012",
+    "title": "Sichuan",
+    "source": "squad",
+    "source_id": "Sichuan",
+    "position": 12,
+    "added_at_scale": 20,
+    "words": 2769
+  },
+  {
+    "doc_id": "doc_013",
+    "title": "MMM 2005 annual report",
+    "source": "finqa",
+    "source_id": "MMM/2005",
+    "position": 13,
+    "added_at_scale": 20,
+    "words": 4983
+  },
+  {
+    "doc_id": "doc_014",
+    "title": "HotelRec: a Novel Very Large-Scale Hotel Recommendation Dataset",
+    "source": "qasper",
+    "source_id": "2002.06854",
+    "position": 14,
+    "added_at_scale": 20,
+    "words": 3205
+  },
+  {
+    "doc_id": "doc_015",
+    "title": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+    "source": "qasper",
+    "source_id": "2002.12328",
+    "position": 15,
+    "added_at_scale": 20,
+    "words": 4145
+  },
+  {
+    "doc_id": "doc_016",
+    "title": "Iranian languages",
+    "source": "squad",
+    "source_id": "Iranian_languages",
+    "position": 16,
+    "added_at_scale": 20,
+    "words": 1833
+  },
+  {
+    "doc_id": "doc_017",
+    "title": "The Time Machine",
+    "source": "narrativeqa",
+    "source_id": "72ddeff1fe6bb9841d1c1da4b3031001bf6b1f58",
+    "position": 17,
+    "added_at_scale": 20,
+    "words": 781
+  },
+  {
+    "doc_id": "doc_018",
+    "title": "Summer (novel)",
+    "source": "narrativeqa",
+    "source_id": "ea371ba9cc41bf32aa8b37549662d2d3a38f084d",
+    "position": 18,
+    "added_at_scale": 20,
+    "words": 669
+  },
+  {
+    "doc_id": "doc_019",
+    "title": "Force",
+    "source": "squad",
+    "source_id": "Force",
+    "position": 19,
+    "added_at_scale": 20,
+    "words": 5926
+  },
+  {
+    "doc_id": "doc_020",
+    "title": "Xbox 360",
+    "source": "squad",
+    "source_id": "Xbox_360",
+    "position": 20,
+    "added_at_scale": 20,
+    "words": 3714
+  },
+  {
+    "doc_id": "doc_021",
+    "title": "RE 2014 annual report",
+    "source": "finqa",
+    "source_id": "RE/2014",
+    "position": 21,
+    "added_at_scale": 30,
+    "words": 1862
+  },
+  {
+    "doc_id": "doc_022",
+    "title": "STT 2007 annual report",
+    "source": "finqa",
+    "source_id": "STT/2007",
+    "position": 22,
+    "added_at_scale": 30,
+    "words": 1715
+  },
+  {
+    "doc_id": "doc_023",
+    "title": "Hyderabad",
+    "source": "squad",
+    "source_id": "Hyderabad",
+    "position": 23,
+    "added_at_scale": 30,
+    "words": 7384
+  },
+  {
+    "doc_id": "doc_024",
+    "title": "César Birotteau",
+    "source": "narrativeqa",
+    "source_id": "b3a2d33cda85a84d90b6a4a9f88ab920e2c9643f",
+    "position": 24,
+    "added_at_scale": 30,
+    "words": 302
+  },
+  {
+    "doc_id": "doc_025",
+    "title": "Our Southern Highlanders",
+    "source": "narrativeqa",
+    "source_id": "f91675dfda3bf99e3668a7f1ff06f9eacedaf28c",
+    "position": 25,
+    "added_at_scale": 30,
+    "words": 824
+  },
+  {
+    "doc_id": "doc_026",
+    "title": "Victoria (Australia)",
+    "source": "squad",
+    "source_id": "Victoria_(Australia)",
+    "position": 26,
+    "added_at_scale": 30,
+    "words": 2602
+  },
+  {
+    "doc_id": "doc_027",
+    "title": "HII 2015 annual report",
+    "source": "finqa",
+    "source_id": "HII/2015",
+    "position": 27,
+    "added_at_scale": 30,
+    "words": 2988
+  },
+  {
+    "doc_id": "doc_028",
+    "title": "The Legend of Zelda: Twilight Princess",
+    "source": "squad",
+    "source_id": "The_Legend_of_Zelda:_Twilight_Princess",
+    "position": 28,
+    "added_at_scale": 30,
+    "words": 3973
+  },
+  {
+    "doc_id": "doc_029",
+    "title": "FacTweet: Profiling Fake News Twitter Accounts",
+    "source": "qasper",
+    "source_id": "1910.06592",
+    "position": 29,
+    "added_at_scale": 30,
+    "words": 2210
+  },
+  {
+    "doc_id": "doc_030",
+    "title": "ADI 2015 annual report",
+    "source": "finqa",
+    "source_id": "ADI/2015",
+    "position": 30,
+    "added_at_scale": 30,
+    "words": 1446
+  },
+  {
+    "doc_id": "doc_031",
+    "title": "MRO 2013 annual report",
+    "source": "finqa",
+    "source_id": "MRO/2013",
+    "position": 31,
+    "added_at_scale": 40,
+    "words": 4499
+  },
+  {
+    "doc_id": "doc_032",
+    "title": "Adversarial NLI: A New Benchmark for Natural Language Understanding",
+    "source": "qasper",
+    "source_id": "1910.14599",
+    "position": 32,
+    "added_at_scale": 40,
+    "words": 5235
+  },
+  {
+    "doc_id": "doc_033",
+    "title": "The Vortex Blaster",
+    "source": "narrativeqa",
+    "source_id": "4a4f75695025f492d0f8d71cd121afb048bdaf1f",
+    "position": 33,
+    "added_at_scale": 40,
+    "words": 725
+  },
+  {
+    "doc_id": "doc_034",
+    "title": "The Tale of Ginger and Pickles",
+    "source": "narrativeqa",
+    "source_id": "f163ea23c17a82402541197594fecc74a3bbee08",
+    "position": 34,
+    "added_at_scale": 40,
+    "words": 366
+  },
+  {
+    "doc_id": "doc_035",
+    "title": "The Jew of Malta",
+    "source": "narrativeqa",
+    "source_id": "d802901218c1f792295cb1565a2a922b4ff9294a",
+    "position": 35,
+    "added_at_scale": 40,
+    "words": 309
+  },
+  {
+    "doc_id": "doc_036",
+    "title": "Shallow Discourse Annotation for Chinese TED Talks",
+    "source": "qasper",
+    "source_id": "2003.04032",
+    "position": 36,
+    "added_at_scale": 40,
+    "words": 4873
+  },
+  {
+    "doc_id": "doc_037",
+    "title": "Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification",
+    "source": "qasper",
+    "source_id": "1809.00530",
+    "position": 37,
+    "added_at_scale": 40,
+    "words": 5460
+  },
+  {
+    "doc_id": "doc_038",
+    "title": "IPG 2014 annual report",
+    "source": "finqa",
+    "source_id": "IPG/2014",
+    "position": 38,
+    "added_at_scale": 40,
+    "words": 4369
+  },
+  {
+    "doc_id": "doc_039",
+    "title": "Grape",
+    "source": "squad",
+    "source_id": "Grape",
+    "position": 39,
+    "added_at_scale": 40,
+    "words": 1167
+  },
+  {
+    "doc_id": "doc_040",
+    "title": "Southeast Asia",
+    "source": "squad",
+    "source_id": "Southeast_Asia",
+    "position": 40,
+    "added_at_scale": 40,
+    "words": 3099
+  },
+  {
+    "doc_id": "doc_041",
+    "title": "DISCA 2014 annual report",
+    "source": "finqa",
+    "source_id": "DISCA/2014",
+    "position": 41,
+    "added_at_scale": 50,
+    "words": 592
+  },
+  {
+    "doc_id": "doc_042",
+    "title": "Named Entities in Medical Case Reports: Corpus and Experiments",
+    "source": "qasper",
+    "source_id": "2003.13032",
+    "position": 42,
+    "added_at_scale": 50,
+    "words": 2854
+  },
+  {
+    "doc_id": "doc_043",
+    "title": "APTV 2014 annual report",
+    "source": "finqa",
+    "source_id": "APTV/2014",
+    "position": 43,
+    "added_at_scale": 50,
+    "words": 1320
+  },
+  {
+    "doc_id": "doc_044",
+    "title": "Genocide",
+    "source": "squad",
+    "source_id": "Genocide",
+    "position": 44,
+    "added_at_scale": 50,
+    "words": 3398
+  },
+  {
+    "doc_id": "doc_045",
+    "title": "Federal Aviation Administration",
+    "source": "squad",
+    "source_id": "Federal_Aviation_Administration",
+    "position": 45,
+    "added_at_scale": 50,
+    "words": 1494
+  },
+  {
+    "doc_id": "doc_046",
+    "title": "PNC 2016 annual report",
+    "source": "finqa",
+    "source_id": "PNC/2016",
+    "position": 46,
+    "added_at_scale": 50,
+    "words": 3701
+  },
+  {
+    "doc_id": "doc_047",
+    "title": "Protestantism",
+    "source": "squad",
+    "source_id": "Protestantism",
+    "position": 47,
+    "added_at_scale": 50,
+    "words": 8789
+  },
+  {
+    "doc_id": "doc_048",
+    "title": "The House of the Wolfings",
+    "source": "narrativeqa",
+    "source_id": "408d3b92b889218d73adddf502b5f7f9d002f4ab",
+    "position": 48,
+    "added_at_scale": 50,
+    "words": 211
+  },
+  {
+    "doc_id": "doc_049",
+    "title": "Modeling German Verb Argument Structures: LSTMs vs. Humans",
+    "source": "qasper",
+    "source_id": "1912.00239",
+    "position": 49,
+    "added_at_scale": 50,
+    "words": 4363
+  },
+  {
+    "doc_id": "doc_050",
+    "title": "AAP 2006 annual report",
+    "source": "finqa",
+    "source_id": "AAP/2006",
+    "position": 50,
+    "added_at_scale": 50,
+    "words": 749
+  },
+  {
+    "doc_id": "doc_051",
+    "title": "Rainbow Valley",
+    "source": "narrativeqa",
+    "source_id": "3e1d81664f7e7386e7b392ba670be09e3cf857ab",
+    "position": 51,
+    "added_at_scale": 60,
+    "words": 478
+  },
+  {
+    "doc_id": "doc_052",
+    "title": "Pope Paul VI",
+    "source": "squad",
+    "source_id": "Pope_Paul_VI",
+    "position": 52,
+    "added_at_scale": 60,
+    "words": 7252
+  },
+  {
+    "doc_id": "doc_053",
+    "title": "RCL 2013 annual report",
+    "source": "finqa",
+    "source_id": "RCL/2013",
+    "position": 53,
+    "added_at_scale": 60,
+    "words": 1713
+  },
+  {
+    "doc_id": "doc_054",
+    "title": "Orator (Cicero)",
+    "source": "narrativeqa",
+    "source_id": "b844c7bb3cacfa042e25f614b6299a7e7ae56e31",
+    "position": 54,
+    "added_at_scale": 60,
+    "words": 264
+  },
+  {
+    "doc_id": "doc_055",
+    "title": "STZ 2005 annual report",
+    "source": "finqa",
+    "source_id": "STZ/2005",
+    "position": 55,
+    "added_at_scale": 60,
+    "words": 1012
+  },
+  {
+    "doc_id": "doc_056",
+    "title": "The Fatal Dowry",
+    "source": "narrativeqa",
+    "source_id": "608b8bcc44bdd6e1c03517468ebad835aa98ec28",
+    "position": 56,
+    "added_at_scale": 60,
+    "words": 418
+  },
+  {
+    "doc_id": "doc_057",
+    "title": "Hotel2vec: Learning Attribute-Aware Hotel Embeddings with Self-Supervision",
+    "source": "qasper",
+    "source_id": "1910.03943",
+    "position": 57,
+    "added_at_scale": 60,
+    "words": 4498
+  },
+  {
+    "doc_id": "doc_058",
+    "title": "Liza of Lambeth",
+    "source": "narrativeqa",
+    "source_id": "ebfad83ccf1214df566432798c54deb17e91d958",
+    "position": 58,
+    "added_at_scale": 60,
+    "words": 998
+  },
+  {
+    "doc_id": "doc_059",
+    "title": "Controlling Utterance Length in NMT-based Word Segmentation with Attention",
+    "source": "qasper",
+    "source_id": "1910.08418",
+    "position": 59,
+    "added_at_scale": 60,
+    "words": 3857
+  },
+  {
+    "doc_id": "doc_060",
+    "title": "Attention-based method for categorizing different types of online harassment language",
+    "source": "qasper",
+    "source_id": "1909.13104",
+    "position": 60,
+    "added_at_scale": 60,
+    "words": 3050
+  },
+  {
+    "doc_id": "doc_061",
+    "title": "Mrs. Frisby and the Rats of NIMH",
+    "source": "narrativeqa",
+    "source_id": "04954299c7b6bdc7b31b951bc0daa277353576a9",
+    "position": 61,
+    "added_at_scale": 70,
+    "words": 739
+  },
+  {
+    "doc_id": "doc_062",
+    "title": "MGNC-CNN: A Simple Approach to Exploiting Multiple Word Embeddings for Sentence Classification",
+    "source": "qasper",
+    "source_id": "1603.00968",
+    "position": 62,
+    "added_at_scale": 70,
+    "words": 2527
+  },
+  {
+    "doc_id": "doc_063",
+    "title": "AMT 2002 annual report",
+    "source": "finqa",
+    "source_id": "AMT/2002",
+    "position": 63,
+    "added_at_scale": 70,
+    "words": 2219
+  },
+  {
+    "doc_id": "doc_064",
+    "title": "V 2009 annual report",
+    "source": "finqa",
+    "source_id": "V/2009",
+    "position": 64,
+    "added_at_scale": 70,
+    "words": 1953
+  },
+  {
+    "doc_id": "doc_065",
+    "title": "JPM 2005 annual report",
+    "source": "finqa",
+    "source_id": "JPM/2005",
+    "position": 65,
+    "added_at_scale": 70,
+    "words": 5743
+  },
+  {
+    "doc_id": "doc_066",
+    "title": "CE 2010 annual report",
+    "source": "finqa",
+    "source_id": "CE/2010",
+    "position": 66,
+    "added_at_scale": 70,
+    "words": 1525
+  },
+  {
+    "doc_id": "doc_067",
+    "title": "Earth Spirit (play)",
+    "source": "narrativeqa",
+    "source_id": "78775713129c757ce928985ab432f2751d7b46af",
+    "position": 67,
+    "added_at_scale": 70,
+    "words": 385
+  },
+  {
+    "doc_id": "doc_068",
+    "title": "The Vampyre",
+    "source": "narrativeqa",
+    "source_id": "a677bc91d7cd5ed5476f5a78fd728e03112121c2",
+    "position": 68,
+    "added_at_scale": 70,
+    "words": 240
+  },
+  {
+    "doc_id": "doc_069",
+    "title": "Wayback Machine",
+    "source": "squad",
+    "source_id": "Wayback_Machine",
+    "position": 69,
+    "added_at_scale": 70,
+    "words": 1911
+  },
+  {
+    "doc_id": "doc_070",
+    "title": "IP 2009 annual report",
+    "source": "finqa",
+    "source_id": "IP/2009",
+    "position": 70,
+    "added_at_scale": 70,
+    "words": 10300
+  },
+  {
+    "doc_id": "doc_071",
+    "title": "Using Statistical and Semantic Models for Multi-Document Summarization",
+    "source": "qasper",
+    "source_id": "1805.04579",
+    "position": 71,
+    "added_at_scale": 80,
+    "words": 3092
+  },
+  {
+    "doc_id": "doc_072",
+    "title": "The Age of Innocence",
+    "source": "narrativeqa",
+    "source_id": "e2ad3b91abda132c04c65f7b93559d2ff23b1cac",
+    "position": 72,
+    "added_at_scale": 80,
+    "words": 873
+  },
+  {
+    "doc_id": "doc_073",
+    "title": "Assessing the Applicability of Authorship Verification Methods",
+    "source": "qasper",
+    "source_id": "1906.10551",
+    "position": 73,
+    "added_at_scale": 80,
+    "words": 7860
+  },
+  {
+    "doc_id": "doc_074",
+    "title": "The Marriage of William Ashe",
+    "source": "narrativeqa",
+    "source_id": "3dddbcc83358a72adfd1c957ae3cbfc1d194a143",
+    "position": 74,
+    "added_at_scale": 80,
+    "words": 218
+  },
+  {
+    "doc_id": "doc_075",
+    "title": "The Reef (novel)",
+    "source": "narrativeqa",
+    "source_id": "7ca86634d9d6d9f9f6ce2f9db0ca42f6a807b2ba",
+    "position": 75,
+    "added_at_scale": 80,
+    "words": 560
+  },
+  {
+    "doc_id": "doc_076",
+    "title": "Multi-task Pairwise Neural Ranking for Hashtag Segmentation",
+    "source": "qasper",
+    "source_id": "1906.00790",
+    "position": 76,
+    "added_at_scale": 80,
+    "words": 4416
+  },
+  {
+    "doc_id": "doc_077",
+    "title": "Tom Swift and His Photo Telephone",
+    "source": "narrativeqa",
+    "source_id": "1dfe627a09345ed564805313858dc89daf4a2283",
+    "position": 77,
+    "added_at_scale": 80,
+    "words": 213
+  },
+  {
+    "doc_id": "doc_078",
+    "title": "JKHY 2017 annual report",
+    "source": "finqa",
+    "source_id": "JKHY/2017",
+    "position": 78,
+    "added_at_scale": 80,
+    "words": 851
+  },
+  {
+    "doc_id": "doc_079",
+    "title": "The Story of a Bad Boy",
+    "source": "narrativeqa",
+    "source_id": "fa1c5da957da66aec751555a4bb1b6ba1580ccce",
+    "position": 79,
+    "added_at_scale": 80,
+    "words": 234
+  },
+  {
+    "doc_id": "doc_080",
+    "title": "AAPL 2007 annual report",
+    "source": "finqa",
+    "source_id": "AAPL/2007",
+    "position": 80,
+    "added_at_scale": 80,
+    "words": 4965
+  },
+  {
+    "doc_id": "doc_081",
+    "title": "Pierre et Jean",
+    "source": "narrativeqa",
+    "source_id": "eea7bb57b85ae2610235969115a78145aadd3e3d",
+    "position": 81,
+    "added_at_scale": 90,
+    "words": 235
+  },
+  {
+    "doc_id": "doc_082",
+    "title": "Chinese characters",
+    "source": "squad",
+    "source_id": "Chinese_characters",
+    "position": 82,
+    "added_at_scale": 90,
+    "words": 6802
+  },
+  {
+    "doc_id": "doc_083",
+    "title": "Conflict as an Inverse of Attention in Sequence Relationship",
+    "source": "qasper",
+    "source_id": "1906.08593",
+    "position": 83,
+    "added_at_scale": 90,
+    "words": 2777
+  },
+  {
+    "doc_id": "doc_084",
+    "title": "AMAT 2013 annual report",
+    "source": "finqa",
+    "source_id": "AMAT/2013",
+    "position": 84,
+    "added_at_scale": 90,
+    "words": 2384
+  },
+  {
+    "doc_id": "doc_085",
+    "title": "Bird",
+    "source": "squad",
+    "source_id": "Bird",
+    "position": 85,
+    "added_at_scale": 90,
+    "words": 8516
+  },
+  {
+    "doc_id": "doc_086",
+    "title": "An Unsupervised Word Sense Disambiguation System for Under-Resourced Languages",
+    "source": "qasper",
+    "source_id": "1804.10686",
+    "position": 86,
+    "added_at_scale": 90,
+    "words": 2421
+  },
+  {
+    "doc_id": "doc_087",
+    "title": "Zero-shot Reading Comprehension by Cross-lingual Transfer Learning with Multi-lingual Language Representation Model",
+    "source": "qasper",
+    "source_id": "1909.09587",
+    "position": 87,
+    "added_at_scale": 90,
+    "words": 2825
+  },
+  {
+    "doc_id": "doc_088",
+    "title": "QuaRTz: An Open-Domain Dataset of Qualitative Relationship Questions",
+    "source": "qasper",
+    "source_id": "1909.03553",
+    "position": 88,
+    "added_at_scale": 90,
+    "words": 2199
+  },
+  {
+    "doc_id": "doc_089",
+    "title": "Buddhism",
+    "source": "squad",
+    "source_id": "Buddhism",
+    "position": 89,
+    "added_at_scale": 90,
+    "words": 11836
+  },
+  {
+    "doc_id": "doc_090",
+    "title": "BLK 2015 annual report",
+    "source": "finqa",
+    "source_id": "BLK/2015",
+    "position": 90,
+    "added_at_scale": 90,
+    "words": 3285
+  },
+  {
+    "doc_id": "doc_091",
+    "title": "Combining Recurrent and Convolutional Neural Networks for Relation Classification",
+    "source": "qasper",
+    "source_id": "1605.07333",
+    "position": 91,
+    "added_at_scale": 100,
+    "words": 2574
+  },
+  {
+    "doc_id": "doc_092",
+    "title": "Recognizing Musical Entities in User-generated Content",
+    "source": "qasper",
+    "source_id": "1904.00648",
+    "position": 92,
+    "added_at_scale": 100,
+    "words": 3214
+  },
+  {
+    "doc_id": "doc_093",
+    "title": "A Stable Variational Autoencoder for Text Modelling",
+    "source": "qasper",
+    "source_id": "1911.05343",
+    "position": 93,
+    "added_at_scale": 100,
+    "words": 2401
+  },
+  {
+    "doc_id": "doc_094",
+    "title": "MSI 2012 annual report",
+    "source": "finqa",
+    "source_id": "MSI/2012",
+    "position": 94,
+    "added_at_scale": 100,
+    "words": 896
+  },
+  {
+    "doc_id": "doc_095",
+    "title": "The Outlaw of Torn",
+    "source": "narrativeqa",
+    "source_id": "fc79357de2e376b0fe00069cfe9099ac4ce51426",
+    "position": 95,
+    "added_at_scale": 100,
+    "words": 320
+  },
+  {
+    "doc_id": "doc_096",
+    "title": "Florida",
+    "source": "squad",
+    "source_id": "Florida",
+    "position": 96,
+    "added_at_scale": 100,
+    "words": 3895
+  },
+  {
+    "doc_id": "doc_097",
+    "title": "Empiricism",
+    "source": "squad",
+    "source_id": "Empiricism",
+    "position": 97,
+    "added_at_scale": 100,
+    "words": 3751
+  },
+  {
+    "doc_id": "doc_098",
+    "title": "How Document Pre-processing affects Keyphrase Extraction Performance",
+    "source": "qasper",
+    "source_id": "1610.07809",
+    "position": 98,
+    "added_at_scale": 100,
+    "words": 2073
+  },
+  {
+    "doc_id": "doc_099",
+    "title": "Armenians",
+    "source": "squad",
+    "source_id": "Armenians",
+    "position": 99,
+    "added_at_scale": 100,
+    "words": 3128
+  },
+  {
+    "doc_id": "doc_100",
+    "title": "IPod",
+    "source": "squad",
+    "source_id": "IPod",
+    "position": 100,
+    "added_at_scale": 100,
+    "words": 5238
+  }
+]

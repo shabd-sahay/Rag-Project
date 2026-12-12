@@ -1,0 +1,1662 @@
+[
+  {
+    "qid": "corpus1_q0002",
+    "doc_id": "doc_001",
+    "original_question": "Are there some results better than state of the art on these tasks?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "To verify the effectiveness of our CRU model, we utilize it into two different NLP tasks: sentiment classification and reading comprehension, where the former is sentence-level modeling, and the latter is document-level modeling. In the sentiment classification task, we build a standard neural network and replace the recurrent unit by our CRU model. To further demonstrate the effectiveness of our model, we also tested our CRU in reading comprehension tasks with a strengthened baseline system originated from Attention-over-Attention Reader (AoA Reader) BIBREF10. Experimental results on public datasets show that our CRU model could substantially outperform various systems by a large margin, and set up new state-of-the-art performances on related datasets. The main contributions of our work are listed as follows."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0003",
+    "doc_id": "doc_001",
+    "original_question": "Do experiment results show consistent significant improvement of new approach over traditional CNN and RNN models?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "The experimental results are shown in Table TABREF35. As we mentioned before, all RNNs in these models are bi-directional, because we wonder if our bi-CRU could still give substantial improvements over bi-GRU which could capture both history and future information. As we can see that, all variants of our CRU model could give substantial improvements over the traditional GRU model, where a maximum gain of 2.7%, 1.0%, and 1.9% can be observed in three datasets, respectively. We also found that though we adopt a straightforward classification model, our CRU model could outperform the state-of-the-art systems by 0.6%, 0.7%, and 0.8% gains respectively, which demonstrate its effectiveness. By employing more sophisticated architecture or introducing task-specific features, we think there is still much room for further improvements, which is beyond the scope of this paper."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0005",
+    "doc_id": "doc_002",
+    "original_question": "What languages do they experiment on?",
+    "answer": "English, German, Spanish, Italian, Japanese and Portuguese; English, Arabic and Chinese",
+    "aliases": [],
+    "evidence": [
+      "Our in-house dataset includes manually annotated RE data for 6 languages: English, German, Spanish, Italian, Japanese and Portuguese. It defines 56 entity types (e.g., Person, Organization, Geo-Political Entity, Location, Facility, Time, Event_Violence, etc.) and 53 relation types between the entities (e.g., AgentOf, LocatedAt, PartOf, TimeOf, AffectedBy, etc.).",
+      "The ACE05 dataset includes manually annotated RE data for 3 languages: English, Arabic and Chinese. It defines 7 entity types (Person, Organization, Geo-Political Entity, Location, Facility, Weapon, Vehicle) and 6 relation types between the entities (Agent-Artifact, General-Affiliation, ORG-Affiliation, Part-Whole, Personal-Social, Physical)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0006",
+    "doc_id": "doc_002",
+    "original_question": "What datasets are used?",
+    "answer": "in-house dataset; ACE05 dataset",
+    "aliases": [],
+    "evidence": [
+      "Our in-house dataset includes manually annotated RE data for 6 languages: English, German, Spanish, Italian, Japanese and Portuguese. It defines 56 entity types (e.g., Person, Organization, Geo-Political Entity, Location, Facility, Time, Event_Violence, etc.) and 53 relation types between the entities (e.g., AgentOf, LocatedAt, PartOf, TimeOf, AffectedBy, etc.).",
+      "The ACE05 dataset includes manually annotated RE data for 3 languages: English, Arabic and Chinese. It defines 7 entity types (Person, Organization, Geo-Political Entity, Location, Facility, Weapon, Vehicle) and 6 relation types between the entities (Agent-Artifact, General-Affiliation, ORG-Affiliation, Part-Whole, Personal-Social, Physical).",
+      "In this section, we evaluate the performance of the proposed cross-lingual RE approach on both in-house dataset and the ACE (Automatic Content Extraction) 2005 multilingual dataset BIBREF11."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0008",
+    "doc_id": "doc_003",
+    "original_question": "Do they evaluate their framework on content of low lexical variety?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "none",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0009",
+    "doc_id": "doc_003",
+    "original_question": "Do they build one model per topic or on all topics?",
+    "answer": "One model per topic.",
+    "aliases": [],
+    "evidence": [
+      "The turkers are asked to indicate their preference for system A or B based on the semantic resemblance to the human summary on a 5-Likert scale (`Strongly preferred A', `Slightly preferred A', `No preference', `Slightly preferred B', `Strongly preferred B'). They are rewarded $0.04 per task. We use two strategies to control the quality of the human evaluation. First, we require the turkers to have a HIT approval rate of 90% or above. Second, we insert some quality checkpoints by asking the turkers to compare two summaries of same text content but in different sentence orders. Turkers who did not pass these tests are filtered out. Due to budget constraints, we conduct pairwise comparisons for three systems. The total number of comparisons is 3 system-system pairs INLINEFORM0 5 turkers INLINEFORM1 (36 tasks INLINEFORM2 1 human summaries for Eng + 44 INLINEFORM3 2 for Stat2015 + 48 INLINEFORM4 2 for Stat2016 + 46 INLINEFORM5 2 for CS2016 + 3 INLINEFORM6 8 for camera + 3 INLINEFORM7 5 for movie + 3 INLINEFORM8 2 for peer + 50 INLINEFORM9 4 for DUC04) = 8,355. The number of tasks for each corpus is shown in Table TABREF14 . To elaborate as an example, for Stat2015, there are 22 lectures and 2 prompts for each lecture. Therefore, there are 44 tasks (22 INLINEFORM10 2) in total. In addition, there are 2 human summaries for each task. We selected three competitive systems (SumBasic, ILP, and ILP+MC) and therefore we have 3 system-system pairs (ILP+MC vs. ILP, ILP+MC vs. SumBasic, and ILP vs. SumBasic) for each task and each human summary. Therefore, we have 44 INLINEFORM11 2 INLINEFORM12 3=264 HITs for Stat2015. Each HIT will be done by 5 different turkers, resulting in 264 INLINEFORM13 5=1,320 comparisons. In total, 306 unique turkers were recruited and on average 27.3 of HITs were completed by one turker. The distribution of the human preference scores is shown in Fig. FIGREF34 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0011",
+    "doc_id": "doc_004",
+    "original_question": "How do they combine a deep learning model with a knowledge base?",
+    "answer": "Entities from a deep learning model are linked to the related entities from a knowledge base by a lookup.",
+    "aliases": [
+      "ELMo embeddings are then used with a residual LSTM to learn informative morphological representations from the character sequence of each token"
+    ],
+    "evidence": [
+      "While these knowledge bases provide semantically rich and fine-granular classes and relationship types, the task of entity classification often requires associating coarse-grained classes with discovered surface forms of entities. Most existing studies consider NER and entity linking as two separate tasks, whereas we try to combine the two. It has been shown that one can significantly increase the semantic information carried by a NER system when we successfully linking entities from a deep learning method to the related entities from a knowledge base BIBREF26 , BIBREF27 .",
+      "Redirection: For the Wikidata linking element, we recognize that the lookup will be constrained by the most common lookup name for each entity. Consider the utterance (referring to the NBA basketball player) from Figure FIGREF12 “Michael Jeffrey Jordan in San Jose” as an example. The lookup for this entity in Wikidata is “Michael Jordan” and consequently will not be picked up if we were to use an exact string match. A simple method to circumvent such a problem is the usage of a redirection list. Such a list is provided on an entity by entity basis in the “Also known as” section in Wikidata. Using this redirection list, when we do not find an exact string match improves the recall of our model by 5-10%. Moreover, with the example of Michael Jordan (person), using our current framework, we will always refer to the retired basketball player (Q41421). We will never, for instance, pick up Michael Jordan (Q27069141) the American football cornerback. Or in fact any other Michael Jordan, famous or otherwise. One possible method to overcome this is to add a disambiguation layer, which seeks to use context from earlier parts of the text. This is, however, work for future improvement and we only consider the most common version of that entity."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0012",
+    "doc_id": "doc_004",
+    "original_question": "Which other approaches do they compare their model with?",
+    "answer": "Akbik et al. (2018), Link et al. (2012)",
+    "aliases": [
+      "They compare to Akbik et al. (2018) and Link et al. (2012)."
+    ],
+    "evidence": [],
+    "evidence_location": "figure_or_table",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 3: Comparison with existing models."
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0014",
+    "doc_id": "doc_005",
+    "original_question": "did they test with other pretrained models besides bert?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "We perform three different experiments to test our hypotheses. First, we perform a named entity recognition tasks, by adding a bi-LSTM on top of the BERT model. In this experiment, we hope to test whether, without any modification to the commonly used network structure, our proposed training strategy will improve the overall accuracy. Second, we perform a text classification experiments, in this experiments, we trained three models, and perform a model ensemble. We hope to show that even the added network has not contributed to significantly in improving the accuracy, it does provide opportunities for model ensembles. Finally, we perform the textual similarity tests, in which we show that if one can tailor make a network that specifically fit the characteristics of the pre-trained languages, more significant improvement can be expected.",
+      "Under the strategy finetune-only, we use only single BERT.In order to adapt to different tasks, we will add a fully connected layer upon BERT. In the sequence labeling task, the BERT word embedding of each word passes through two fully connected layers, and the prediction probability of named entity can be obtained. In the next two verification tasks, we use “[CLS]” for prediction and add two fully connected layers subsequently. Under our strategy stack-and-finetune, we set different learning rates for the two phases. We tried to set the learning rate of the first stage to INLINEFORM0 , INLINEFORM1 , INLINEFORM2 , INLINEFORM3 and INLINEFORM4 , and set it to a smaller number in the latter stage, such as INLINEFORM5 , INLINEFORM6 , INLINEFORM7 and INLINEFORM8 . After our experiments, we found that it gets better results while the learning rate is set to 0.001 in the stage of training only the upper model and set to INLINEFORM9 in the later stage. Since BERT-Adam BIBREF1 has excellent performance, in our experiments, we use it as an optimizer with INLINEFORM10 , INLINEFORM11 -weight decay of INLINEFORM12 .We apply a dropout trick on all layers and set the dropout probability as 0.1."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0015",
+    "doc_id": "doc_005",
+    "original_question": "what datasets were used for testing?",
+    "answer": "CoNLL03; Yahoo Answer Classification Dataset; “Quora-Question-Pair” dataset 1",
+    "aliases": [
+      "CoNLL03 dataset BIBREF5; Yahoo Answer Classification Dataset; “Quora-Question-Pair” dataset"
+    ],
+    "evidence": [
+      "In the sequence labeling task,we explore sub-task named entity recognition using CoNLL03 dataset BIBREF5 , which is a public available used in many studies to test the accuracy of their proposed methods BIBREF29 , BIBREF30 , BIBREF31 , BIBREF32 , BIBREF1 . For strategy finetune-only and strategy stack-and-finetune, we implemented two models: one with BERT and the other with BERT adding a Bi-LSTM on top. Eval measure is accuracy and F1 score.",
+      "In the task of text categorization, we used Yahoo Answer Classification Dataset. The Dataset is consists of 10 classes, but due to the huge amount of the dataset, we just select two class of them. As for the upper model,we choose DenseNet BIBREF33 and HighwayLSTM BIBREF34 .",
+      "We use “Quora-Question-Pair” dataset 1. This is a commonly used dataset containing 400k question pairs, annotated manually to be semantically equivalent or not. Due to its high quality, it is a standard dataset to test the success of various semantic similarity tasks. Various models which are tested on this data set are proposed, including but not limited to BIBREF35 , BIBREF36 , BIBREF37 , BIBREF38 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0017",
+    "doc_id": "doc_006",
+    "original_question": "What model architectures are used?",
+    "answer": "Convolutional Neural Network; Gated Recurrent Unit; Bidirectional GRU with self-attention",
+    "aliases": [
+      "Convolutional Neural Network (CNN); Gated Recurrent Unit (GRU); Bidirectional GRU with self-attention ( INLINEFORM0 -GRU)"
+    ],
+    "evidence": [
+      "We first measure gender biases in st and abt datasets. We explore three neural models used in previous works on abusive language classification: Convolutional Neural Network (CNN) BIBREF7 , Gated Recurrent Unit (GRU) BIBREF14 , and Bidirectional GRU with self-attention ( INLINEFORM0 -GRU) BIBREF8 , but with a simpler mechanism used in BIBREF15 . Hyperparameters are found using the validation set by finding the best performing ones in terms of original AUC scores. These are the used hyperparameters:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0018",
+    "doc_id": "doc_006",
+    "original_question": "What other scenarios can the bias mitigation methods be applied to?",
+    "answer": "sentiment analysis; other identity problems like racial",
+    "aliases": [
+      "other identity problems like racial; sentiment analysis",
+      "developing bias mitigation methods that maintain (or even increase) the classification performance and reduce the bias at the same time"
+    ],
+    "evidence": [
+      "Although our work is preliminary, we hope that our work can further develop the discussion of evaluating NLP systems in different directions, not merely focusing on performance metrics like accuracy or AUC. The idea of improving models by measuring and correcting gender bias is still unfamiliar but we argue that they can be crucial in building systems that are not only ethical but also practical. Although this work focuses on gender terms, the methods we proposed can easily be extended to other identity problems like racial and to different tasks like sentiment analysis by following similar steps, and we hope to work on this in the future."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0020",
+    "doc_id": "doc_007",
+    "original_question": "Did they evaluate against baseline?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "Our contributions are as follows: We propose to cluster the input words with the help of additional, unlabeled data. Based on this partition of the feature space, we obtain different confusion matrices that describe the relationship between clean and noisy labels. We evaluate our newly proposed models and related baselines in several low-resource settings across different languages with real, distantly supervised data with non-synthetic noise. The advanced modeling of the noisy labels substantially improves the performance up to 36% over methods without noise-handling and up to 9% over all other noise-handling baselines."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0021",
+    "doc_id": "doc_007",
+    "original_question": "How they evaluate their approach?",
+    "answer": "They  evaluate newly proposed models in several low-resource settings across different languages with real, distantly supervised data with non-synthetic noise",
+    "aliases": [],
+    "evidence": [
+      "Our contributions are as follows: We propose to cluster the input words with the help of additional, unlabeled data. Based on this partition of the feature space, we obtain different confusion matrices that describe the relationship between clean and noisy labels. We evaluate our newly proposed models and related baselines in several low-resource settings across different languages with real, distantly supervised data with non-synthetic noise. The advanced modeling of the noisy labels substantially improves the performance up to 36% over methods without noise-handling and up to 9% over all other noise-handling baselines."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0023",
+    "doc_id": "doc_008",
+    "original_question": "What inference models are used?",
+    "answer": "XGBoost; AdaBoost; Random Forest",
+    "aliases": [],
+    "evidence": [
+      "In order to assess the degree to which linguistic features can be used for discriminating users by their socioeconomic class, we trained with these feature sets different learning algorithms. Namely, we used the XGBoost algorithm BIBREF43 , an implementation of the gradient-boosted decision trees for this task. Training a decision tree learning algorithm involves the generation of a series of rules, split points or nodes ordered in a tree-like structure enabling the prediction of a target output value based on the values of the input features. More specifically, XGBoost, as an ensemble technique, is trained by sequentially adding a high number of individually weak but complementary classifiers to produce a robust estimator: each new model is built to be maximally correlated with the negative gradient of the loss function associated with the model assembly BIBREF44 . To evaluate the performance of this method we benchmarked it against more standard ensemble learning algorithms such as AdaBoost and Random Forest."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0024",
+    "doc_id": "doc_008",
+    "original_question": "What baseline model is used?",
+    "answer": "AdaBoost; Random Forest",
+    "aliases": [],
+    "evidence": [
+      "In order to assess the degree to which linguistic features can be used for discriminating users by their socioeconomic class, we trained with these feature sets different learning algorithms. Namely, we used the XGBoost algorithm BIBREF43 , an implementation of the gradient-boosted decision trees for this task. Training a decision tree learning algorithm involves the generation of a series of rules, split points or nodes ordered in a tree-like structure enabling the prediction of a target output value based on the values of the input features. More specifically, XGBoost, as an ensemble technique, is trained by sequentially adding a high number of individually weak but complementary classifiers to produce a robust estimator: each new model is built to be maximally correlated with the negative gradient of the loss function associated with the model assembly BIBREF44 . To evaluate the performance of this method we benchmarked it against more standard ensemble learning algorithms such as AdaBoost and Random Forest."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0026",
+    "doc_id": "doc_009",
+    "original_question": "Who was the top-scoring team?",
+    "answer": "IDEA",
+    "aliases": [],
+    "evidence": [
+      "The submissions and the final results are summarized in Tables and . Two of the submissions did not follow up with technical papers and thus they do not appear in this summary. We note that the top-performing models used BERT, reflecting the recent state-of-the-art performance of this model in many NLP tasks. For Friends and EmotionPush the top micro-F1 scores were 81.5% and 88.5% respectively."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 6: F-scores for Friends (%)",
+      "Table 7: F-scores for EmotionPush (%)"
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0027",
+    "doc_id": "doc_009",
+    "original_question": "How large is the first dataset?",
+    "answer": "1 000 labeled dialogues for training and 240 unlabeled dialogues for evaluation",
+    "aliases": [],
+    "evidence": [
+      "The two datasets used for the challenge are Friends and EmotionPush, part of the EmotionLines corpus BIBREF4. The datasets contain English-language dialogues of varying lengths. For the competition, we provided 1,000 labeled dialogues from each dataset for training, and 240 unlabeled dialogues from each dataset for evaluation. The Friends dialogues are scripts taken from the American TV sitcom (1994-2004). The EmotionPush dialogues are from Facebook Messenger chats by real users which have been anonymized to ensure user privacy. For both datasets, dialogue lengths range from 5 to 24 lines each. A breakdown of the lengths of the dialogues is shown in Table ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0029",
+    "doc_id": "doc_010",
+    "original_question": "How large is the improvement over the baseline?",
+    "answer": "3.1 F1 gain on the original dev set; 11 F1 gain on the multi-hop dev set; 10 F1 gain on the out-of-domain dev set.",
+    "aliases": [],
+    "evidence": [
+      "Table shows how unsupervised decompositions affect QA. Our RoBERTa baseline performs quite well on HotpotQA (77.0 F1), despite processing each paragraph separately, which prohibits inter-paragraph reasoning. The result is in line with prior work which found that a version of our baseline QA model using BERT BIBREF26 does well on HotpotQA by exploiting single-hop reasoning shortcuts BIBREF21. We achieve significant gains over our strong baseline by leveraging decompositions from our best decomposition model, trained with USeq2Seq on FastText pseudo-decompositions; we find a 3.1 F1 gain on the original dev set, 11 F1 gain on the multi-hop dev set, and 10 F1 gain on the out-of-domain dev set. Unsupervised decompositions even match the performance of using (within our pipeline) supervised and heuristic decompositions from DecompRC (i.e., 80.1 vs. 79.8 F1 on the original dev set)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0030",
+    "doc_id": "doc_010",
+    "original_question": "What off-the-shelf QA model was used to answer sub-questions?",
+    "answer": "$\\textsc {BERT}_{\\textsc {BASE}}$ ensemble from BIBREF3",
+    "aliases": [],
+    "evidence": [
+      "We find that our approach is robust to the single-hop QA model that answers sub-questions. We use the $\\textsc {BERT}_{\\textsc {BASE}}$ ensemble from BIBREF3 as the single-hop QA model. The model performs much worse compared to our $\\textsc {RoBERTa}_{\\textsc {LARGE}}$ single-hop ensemble when used directly on HotpotQA (56.3 vs. 66.7 F1). However, the model results in comparable QA when used to answer single-hop sub-questions within our larger system (79.9 vs. 80.1 F1 for our $\\textsc {RoBERTa}_{\\textsc {LARGE}}$ ensemble)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0032",
+    "doc_id": "doc_011",
+    "original_question": "What agreement measure is used?",
+    "answer": "Fleiss's Kappa",
+    "aliases": [],
+    "evidence": [
+      "We successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0033",
+    "doc_id": "doc_011",
+    "original_question": "What social-network features are used?",
+    "answer": "Relative positions of the author and target accounts in the directed following network by\ncomputing modified versions of Jaccard’s similarity index, friends count, followers count, verified status, number of tweets posted within 6 months.",
+    "aliases": [
+      "Downward overlap, upward overlap, inward overlap, outward overlap, bidirectional overlap, count of friends of each user, count of followers of each user, users verified status, number of tweets posted within six-month snapshots",
+      "Neighborhood Overlap; count the friends and followers of each user, their verified status, and the number of tweets posted within six-month snapshots of their timelines"
+    ],
+    "evidence": [
+      "Network features have been shown to improve text-based models BIBREF6, BIBREF25, and they can help classifiers distinguish between bullies and victims BIBREF32. These features may also capture some of the more social aspects of cyberbullying, such as power imbalance and visibility among peers. However, many centrality measures and clustering algorithms require detailed network representations. These features may not be scalable for real-world applications. We propose a set of low-complexity measurements that can be used to encode important higher-order relations at scale. Specifically, we measure the relative positions of the author and target accounts in the directed following network by computing modified versions of Jaccard's similarity index as we now explain.",
+      "We also use basic user account metrics drawn from the author and target profiles. Specifically, we count the friends and followers of each user, their verified status, and the number of tweets posted within six-month snapshots of their timelines, as in BIBREF11, BIBREF4, and BIBREF8."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0035",
+    "doc_id": "doc_012",
+    "original_question": "what datasets did they use?",
+    "answer": "Bengali-English and Hindi-English",
+    "aliases": [
+      "HI-EN; BN-EN"
+    ],
+    "evidence": [
+      "Data collection is a time consuming and tedious task in terms of human resource. Two code-mixed data pairs HI-EN and BN-EN are provided for developing sentiment analysis systems. The Twitter4j API was used to collect both Bengali and Hindi code-mixed data from Twitter. Initially, common Bengali and Hindi words were collected and then searched using the above API. The collected words are mostly sentiment words in Romanized format. Plenty of tweets had noisy words such as words from other languages and words in utf-8 format. After collection of code-mixed tweets, some were rejected. There are three reasons for which a tweet was rejected.",
+      "Any of the six language tags is used to annotate the language to each of the words and these are HI (Hindi), EN (English), BN (Bengali), UN(Universal), MIX (Mix of two languages), EMT (emoticons). MIX words are basically the English words with Hindi or Bengali suffix, for example, Delhite (in Delhi). Sometimes, the words are joined together by mistake due to the typing errors, for example, jayegiTension (tension will go away). UN words are basically symbols, hashtags, or name etc. The statistics of training and test tweets for Bengali and Hindi code-mixed datasets are provided in Table TABREF23 . Some examples of HI-EN and BN-EN datasets with sentiment tags are given below."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0036",
+    "doc_id": "doc_012",
+    "original_question": "how many data pairs were there for each dataset?",
+    "answer": "18461 for Hindi-English and 5538 for Bengali-English",
+    "aliases": [
+      "HI-EN dataset has total size of of 18461 while BN-EN has total size of 5538."
+    ],
+    "evidence": [
+      "Data collection is a time consuming and tedious task in terms of human resource. Two code-mixed data pairs HI-EN and BN-EN are provided for developing sentiment analysis systems. The Twitter4j API was used to collect both Bengali and Hindi code-mixed data from Twitter. Initially, common Bengali and Hindi words were collected and then searched using the above API. The collected words are mostly sentiment words in Romanized format. Plenty of tweets had noisy words such as words from other languages and words in utf-8 format. After collection of code-mixed tweets, some were rejected. There are three reasons for which a tweet was rejected.",
+      "Any of the six language tags is used to annotate the language to each of the words and these are HI (Hindi), EN (English), BN (Bengali), UN(Universal), MIX (Mix of two languages), EMT (emoticons). MIX words are basically the English words with Hindi or Bengali suffix, for example, Delhite (in Delhi). Sometimes, the words are joined together by mistake due to the typing errors, for example, jayegiTension (tension will go away). UN words are basically symbols, hashtags, or name etc. The statistics of training and test tweets for Bengali and Hindi code-mixed datasets are provided in Table TABREF23 . Some examples of HI-EN and BN-EN datasets with sentiment tags are given below."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: Statistics of the training and test dataset with respect to sentiment"
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0038",
+    "doc_id": "doc_013",
+    "original_question": "What NMT techniques did they explore?",
+    "answer": "ConvS2S; Transformer",
+    "aliases": [],
+    "evidence": [
+      "We trained translation models for two established NMT architectures for each language, namely, ConvS2S and Transformer. As the purpose of this work is to provide a baseline benchmark, we have not performed significant hyperparameter optimization, and have left that as future work."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0039",
+    "doc_id": "doc_013",
+    "original_question": "What was their best performing model?",
+    "answer": "Transformer",
+    "aliases": [],
+    "evidence": [
+      "In general, the Transformer model outperformed the ConvS2S model for all of the languages, sometimes achieving 10 BLEU points or more over the ConvS2S models. The results also show that the translations using BPE tokenisation outperformed translations using standard word-based tokenisation. The relative performance of Transformer to ConvS2S models agrees with what has been seen in existing NMT literature BIBREF20 . This is also the case when using BPE tokenisation as compared to standard word-based tokenisation techniques BIBREF21 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0041",
+    "doc_id": "doc_014",
+    "original_question": "Is datasets for sentiment analysis balanced?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "In the sentiment analysis experiments, we found that a tweet may contain multiple sentiments. The groundtruth labels contain 210 positive sentiments, 521 neutral sentiments, and 305 negative sentiments to the candidates. We measured the CCR, across all tweets, to be 31.7% for Rosette Text Analytics, 43.2% for Google Cloud, 44.2% for TensiStrength, and 74.7% for the crowdworkers. This means the difference between the performance of the tools and the crowdworkers is significant – more than 30 percent points."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0042",
+    "doc_id": "doc_014",
+    "original_question": "Which toolkits do they use?",
+    "answer": "BIBREF17; BIBREF18; TensiStrength BIBREF13; TwitterNLP BIBREF6; BIBREF19; CogComp-NLP BIBREF20; Stanford NLP NER BIBREF21",
+    "aliases": [
+      "BIBREF23; BIBREF17; BIBREF18; BIBREF19; BIBREF24; BIBREF25; BIBREF26"
+    ],
+    "evidence": [
+      "Among commercial NLP toolkits (e.g., BIBREF14, BIBREF15, BIBREF16), we selected BIBREF17 and BIBREF18 for our experiments, which, to the best of our knowledge, are the only publicly accessible commercial APIs for the task of entity-level sentiment analysis that is agnostic to the text domain. We also report results of TensiStrength BIBREF13, TwitterNLP BIBREF6, BIBREF19, CogComp-NLP BIBREF20, and Stanford NLP NER BIBREF21."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0044",
+    "doc_id": "doc_015",
+    "original_question": "What architecture does the rest of the multi-task learning setup use?",
+    "answer": "shared features in the shared layer are equally sent to their respective tasks without filtering",
+    "aliases": [
+      "transformer"
+    ],
+    "evidence": [
+      "There is an effective and novel way to improve the performance of fake news detection combined with stance analysis, which is to build multi-task learning models to jointly train both tasks BIBREF13, BIBREF14, BIBREF15. These approaches model information sharing and representation reinforcement between the two tasks, which expands valuable features for their respective tasks. However, prominent drawback to these methods and even typical multi-task learning methods, like the shared-private model, is that the shared features in the shared layer are equally sent to their respective tasks without filtering, which causes that some useless and even adverse features are mixed in different tasks, as shown in Figure FIGREF2(a). By that the network would be confused by these features, interfering effective sharing, and even mislead the predictions."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0045",
+    "doc_id": "doc_015",
+    "original_question": "How is the selected sharing layer trained?",
+    "answer": "The selected sharing layer is trained jointly on the tasks of stance detection and fake news detection",
+    "aliases": [
+      "By jointly training the tasks of stance and fake news detection."
+    ],
+    "evidence": [
+      "We propose a novel sifted multi-task learning method on the ground of shared-private model to jointly train the tasks of stance detection and fake news detection, filter original outputs of shared layer by a selected sharing layer. Our model consists of a 4-level hierarchical structure, as shown in Figure FIGREF6. Next, we will describe each level of our proposed model in detail."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0047",
+    "doc_id": "doc_016",
+    "original_question": "what are the previous state of the art for sentiment categorization?",
+    "answer": "INESC-ID,  lsislif, unitn and  Webis.",
+    "aliases": [
+      "INESC-ID, lsislif, unitn and Webis."
+    ],
+    "evidence": [
+      "As with the last task, we first extract the vector representation of all the tweets in the dataset using Tweet2Vec and use that to train a logistic regression classifier using the vector representations. Even though there are three classes, the SemEval task is a binary task. The performance is measured as the average F1-score of the positive and the negative class. Table 3 shows the performance of our model compared to the top four models in the SemEval 2015 competition (note that only the F1-score is reported by SemEval for this task) and ParagraphVec. Our model outperforms all these models, again without resorting to any feature engineering."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0048",
+    "doc_id": "doc_016",
+    "original_question": "did they experiment with other languages?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [],
+    "evidence_location": "none",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0050",
+    "doc_id": "doc_017",
+    "original_question": "What future possible improvements are listed?",
+    "answer": "rther constrain the model on the data structure in order to prevent inaccurate of even contradictory descriptions",
+    "aliases": [
+      "to further constrain the model on the data structure in order to prevent inaccurate of even contradictory descriptions"
+    ],
+    "evidence": [
+      "In this work we have proposed a hierarchical encoder for structured data, which 1) leverages the structure to form efficient representation of its input; 2) has strong synergy with the hierarchical attention of its associated decoder. This results in an effective and more light-weight model. Experimental evaluation on the RotoWire benchmark shows that our model outperforms competitive baselines in terms of BLEU score and is generally better on qualitative metrics. This way of representing structured databases may lead to automatic inference and enrichment, e.g., by comparing entities. This direction could be driven by very recent operation-guided networks BIBREF39, BIBREF40. In addition, we note that our approach can still lead to erroneous facts or even hallucinations. An interesting perspective might be to further constrain the model on the data structure in order to prevent inaccurate of even contradictory descriptions."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0051",
+    "doc_id": "doc_017",
+    "original_question": "What is quantitative improvement of proposed method (the best variant) w.r.t. baseline (the best variant)?",
+    "answer": "Hierarchical-k",
+    "aliases": [],
+    "evidence": [
+      "To evaluate the impact of our model components, we first compare scenarios Flat, Hierarchical-k, and Hierarchical-kv. As shown in Table TABREF25, we can see the lower results obtained by the Flat scenario compared to the other scenarios (e.g. BLEU $16.7$ vs. $17.5$ for resp. Flat and Hierarchical-k), suggesting the effectiveness of encoding the data-structure using a hierarchy. This is expected, as losing explicit delimitation between entities makes it harder a) for the encoder to encode semantics of the objects contained in the table and b) for the attention mechanism to extract salient entities/records."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [
+      "Table 1: Evaluation on the RotoWire testset using relation generation (RG) count (#) and precision (P%), content selection (CS) precision (P%) and recall (R%), content ordering (CO), and BLEU. -: number of parameters unavailable."
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0053",
+    "doc_id": "doc_018",
+    "original_question": "How many utterances are in the corpus?",
+    "answer": "Total number of utterances available is: 70607 (37344 ENG + 33263 GER)",
+    "aliases": [],
+    "evidence": [
+      "Table reports some statistics extracted from the acquired spoken data. Speech was recorded in classrooms, whose equipment depended on each school. In general, around 20 students took the test together, at the same time and in the same classrooms, so it is quite common that speech of mates or teachers often overlaps with the speech of the student speaking in her/his microphone. Also, the type of microphone depends on the equipment of the school. On average, the audio signal quality is nearly good, while the main problem is caused by a high percentage of extraneous speech. This is due to the fact that organisers decided to use a fixed duration - which depends on the question - for recording spoken utterances, so that all the recordings for a given question have the same length. However, while it is rare that a speaker has not enough time to answer, it is quite common that, especially after the end of the utterance, some other speech (e.g. comments, jokes with mates, indications from the teachers, etc.) is captured. In addition, background noise is often present due to several sources (doors, steps, keyboard typing, background voices, street noises if the windows are open, etc). Finally, it has to be pointed out that many answers are whispered and difficult to understand."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 3: Spoken data collected during different evaluation campaigns. Column “#Q” indicates the total number of different (written) questions presented to the pupils."
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0054",
+    "doc_id": "doc_018",
+    "original_question": "How is the speech recognition system evaluated?",
+    "answer": "Speech recognition system is evaluated using WER metric.",
+    "aliases": [],
+    "evidence": [
+      "Table , extracted from BIBREF0, reports WERs obtained on evaluation data sets with a strongly adapted ASR, demonstrating the difficulty of the related speech recognition task for both languages. Refer to BIBREF10 for comparisons with a different non-native children speech data set and to scientific literature BIBREF11, BIBREF12, BIBREF13, BIBREF14, BIBREF15, BIBREF16, BIBREF17, BIBREF18, BIBREF19 for detailed descriptions of children speech recognition and related issues. Important, although not exhaustive of the topic, references on non-native speech recognition can be found in BIBREF20, BIBREF21, BIBREF22, BIBREF23, BIBREF24, BIBREF25, BIBREF26, BIBREF27, BIBREF28, BIBREF29."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 8: WER results on 2017 spoken test sets."
+    ],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0056",
+    "doc_id": "doc_019",
+    "original_question": "What were the usual logical approaches of the time period?",
+    "answer": "They evaluated the majority of algorithms known at the time algorithms over meticulously prepared datasets, whose main strength was data cleaning, and by 1959 they have built a German-Russian machine translation prototype.; Their approach was mainly logical, and they extended the theoretical ideas of Bar-Hillel BIBREF2 to build three algorithms: French-Russian, English-Russian and Hungarian-Russian.; Their efforts resulted in the formation of the Mathematical Linguistics Seminar at the Faculty of Philology in Moscow in 1956 and in Leningrad in 1957. Their approach was mainly information-theoretic (but they also tried logic-based approaches BIBREF7), which was considered cybernetic at that time. This was the main role model for the Croatian efforts from 1957 onwards.; Here, the algorithms for Indonesian-Russian, Arabic-Russian, Hindu-Russian, Japanese-Russian, Burmese-Russian, Norwegian-Russian, English-Russian, Spanish-Russian and Turkish-Russian were being built. The main approach of Andreev's group was to use an intermediary language, which would capture the meanings BIBREF7.",
+    "aliases": [
+      "to have a logical intermediate language, under the working name “Interlingua”, which was the connector of both natural languages",
+      "The idea was to have a logical intermediate language"
+    ],
+    "evidence": [
+      "In the USSR, there were four major approaches to machine translation in the late 1950s BIBREF7. The first one was the research at the Institute for Precise Mechanics and Computational Technology of the USSR Academy of Sciences. Their approach was mostly experimental and not much different from today's empirical methods. They evaluated the majority of algorithms known at the time algorithms over meticulously prepared datasets, whose main strength was data cleaning, and by 1959 they have built a German-Russian machine translation prototype. The second approach, as noted by Mulić BIBREF7, was championed by the team at the Steklov Mathematical Institute of the USSR Academy of Sciences led by A. A. Reformatsky. Their approach was mainly logical, and they extended the theoretical ideas of Bar-Hillel BIBREF2 to build three algorithms: French-Russian, English-Russian and Hungarian-Russian. The third and perhaps the most successful approach was the one by A. A. Lyapunov, O. S. Kulagina and R. L. Dobrushin. Their efforts resulted in the formation of the Mathematical Linguistics Seminar at the Faculty of Philology in Moscow in 1956 and in Leningrad in 1957. Their approach was mainly information-theoretic (but they also tried logic-based approaches BIBREF7), which was considered cybernetic at that time. This was the main role model for the Croatian efforts from 1957 onwards. The fourth, and perhaps most influential, was the approach at the Experimental Laboratory of the Leningrad University championed by N. D. Andreev BIBREF7. Here, the algorithms for Indonesian-Russian, Arabic-Russian, Hindu-Russian, Japanese-Russian, Burmese-Russian, Norwegian-Russian, English-Russian, Spanish-Russian and Turkish-Russian were being built. The main approach of Andreev's group was to use an intermediary language, which would capture the meanings BIBREF7. It was an approach similar to KL-ONE, which would be introduced in the West much later (in 1985) by Brachman and Schmolze BIBREF8. It is also interesting to note that the Andreev group had a profound influence on the Czechoslovakian machine translation program BIBREF9, which unfortunately suffered a similar fate as the Yugoslav one due to the lack of funding."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0057",
+    "doc_id": "doc_019",
+    "original_question": "What is included in the cybernetic methods mentioned?",
+    "answer": "compile a dictionary of words sorted from the end of the word to the beginning; make a word frequency table; create a good thesaurus",
+    "aliases": [
+      "Separation of the dictionary from the MT algorithm; Separation of the understanding and generation modules of the MT algorithms; All words need to be lemmatized; The word lemma should be the key of the dictionary,; Use context to determine the meaning of polysemous words."
+    ],
+    "evidence": [
+      "Finka and Laszlo envisioned three main data preparation tasks that are needed before prototype development could commence BIBREF10. The first task is to compile a dictionary of words sorted from the end of the word to the beginning. This would enable the development of what is now called stemming and lemmatization modules: a knowledge base with suffixes so they can be trimmed, but also a systematic way to find the base of the word (lemmatization) (p. 121). The second task would be to make a word frequency table. This would enable focusing on a few thousand most frequent words and dropping the rest. This is currently a good industrial practice for building efficient natural language processing systems, and in 1962, it was a computational necessity. The last task was to create a good thesaurus, but such a thesaurus where every data point has a \"meaning\" as the key, and words (synonyms) as values. The prototype would then operate on these meanings when they become substituted for words."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0059",
+    "doc_id": "doc_020",
+    "original_question": "Who are the experts?",
+    "answer": "political pundits of the Washington Post",
+    "aliases": [
+      "the experts in the field"
+    ],
+    "evidence": [
+      "The prediction of outcomes of debates is very interesting in our case. Most of the results seem to match with the views of some experts such as the political pundits of the Washington Post. This implies that certain rules that were used to score the candidates in the debates by said-experts were in fact reflected by reading peoples' sentiments expressed over social media. This opens up a wide variety of learning possibilities from users' sentiments on social media, which is sometimes referred to as the wisdom of crowd."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0060",
+    "doc_id": "doc_020",
+    "original_question": "Who is the crowd in these experiments?",
+    "answer": "peoples' sentiments expressed over social media",
+    "aliases": [],
+    "evidence": [
+      "The prediction of outcomes of debates is very interesting in our case. Most of the results seem to match with the views of some experts such as the political pundits of the Washington Post. This implies that certain rules that were used to score the candidates in the debates by said-experts were in fact reflected by reading peoples' sentiments expressed over social media. This opens up a wide variety of learning possibilities from users' sentiments on social media, which is sometimes referred to as the wisdom of crowd."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 20,
+    "in_fixed_set": true
+  },
+  {
+    "qid": "corpus1_q0062",
+    "doc_id": "doc_021",
+    "original_question": "What are the opportunities presented by the use of Semantic Web technologies in Machine Translation?",
+    "answer": "disambiguation; Named Entities; Non-standard speech; Translating KBs",
+    "aliases": [
+      "disambiguation; NERD; non-standard language; translating KBs",
+      "Disambiguation; Named Entities; Non-standard speech; Translating KBs",
+      "SWT can be applied to support the semantic disambiguation in MT: to  recognize ambiguous words before translation and  as a post-editing technique applied to  the output language. SWT may be used for translating KBs."
+    ],
+    "evidence": [
+      "SW has already shown its capability for semantic disambiguation of polysemous and homonymous words. However, SWT were applied in two ways to support the semantic disambiguation in MT. First, the ambiguous words were recognized in the source text before carrying out the translation, applying a pre-editing technique. Second, SWT were applied to the output translation in the target language as a post-editing technique. Although applying one of these techniques has increased the quality of a translation, both techniques are tedious to implement when they have to translate common words instead of named entities, then be applied several times to achieve a successful translation.",
+      "Named Entities. Most NERD approaches link recognized entities with database entries or websites. This method helps to categorize and summarize text, but also contributes to the disambiguation of words in texts. The primary issue in MT systems is caused by common words from a source language that are used as proper nouns in a target language. For instance, the word “Kiwi\" is a family name in New Zealand which comes from the Māori culture, but it also can be a fruit, a bird, or a computer program. Named Entities are a common and difficult problem in both MT (see Koehn BIBREF0 ) and SW fields. The SW achieved important advances in NERD using structured data and semantic annotations, e.g., by adding an rdf:type statement which identifies whether a certain kiwi is a fruit BIBREF14 . In MT systems, however, this problem is directly related to the ambiguity problem and therefore has to be resolved in that wider context.",
+      "Non-standard speech. The non-standard language problem is a rather important one in the MT field. Many people use the colloquial form to speak and write to each other on social networks. Thus, when MT systems are applied on this context, the input text frequently contains slang, MWE, and unreasonable abbreviations such as “Idr = I don't remember.” and “cya = see you”. Additionally, idioms contribute to this problem, decreasing the translation quality. Idioms often have an entirely different meaning than their separated word meanings. Consequently, most translation outputs of such expressions contain errors. For a good translation, the MT system needs to recognize such slang and try to map it to the target language. Some SMT systems like Google or Bing have recognition patterns over non-standard speech from old translations through the Web using SMT approaches. In rare cases SMT can solve this problem, but considering that new idiomatic expressions appear every day and most of them are isolated sentences, this challenge still remains open. Moreover, each person has their own speaking form.",
+      "Translating KBs. According to our research, it is clear that SWT may be used for translating KBs in order to be applied in MT systems. For instance, some content provided by the German Wikipedia version are not contained in the Portuguese one. Therefore, the semantic structure (i.e., triples) provided by DBpedia versions of these respective Wikipedia versions would be able to help translate from German to Portuguese. For example, the terms contained in triples would be translated to a given target language using a dictionary containing domain words. This dictionary may be acquired in two different ways. First, by performing localisation, as in the work by J. P. McCrae BIBREF17 which translates the terms contained in a monolingual ontology, thus generating a bilingual ontology. Second, by creating embeddings of both DBpedia versions in order to determine the similarity between entities through their vectors. This insight is supported by some recent works, such as Ristoski et al. BIBREF18 , which creates bilingual embeddings using RDF based on Word2vec algorithms. Therefore, we suggest investigating an MT approach mainly based on SWT using NN for translating KBs. Once the KBs are translated, we suggest including them in the language models for improving the translation of entities."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0063",
+    "doc_id": "doc_021",
+    "original_question": "What are the other obstacles to automatic translations which are not mentioned in the abstract?",
+    "answer": "Excessive focus on English and European languages; limitations of SMT approaches for translating across domains; no-standard speech texts from users; morphologically rich languages; parallel data for training differs widely from real user speech",
+    "aliases": [
+      "reordering errors"
+    ],
+    "evidence": [
+      "(1) Excessive focus on English and European languages as one of the involved languages in MT approaches and poor research on low-resource language pairs such as African and/or South American languages. (2) The limitations of SMT approaches for translating across domains. Most MT systems exhibit good performance on law and the legislative domains due to the large amount of data provided by the European Union. In contrast, translations performed on sports and life-hacks commonly fail, because of the lack of training data. (3) How to translate the huge amount of data from social networks that uniquely deal with no-standard speech texts from users (e.g., tweets). (4) The difficult translations among morphologically rich languages. This challenge shares the same problem with the first one, namely that most research work focuses on English as one of the involved languages. Therefore, MT systems which translate content between, for instance, Arabic and Spanish are rare. (5) For the speech translation task, the parallel data for training differs widely from real user speech."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0065",
+    "doc_id": "doc_022",
+    "original_question": "What challenges this work presents that must be solved to build better language-neutral representations?",
+    "answer": "contextual embeddings do not represent similar semantic phenomena similarly and therefore they are not directly usable for zero-shot cross-lingual tasks",
+    "aliases": [],
+    "evidence": [
+      "Using a set of semantically oriented tasks that require explicit semantic cross-lingual representations, we showed that mBERT contextual embeddings do not represent similar semantic phenomena similarly and therefore they are not directly usable for zero-shot cross-lingual tasks."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0066",
+    "doc_id": "doc_022",
+    "original_question": "Are language-specific and language-neutral components disjunctive?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "We thus try to remove the language-specific information from the representations by centering the representations of sentences in each language so that their average lies at the origin of the vector space. We do this by estimating the language centroid as the mean of the mBERT representations for a set of sentences in that language and subtracting the language centroid from the contextual embeddings."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0068",
+    "doc_id": "doc_023",
+    "original_question": "What evaluation metrics do they use?",
+    "answer": "Precision, Recall and INLINEFORM0 score",
+    "aliases": [],
+    "evidence": [
+      "For de-identification tasks, the three metrics we will use to evaluate the performance of our architecture are Precision, Recall and INLINEFORM0 score as defined below. We will compute both the binary INLINEFORM1 score and the three metrics for each PHI type for both data sets. Note that binary INLINEFORM2 score calculates whether or not a token was identified as a PHI as opposed to correctly predicting the right PHI type. For de-identification, we place more importance on identifying if a token was a PHI instance with correctly predicting the right PHI type as a secondary objective. INLINEFORM3 INLINEFORM4"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0069",
+    "doc_id": "doc_023",
+    "original_question": "What is their baseline?",
+    "answer": "Burckhardt et al. BIBREF22; Liu et al. BIBREF18; Dernoncourt et al. BIBREF9; Yang et al. BIBREF10",
+    "aliases": [],
+    "evidence": [
+      "As a benchmark, we will use the results of the systems by Burckhardt et al. BIBREF22 , Liu et al. BIBREF18 , Dernoncourt et al. BIBREF9 and Yang et al. BIBREF10 on the i2b2 dataset and the performance of Burckhardt et al. on the nursing corpus. Note that Burckhardt et al. used the entire data set for their results as it is an unsupervised learning system while we had to split our data set into 60% training data and 40% testing data."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0071",
+    "doc_id": "doc_024",
+    "original_question": "How are sentences selected from the summary graph?",
+    "answer": "finding the important sentences from the story; extracting the key information from those sentences using their AMR graphs",
+    "aliases": [
+      "Two methods: first is to simply pick initial few sentences,  second is to capture the relation between the two most important entities  (select the first sentence which contains both these entities)."
+    ],
+    "evidence": [
+      "After parsing (Step 1) we have the AMR graphs for the story sentences. In this step we extract the AMR graphs of the summary sentences using story sentence AMRs. We divide this task in two parts. First is finding the important sentences from the story and then extracting the key information from those sentences using their AMR graphs."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0072",
+    "doc_id": "doc_024",
+    "original_question": "Which evaluation methods are used?",
+    "answer": "Quantitative evaluation methods using ROUGE, Recall, Precision and F1.",
+    "aliases": [
+      "standard ROGUE metric; Recall, Precision and INLINEFORM0 scores for ROGUE-1; INLINEFORM2 scores for ROGUE-2 and ROGUE-L"
+    ],
+    "evidence": [
+      "For the evaluation of summaries we use the standard ROGUE metric. For comparison with previous AMR based summarization methods, we report the Recall, Precision and INLINEFORM0 scores for ROGUE-1. Since most of the literature on summarization uses INLINEFORM1 scores for ROGUE-2 and ROGUE-L for comparison, we also report INLINEFORM2 scores for ROGUE-2 and ROGUE-L for our method. ROGUE-1 Recall and Precision are measured for uni-gram overlap between the reference and the predicted summary. On the other hand, ROGUE-2 uses bi-gram overlap while ROGUE-L uses the longest common sequence between the target and the predicted summaries for evaluation. In rest of this section, we provide methods to analyze and evaluate our pipeline at each step."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0074",
+    "doc_id": "doc_025",
+    "original_question": "what are their results on the constructed dataset?",
+    "answer": "AutoJudge consistently and significantly outperforms all the baselines; RC models achieve better performance than most text classification models (excluding GRU+Attention); Comparing with conventional RC models, AutoJudge achieves significant improvement",
+    "aliases": [],
+    "evidence": [
+      "(1) AutoJudge consistently and significantly outperforms all the baselines, including RC models and other neural text classification models, which shows the effectiveness and robustness of our model.",
+      "(2) RC models achieve better performance than most text classification models (excluding GRU+Attention), which indicates that reading mechanism is a better way to integrate information from heterogeneous yet complementary inputs. On the contrary, simply adding law articles as a part of the reading materials makes no difference in performance. Note that, GRU+Attention employ similar attention mechanism as RC does and takes additional law articles into consideration, thus achieves comparable performance with RC models.",
+      "(3) Comparing with conventional RC models, AutoJudge achieves significant improvement with the consideration of additional law articles. It reflects the difference between LRC and conventional RC models. We re-formalize LRC in legal area to incorporate law articles via the reading mechanism, which can enhance judgment prediction. Moreover, CNN/GRU+law decrease the performance by simply concatenating original text with law articles, while GRU+Attention/AutoJudge increase the performance by integrating law articles with attention mechanism. It shows the importance and rationality of using attention mechanism to capture the interaction between multiple inputs."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0075",
+    "doc_id": "doc_025",
+    "original_question": "what evaluation metrics are reported?",
+    "answer": "precision, recall, F1 and accuracy",
+    "aliases": [
+      "precision; recall; F1; accuracy"
+    ],
+    "evidence": [
+      "We employ Jieba for Chinese word segmentation and keep the top INLINEFORM0 frequent words. The word embedding size is set to 128 and the other low-frequency words are replaced with the mark <UNK>. The hidden size of GRU is set to 128 for each direction in Bi-GRU. In the pair-wise attentive reader, the hidden state is set to 256 for mGRu. In the CNN layer, filter windows are set to 1, 3, 4, and 5 with each filter containing 200 feature maps. We add a dropout layer BIBREF38 after the CNN layer with a dropout rate of INLINEFORM1 . We use Adam BIBREF32 for training and set learning rate to INLINEFORM2 , INLINEFORM3 to INLINEFORM4 , INLINEFORM5 to INLINEFORM6 , INLINEFORM7 to INLINEFORM8 , batch size to 64. We employ precision, recall, F1 and accuracy for evaluation metrics. We repeat all the experiments for 10 times, and report the average results."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0077",
+    "doc_id": "doc_026",
+    "original_question": "What directions are suggested to improve language models?",
+    "answer": "Improved architecture for ANN, use of linguistical properties of words or sentences as features.",
+    "aliases": [
+      "gate recurrent unit (GRU) RNNLM, dropout strategy for addressing overfitting, character level neural network language model and ect."
+    ],
+    "evidence": [
+      "Several limits of NNLM has been explored, and, in order to achieve language understanding, these limits must be overcome. I have not come up with a complete solution yet but some ideas which will be explored further next. First, the architecture showed in Figure FIGREF19 can be used as a general improvement scheme for ANN, and I will try to figure out the structure of changeless neural network for encoder. What's more, word sequences are commonly taken as signals for LM, and it is easy to take linguistical properties of words or sentences as the features of signals. However, it maybe not a proper way to deal with natural languages. Natural languages are not natural but man-made, and linguistical knowledge are also created by human long after natural language appeared. Liguistical knowledge only covers the \"right\" word sequences in a natural language, but it is common to deal with \"wrong\" ones in real world. In nature, every natural language is a mechanism of linking voices or signs with objects, both concrete and abstract. Therefore, the proper way to deal with natural languages is to find the relations between special voices or signs and objects, and the features of voices or signs can be defined easier than a natural language itself. Every voice or sign can be encoded as a unique code, vector or matrix, according to its features, and the similarities among voices or signs are indeed can be recognized from their codes. It is really difficult to model the relation between voices or signs and objects at once, and this work should be split into several steps. The first step is to covert voice or sign into characters, i.e., speech recognition or image recognition, but it is achieved using the architecture described in Figure FIGREF19 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0078",
+    "doc_id": "doc_026",
+    "original_question": "What languages are used for the experiments?",
+    "answer": "English; French",
+    "aliases": [],
+    "evidence": [
+      "In BIBREF33 , significant improvement on neural machine translation (NMT) for an English to French translation task was achieved by reversing the order of input word sequence, and the possible explanation given for this phenomenon was that smaller \"minimal time lag\" was obtained in this way. In my opinion, another possible explanation is that a word in word sequence may more statistically depend on the following context than previous one. After all, a number of words are determined by its following words instead of previous ones in some natural languages. Take the articles in English as examples, indefinite article \"an\" is used when the first syllable of next word is a vowel while \"a\" is preposed before words starting with consonant. What's more, if a noun is qualified by an attributive clause, definite article \"the\" should be used before the noun. These examples illustrate that words in a word sequence depends on their following words sometimes. To verify this hypothesis further, an experiment is performed here in which the word order of every input sentence is reversed, and the probability of word sequence INLINEFORM0 is evaluated as following: INLINEFORM1"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0080",
+    "doc_id": "doc_027",
+    "original_question": "How are prominent topics idenified in Dabiq and Rumiyah?",
+    "answer": "LDA; non-negative matrix factorization (NMF)",
+    "aliases": [
+      "Using NMF based topic modeling and their coherence prominent topics are identified"
+    ],
+    "evidence": [
+      "Topic modeling methods are the more powerful technique for understanding the contents of a corpus. These methods try to discover abstract topics in a corpus and reveal hidden semantic structures in a collection of documents. The most popular topic modeling methods use probabilistic approaches such as probabilistic latent semantic analysis (PLSA) and latent Dirichlet allocation (LDA). LDA is a generalization of pLSA where documents are considered as a mixture of topics and the distribution of topics is governed by a Dirichlet prior ($\\alpha $). Figure FIGREF12 shows plate notation of general LDA structure where $\\beta $ represents prior of word distribution per topic and $\\theta $ refers to topics distribution for documents BIBREF19. Since LDA is among the most widely utilized algorithms for topic modeling, we applied it to our data. However, the coherence of the topics produced by LDA is poorer than expected.",
+      "To address this lack of coherence, we applied non-negative matrix factorization (NMF). This method decomposes the term-document matrix into two non-negative matrices as shown in Figure FIGREF13. The resulting non-negative matrices are such that their product closely approximate the original data. Mathematically speaking, given an input matrix of document-terms $V$, NMF finds two matrices by solving the following equation BIBREF20:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0081",
+    "doc_id": "doc_027",
+    "original_question": "How are similarities and differences between the texts from violent and non-violent religious groups analyzed?",
+    "answer": "By using topic modeling and unsupervised emotion detection on ISIS materials and articles from Catholic women forum",
+    "aliases": [
+      "A comparison of common words; We aggregated the score for each word and normalized each article by emotions. To better compare the result, we added a baseline of 100 random articles from a Reuters news dataset as a non-religious general resource"
+    ],
+    "evidence": [
+      "What similarities and/or differences do these topics have with non-violent, non-Islamic religious material addressed specifically to women?",
+      "As these questions suggest, to understand what, if anything, makes extremist appeals distinctive, we need a point of comparison in terms of the outreach efforts to women from a mainstream, non-violent religious group. For this purpose, we rely on an online Catholic women's forum. Comparison between Catholic material and the content of ISIS' online magazines allows for novel insight into the distinctiveness of extremist rhetoric when targeted towards the female population. To accomplish this task, we employ topic modeling and an unsupervised emotion detection method."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0083",
+    "doc_id": "doc_028",
+    "original_question": "What is the previous state-of-the-art?",
+    "answer": "F1 score of 39.9 for semantic-based parsing methods. For information extraction methods, 49.4 using relation extraction, 40.8 using distributed representations, and 52.5 using neural networks models",
+    "aliases": [
+      "yih-EtAl:2015:ACL-IJCNLP"
+    ],
+    "evidence": [
+      "The state-of-the-art methods for this task can be roughly categorized into two streams. The first is based on semantic parsing BIBREF3 , BIBREF4 , which typically learns a grammar that can parse natural language to a sophisticated meaning representation language. But such sophistication requires a lot of annotated training examples that contains compositional structures, a practically impossible solution for large KBs such as Freebase. Furthermore, mismatches between grammar predicted structures and KB structure is also a common problem BIBREF4 , BIBREF5 , BIBREF6 .",
+      "On the other hand, instead of building a formal meaning representation, information extraction methods retrieve a set of candidate answers from KB using relation extraction BIBREF7 , BIBREF8 , BIBREF9 , BIBREF10 or distributed representations BIBREF11 , BIBREF12 . Designing large training datasets for these methods is relatively easy BIBREF7 , BIBREF13 , BIBREF14 . These methods are often good at producing an answer irrespective of their correctness. However, handling compositional questions that involve multiple entities and relations, still remains a challenge. Consider the question what mountain is the highest in north america. Relation extraction methods typically answer with all the mountains in North America because of the lack of sophisticated representation for the mathematical function highest. To select the correct answer, one has to retrieve all the heights of the mountains, and sort them in descending order, and then pick the first entry. We propose a method based on textual evidence which can answer such questions without solving the mathematic functions implicitly.",
+      "We now proceed to identify the relation between the answer and the entity in the question. Inspired by the recent success of neural network models in KB question-answering BIBREF16 , BIBREF12 , and the success of syntactic dependencies for relation extraction BIBREF17 , BIBREF18 , we propose a Multi-Channel Convolutional Neural Network (MCCNN) which could exploit both syntactic and sentential information for relation extraction."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: Results on the test set."
+    ],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0084",
+    "doc_id": "doc_028",
+    "original_question": "What baselines is the neural relation extractor compared to?",
+    "answer": "BIBREF7 , BIBREF8 , BIBREF9 , BIBREF10; BIBREF11 , BIBREF12; BIBREF7 , BIBREF13 , BIBREF14; BIBREF16",
+    "aliases": [
+      "Berant et al. (2013), Yao and Van Durme (2014), Xu et al. (2014), Berant and Liang (2014), Bao et al. (2014), Border et al. (2014), Dong et al. (2015), Yao (2015), Bast and Haussmann (2015), Berant and Liang (2015), Reddy et al. (2016), Yih et al. (2015)"
+    ],
+    "evidence": [
+      "Table 1 summarizes the results on the test data along with the results from the literature. We can see that joint EL and RE performs better than the default pipelined approach, and outperforms most semantic parsing based models, except BIBREF24 which searches partial logical forms in strategic order by combining imitation learning and agenda-based parsing. In addition, inference on unstructured data helps the default model. The joint EL and RE combined with inference on unstructured data further improves the default pipelined model by 9.2% (from 44.1% to 53.3%), and achieves a new state-of-the-art result beating the previous reported best result of yih-EtAl:2015:ACL-IJCNLP (with one-tailed t-test significance of $p < 0.05$ ).",
+      "We now proceed to identify the relation between the answer and the entity in the question. Inspired by the recent success of neural network models in KB question-answering BIBREF16 , BIBREF12 , and the success of syntactic dependencies for relation extraction BIBREF17 , BIBREF18 , we propose a Multi-Channel Convolutional Neural Network (MCCNN) which could exploit both syntactic and sentential information for relation extraction."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0086",
+    "doc_id": "doc_029",
+    "original_question": "How did they evaluate the quality of annotations?",
+    "answer": "They manually check the captions and employ extra annotators to further revise the annotations.",
+    "aliases": [
+      "different annotators are instructed to correct any grammatical errors; score each caption in terms of the accuracy of the description and fluency of English, using a scale from 1 to 4; top $N_{\\text{cp}}$ captions are selected"
+    ],
+    "evidence": [
+      "We use AMT and a novel three-step based framework BIBREF0 for crowdsourcing the annotation of $\\mathbb {X}_{\\text{sam}}$, acquiring the set of captions $\\mathbb {C}_{\\text{sam}}^{z}=\\lbrace c_{\\text{sam}}^{z,u}\\rbrace _{u=1}^{N_{\\text{cp}}}$ for each $\\mathbf {x}_{\\text{sam}}^{z}$, where $c_{\\text{sam}}^{z,u}$ is an eight to 20 words long caption for $\\mathbf {x}_{\\text{sam}}^{z}$. In a nutshell, each audio sample $\\mathbf {x}_{\\text{sam}}^{z}$ gets annotated by $N_{\\text{cp}}$ different annotators in the first step of the framework. The annotators have access only to $\\mathbf {x}_{\\text{sam}}^{z}$ and not any other information. In the second step, different annotators are instructed to correct any grammatical errors, typos, and/or rephrase the captions. This process results in $2\\times N_{\\text{cp}}$ captions per $\\mathbf {x}_{\\text{sam}}^{z}$. Finally, three (again different) annotators have access to $\\mathbf {x}_{\\text{sam}}^{z}$ and its $2\\times N_{\\text{cp}}$ captions, and score each caption in terms of the accuracy of the description and fluency of English, using a scale from 1 to 4 (the higher the better). The captions for each $\\mathbf {x}_{\\text{sam}}^{z}$ are sorted (first according to accuracy of description and then according to fluency), and two groups are formed: the top $N_{\\text{cp}}$ and the bottom $N_{\\text{cp}}$ captions. The top $N_{\\text{cp}}$ captions are selected as $\\mathbb {C}_{\\text{sam}}^{z}$. We manually sanitize further $\\mathbb {C}_{\\text{sam}}^{z}$, e.g. by replacing “it's” with “it is” or “its”, making consistent hyphenation and compound words (e.g. “nonstop”, “non-stop”, and “non stop”), removing words or rephrasing captions pertaining to the content of speech (e.g. “French”, “foreign”), and removing/replacing named entities (e.g. “Windex”).",
+      "Finally, we observe that some captions include transcription of speech. To remove it, we employ extra annotators (not from AMT) which had access only at the captions. We instruct the annotators to remove the transcribed speech and rephrase the caption. If the result is less than eight words, we check the bottom $N_{\\text{cp}}$ captions for that audio sample. If they include a caption that has been rated with at least 3 by all the annotators for both accuracy and fluency, and does not contain transcribed speech, we use that caption. Otherwise, we remove completely the audio sample. This process yields the final set of audio samples and captions, $\\mathbb {X}=\\lbrace \\mathbf {x}^{o}\\rbrace _{o=1}^{N}$ and $\\mathbb {C}^{\\prime }=\\lbrace \\mathbb {C}^{\\prime o}\\rbrace _{o=1}^{N}$, respectively, with $\\mathbb {C}^{\\prime o}=\\lbrace c^{\\prime o,u}\\rbrace _{u=1}^{N_{\\text{cp}}}$ and $N=4981$."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0087",
+    "doc_id": "doc_029",
+    "original_question": "What is their baseline method?",
+    "answer": "previously utilized method for audio captioning BIBREF3 which is based on an encoder-decoder scheme with attention",
+    "aliases": [
+      "we use a previously utilized method for audio captioning BIBREF3 which is based on an encoder-decoder scheme with attention"
+    ],
+    "evidence": [
+      "In order to provide an example of how to employ Clotho and some initial (baseline) results, we use a previously utilized method for audio captioning BIBREF3 which is based on an encoder-decoder scheme with attention. The method accepts as an input a length-$T$ sequence of 64 log mel-band energies $\\mathbf {X}\\in \\mathbb {R}^{T\\times 64}$, which is used as an input to a DNN which outputs a probability distribution of words. The generated caption is constructed from the output of the DNN, as in BIBREF3. We optimize the parameters of the method using the development split of Clotho and we evaluate it using the evaluation and the testing splits, separately."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0089",
+    "doc_id": "doc_030",
+    "original_question": "What is improvement in accuracy for short Jokes in relation other types of jokes?",
+    "answer": "It had the highest accuracy comparing to all datasets 0.986% and It had the highest improvement comparing to previous methods on the same dataset by 8%",
+    "aliases": [],
+    "evidence": [
+      "Our experiment with the Short Jokes dataset found the Transformer model's accuracy and F1 score to be 0.986. This was a jump of 8 percent from the most recent work done with CNNs (Table 4).",
+      "In Table 2, we see the results of our experiment with the Reddit dataset. We ran our models on the body of the joke exclusively, the punchline exclusively, and both parts together (labeled full in our table). On the full dataset we found that the Transformer achieved an accuracy of 72.4 percent on the hold out test set, while the CNN was in the high 60's. We also note that the general human classification found 66.3% of the jokes to be humorous.",
+      "The results on the Pun of the Day dataset are shown in Table 3 above. It shows an accuracy of 93 percent, close to 4 percent greater accuracy than the best CNN model proposed. Although the CNN model used a variety of techniques to extract the best features from the dataset, we see that the self-attention layers found even greater success in pulling out the crucial features."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 2: Results of Accuracy on Reddit Jokes dataset",
+      "Table 3: Comparison of Methods on Pun of the Day Dataset. HCF represents Human Centric Features, F for increasing the number of filters, and HN for the use of highway layers in the model. See (Chen and Soo, 2018; Yang et al., 2015) for more details regarding these acronyms.",
+      "Table 4: Results on Short Jokes Identification"
+    ],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0090",
+    "doc_id": "doc_030",
+    "original_question": "What kind of humor they have evaluated?",
+    "answer": "a subset of the population where we can quantitatively measure reactions: the popular Reddit r/Jokes thread; These Reddit posts consist of the body of the joke, the punchline, and the number of reactions or upvotes.",
+    "aliases": [],
+    "evidence": [
+      "The next question then is, what makes a joke humorous? Although humor is a universal construct, there is a wide variety between what each individual may find humorous. We attempt to focus on a subset of the population where we can quantitatively measure reactions: the popular Reddit r/Jokes thread. This forum is highly popular - with tens of thousands of jokes being posted monthly and over 16 million members. Although larger joke datasets exist, the r/Jokes thread is unparalleled in the amount of rated jokes it contains. To the best of our knowledge there is no comparable source of rated jokes in any other language. These Reddit posts consist of the body of the joke, the punchline, and the number of reactions or upvotes. Although this type of humor may only be most enjoyable to a subset of the population, it is an effective way to measure responses to jokes in a large group setting."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 30,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0092",
+    "doc_id": "doc_031",
+    "original_question": "Is model explanation output evaluated, what metric was used?",
+    "answer": "balanced accuracy, i.e., the average of the three accuracies on each class",
+    "aliases": [],
+    "evidence": [
+      "Finally, we note that only about 62% of the originally neutral pairs remain neutral, while 21% become contradiction and 17% entailment pairs. Therefore, we are now facing an imbalance between the neutral, entailment, and contradiction instances in the validation and testing sets of SNLI-VE-2.0. The neutral class becomes underrepresented and the label distributions in the corrected validation and testing sets both become E / N / C: 39% / 20% / 41%. To account for this, we compute the balanced accuracy, i.e., the average of the three accuracies on each class."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0093",
+    "doc_id": "doc_031",
+    "original_question": "How many natural language explanations are human-written?",
+    "answer": "Totally 6980 validation and test image-sentence pairs have been corrected.",
+    "aliases": [],
+    "evidence": [
+      "e-SNLI-VE-2.0 is the combination of SNLI-VE-2.0 with explanations from either e-SNLI or our crowdsourced annotations where applicable. The statistics of e-SNLI-VE-2.0 are shown in Table TABREF40."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 3. Summary of e-SNLI-VE-2.0 (= SNLI-VE-2.0 + explanations). Image-sentence pairs labelled as neutral in the training set have not been corrected."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0095",
+    "doc_id": "doc_032",
+    "original_question": "By how much does their model outperform the baseline?",
+    "answer": "Best model outperforms baseline by 1.98% on MultiWoz dataset and .67% on DailyDialogue dataset",
+    "aliases": [
+      "Best accuracy result of proposed model is 82.73, 79.35 compared to best baseline result of 80.75, 78.68 on MultiWoz and DailyDialogue datasets respectively."
+    ],
+    "evidence": [],
+    "evidence_location": "figure_or_table",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 3: Accuracy Results on Two datasets. Better results between baselines and corresponding ITA models are in BOLD and best results on datasets are in RED. Random result is the accuracy of script that making random decisions."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0096",
+    "doc_id": "doc_032",
+    "original_question": "Which models did they compare with?",
+    "answer": "Bidirectional Gated Recurrent Units (Bi-GRUs) BIBREF23, TextCNNs BIBREF12 and BERT BIBREF14",
+    "aliases": [
+      "Bi-GRUs; TextCNNs; BERT"
+    ],
+    "evidence": [
+      "The hyper-parameter settings adopted in baselines and our model are the best practice settings for each training set. All models are tested with various hyper-parameter settings to get their best performance. Baseline models are Bidirectional Gated Recurrent Units (Bi-GRUs) BIBREF23, TextCNNs BIBREF12 and BERT BIBREF14."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0098",
+    "doc_id": "doc_033",
+    "original_question": "What was previous state of the art model?",
+    "answer": "LSTM-based RNN-T",
+    "aliases": [],
+    "evidence": [
+      "We first compared the performance of Transformer Transducer (T-T) models with full attention on audio to an RNN-T model using a bidirectional LSTM audio encoder. As shown in Table TABREF12, the T-T model significantly outperforms the LSTM-based RNN-T baseline. We also observed that T-T models can achieve competitive recognition accuracy with existing wordpiece-based end-to-end models with similar model size. To compare with systems using shallow fusion BIBREF18, BIBREF25 with separately trained LMs, we also trained a Transformer-based LM with the same architecture as the label encoder used in T-T, using the full 810M word token dataset. This Transformer LM (6 layers; 57M parameters) had a perplexity of $2.49$ on the dev-clean set; the use of dropout, and of larger models, did not improve either perplexity or WER. Shallow fusion was then performed using that LM and both the trained T-T system and the trained bidirectional LSTM-based RNN-T baseline, with scaling factors on the LM output and on the non-blank symbol sequence length tuned on the LibriSpeech dev sets. The results are shown in Table TABREF12 in the “With LM” column. The shallow fusion result for the T-T system is competitive with corresponding results for top-performing existing systems."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0099",
+    "doc_id": "doc_033",
+    "original_question": "Does model uses pretrained Transformer encoders?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "Our Transformer Transducer model architecture has 18 audio and 2 label encoder layers. Every layer is identical for both audio and label encoders. The details of computations in a layer are shown in Figure FIGREF10 and Table TABREF11. All the models for experiments presented in this paper are trained on 8x8 TPU with a per-core batch size of 16 (effective batch size of 2048). The learning rate schedule is ramped up linearly from 0 to $2.5\\mathrm {e}{-4}$ during first 4K steps, it is then held constant till 30K steps and then decays exponentially to $2.5\\mathrm {e}{-6}$ till 200K steps. During training we also added a gaussian noise($\\mu =0,\\sigma =0.01$) to model weights BIBREF24 starting at 10K steps. We train this model to output grapheme units in all our experiments. We found that the Transformer Transducer models trained much faster ($\\approx 1$ day) compared to the an LSTM-based RNN-T model ($\\approx 3.5$ days), with a similar number of parameters."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0101",
+    "doc_id": "doc_034",
+    "original_question": "Where does proposed metric overlap with juman judgement?",
+    "answer": "influence of each word on the score of the correct relation, that impact should and does still correlate with human judgments",
+    "aliases": [],
+    "evidence": [
+      "Looking at the model's performance qualitatively, it is clear that it can detect not only DMs, but also morphological cues (e.g. gerunds as markers of elaboration, as in SECREF43), semantic classes and sentiment, such as positive and negative evaluatory terms in SECREF43, as well as multiple signals within the same EDU, as in SECREF43. In fact, only about 8.3% of the tokens correctly identified by the model in Table TABREF45 below are of the DM type, whereas about 7.2% of all tokens flagged by human annotators were DMs, meaning that the model frequently matches non-DM items to discourse relation signals (see Performance on Signal Types below). It should also be noted that signals can be recognized even when the model misclassifies relations, since ${\\Delta }_s$ does not rely on correct classification: it merely quantifies the contribution of a word in context toward the correct label's score. If we examine the influence of each word on the score of the correct relation, that impact should and does still correlate with human judgments based on what the system may tag as the second or third best class to choose."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0102",
+    "doc_id": "doc_034",
+    "original_question": "Where does proposed metric differ from juman judgement?",
+    "answer": "model points out plausible signals which were passed over by an annotator; it also picks up on a recurring tendency in how-to guides in which the second person pronoun referring to the reader is often the benefactee of some action",
+    "aliases": [],
+    "evidence": [
+      "In other cases, the model points out plausible signals which were passed over by an annotator, and may be considered errors in the gold standard. For example, the model easily notices that question marks indicate the solutionhood relation, even where these were skipped by annotators in favor of marking WH words instead:",
+      ". [RGB]230, 230, 230Which [RGB]230, 230, 230previous [RGB]230, 230, 230Virginia [RGB]230, 230, 230Governor(s) [RGB]230, 230, 230do [RGB]230, 230, 230you [RGB]230, 230, 230most [RGB]230, 230, 230admire [RGB]230, 230, 230and [RGB]230, 230, 230why [RGB]12, 12, 12? $\\xrightarrow[\\text{pred:solutionhood}]{\\text{gold:solutionhood}}$ [RGB]230, 230, 230Thomas [RGB]230, 230, 230Jefferson [RGB]183, 183, 183.",
+      "Unsurprisingly, the model sometimes make sporadic errors in signal detection for which good explanations are hard to find, especially when its predicted relation is incorrect, as in SECREF43. Here the evaluative adjective remarkable is missed in favor of neighboring words such as agreed and a subject pronoun, which are not indicative of the evaluation relation in this context but are part of several cohorts of high scoring words. However, the most interesting and interpretable errors arise when ${\\Delta }_s$ scores are high compared to an entire document, and not just among words in one EDU pair, in which most or even all words may be relatively weak signals. As an example of such a false positive with high confidence, we can consider SECREF43. In this example, the model correctly assigns the highest score to the DM so marking a purpose relation. However, it also picks up on a recurring tendency in how-to guides in which the second person pronoun referring to the reader is often the benefactee of some action, which contributes to the purpose reading and helps to disambiguate so, despite not being considered a signal by annotators."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0104",
+    "doc_id": "doc_035",
+    "original_question": "What is the best reported system?",
+    "answer": "Gaze Sarcasm using Multi Instance Logistic Regression.",
+    "aliases": [
+      "the MILR classifier"
+    ],
+    "evidence": [],
+    "evidence_location": "figure_or_table",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 3: Classification results for different feature combinations. P→ Precision, R→Recall, F→ F˙score, Kappa→ Kappa statistics show agreement with the gold labels. Subscripts 1 and -1 correspond to sarcasm and non-sarcasm classes respectively."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0105",
+    "doc_id": "doc_035",
+    "original_question": "What other evaluation metrics are looked at?",
+    "answer": "F-score; Kappa",
+    "aliases": [],
+    "evidence": [
+      "For all the classifiers, our feature combination outperforms the baselines (considering only unigram features) as well as BIBREF3 , with the MILR classifier getting an F-score improvement of 3.7% and Kappa difference of 0.08. We also achieve an improvement of 2% over the baseline, using SVM classifier, when we employ our feature set. We also observe that the gaze features alone, also capture the differences between sarcasm and non-sarcasm classes with a high-precision but a low recall."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0107",
+    "doc_id": "doc_036",
+    "original_question": "What are the global network features which quantify different aspects of the sharing process?",
+    "answer": "Number of Strongly Connected Components (SCC); Size of the Largest Strongly Connected Component (LSCC); Number of Weakly Connected Components (WCC); Size of the Largest Weakly Connected Component (LWCC); Diameter of the Largest Weakly Connected Component (DWCC); Average Clustering Coefficient (CC); Main K-core Number (KC); Density (d)",
+    "aliases": [],
+    "evidence": [
+      "We used a set of global network indicators which allow us to encode each network layer by a tuple of features. Then we simply concatenated tuples as to represent each multi-layer network with a single feature vector. We used the following global network properties:",
+      "Number of Strongly Connected Components (SCC): a Strongly Connected Component of a directed graph is a maximal (sub)graph where for each pair of vertices $u,v$ there is a path in each direction ($u\\rightarrow v$, $v\\rightarrow u$).",
+      "Size of the Largest Strongly Connected Component (LSCC): the number of nodes in the largest strongly connected component of a given graph.",
+      "Number of Weakly Connected Components (WCC): a Weakly Connected Component of a directed graph is a maximal (sub)graph where for each pair of vertices $(u, v)$ there is a path $u \\leftrightarrow v$ ignoring edge directions.",
+      "Size of the Largest Weakly Connected Component (LWCC): the number of nodes in the largest weakly connected component of a given graph.",
+      "Diameter of the Largest Weakly Connected Component (DWCC): the largest distance (length of the shortest path) between two nodes in the (undirected version of) largest weakly connected component of a graph.",
+      "Average Clustering Coefficient (CC): the average of the local clustering coefficients of all nodes in a graph; the local clustering coefficient of a node quantifies how close its neighbours are to being a complete graph (or a clique). It is computed according to BIBREF28.",
+      "Main K-core Number (KC): a K-core BIBREF13 of a graph is a maximal sub-graph that contains nodes of internal degree $k$ or more; the main K-core number is the highest value of $k$ (in directed graphs the total degree is considered).",
+      "Density (d): the density for directed graphs is $d=\\frac{|E|}{|V||V-1|}$, where $|E|$ is the number of edges and $|N|$ is the number of vertices in the graph; the density equals 0 for a graph without edges and 1 for a complete graph.",
+      "Structural virality of the largest weakly connected component (SV): this measure is defined in BIBREF14 as the average distance between all pairs of nodes in a cascade tree or, equivalently, as the average depth of nodes, averaged over all nodes in turn acting as a root; for $|V| > 1$ vertices, $SV=\\frac{1}{|V||V-1|}\\sum _i\\sum _j d_{ij}$ where $d_{ij}$ denotes the length of the shortest path between nodes $i$ and $j$. This is equivalent to compute the Wiener's index BIBREF29 of the graph and multiply it by a factor $\\frac{1}{|V||V-1|}$. In our case we computed it for the undirected equivalent graph of the largest weakly connected component, setting it to 0 whenever $V=1$."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0108",
+    "doc_id": "doc_036",
+    "original_question": "What are the two large-scale datasets used?",
+    "answer": "US dataset; Italian dataset",
+    "aliases": [],
+    "evidence": [
+      "Methodology ::: US dataset",
+      "We collected tweets associated to a dozen US mainstream news websites, i.e. most trusted sources described in BIBREF18, with the Streaming API, and we referred to Hoaxy API BIBREF16 for what concerns tweets containing links to 100+ US disinformation outlets. We filtered out articles associated to less than 50 tweets. The resulting dataset contains overall $\\sim $1.7 million tweets for mainstream news, collected in a period of three weeks (February 25th, 2019-March 18th, 2019), which are associated to 6,978 news articles, and $\\sim $1.6 million tweets for disinformation, collected in a period of three months (January 1st, 2019-March 18th, 2019) for sake of balance of the two classes, which hold 5,775 distinct articles. Diffusion censoring effects BIBREF14 were correctly taken into account in both collection procedures. We provide in Figure FIGREF4 the distribution of articles by source and political bias for both news domains.",
+      "Methodology ::: Italian dataset",
+      "For what concerns the Italian scenario we first collected tweets with the Streaming API in a 3-week period (April 19th, 2019-May 5th, 2019), filtering those containing URLs pointing to Italian official newspapers websites as described in BIBREF22; these correspond to the list provided by the association for the verification of newspaper circulation in Italy (Accertamenti Diffusione Stampa). We instead referred to the dataset provided by BIBREF23 to obtain a set of tweets, collected continuously since January 2019 using the same Twitter endpoint, which contain URLs to 60+ Italian disinformation websites. In order to get balanced classes (April 5th, 2019-May 5th, 2019), we retained data collected in a longer period w.r.t to mainstream news. In both cases we filtered out articles with less than 50 tweets; overall this dataset contains $\\sim $160k mainstream tweets, corresponding to 227 news articles, and $\\sim $100k disinformation tweets, corresponding to 237 news articles. We provide in Figure FIGREF5 the distribution of articles according to distinct sources for both news domains. As in the US dataset, we took into account censoring effects BIBREF14 by excluding tweets published before (left-censoring) or after two weeks (right-censoring) from the beginning of the collection process."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0110",
+    "doc_id": "doc_037",
+    "original_question": "What is their baseline?",
+    "answer": "Logistic regression model with character-level n-gram features",
+    "aliases": [],
+    "evidence": [
+      "For logistic regression model implementation, we use l2 loss. We adopt the balanced class weight as described in Scikit learn. Logistic regression model with character-level n-gram features is presented as a strong baseline for comparison since it was shown very effective. BIBREF0 , BIBREF9"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0111",
+    "doc_id": "doc_037",
+    "original_question": "What architecture has the neural network?",
+    "answer": "three parallel LSTM BIBREF21 layers",
+    "aliases": [],
+    "evidence": [
+      "Our neural network model mainly consists of three parallel LSTM BIBREF21 layers. It has three different inputs, including the target comment, its news title and its username. Comment and news title are encoded into a sequence of word embeddings. We use pre-trained word embeddings in word2vec. Username is encoded into a sequence of characters. We use one-hot encoding of characters."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0113",
+    "doc_id": "doc_038",
+    "original_question": "How is the ground truth for fake news established?",
+    "answer": "Ground truth is not established in the paper",
+    "aliases": [],
+    "evidence": [
+      "The 1327 `viral' tweets were manually annotated as containing fake news or not. The annotation was carried out by a single person in order to obtain a consistent annotation throughout the dataset. Out of those 1327 tweets, we identified 136 as potentially containing fake news (according to the categories previously described), and the rest were classified as `non containing fake news'. Note that the categorization is far from being perfect given the ambiguity of fake news themselves and human judgement involved in the process of categorization. Because of this, we do not claim that this dataset can be considered a ground truth."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0114",
+    "doc_id": "doc_038",
+    "original_question": "What were their distribution results?",
+    "answer": "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different",
+    "aliases": [],
+    "evidence": [
+      "The following results detail characteristics of these tweets along the previously mentioned dimensions. Table TABREF23 reports the actual differences (together with their associated p-values) of the distributions of viral tweets containing fake news and viral tweets not containing them for every variable considered."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [
+      "Table 1: For each one of the selected features, the table shows the difference between the set of tweets containing fake news and those non containing them, and the associated p-value (applying a KolmogorovSmirnov test). The null hypothesis is that both distributions are equal (two sided). Results are ordered by decreasing p-value."
+    ],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0116",
+    "doc_id": "doc_039",
+    "original_question": "How is Relation network used to infer causality at segment level?",
+    "answer": "we integrate object-pairs with global representation and make a pair-wise inference to detect the relationship among the segments",
+    "aliases": [],
+    "evidence": [
+      "In general, the model transforms the segments into object-pairs by the TC-CNN and passes sentence through bi-GRU to obtain the global representation. Then we integrate object-pairs with global representation and make a pair-wise inference to detect the relationship among the segments. Ablation studies show that the proposed SCRN at the segment level has the capacity for relational reasoning and promotes the result significantly."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0117",
+    "doc_id": "doc_039",
+    "original_question": "What performance did proposed method achieve, how much better is than previous state-of-the-art?",
+    "answer": "increases F1-score by 10.2% and 3% compared with the existing best systems $LS \\cup KLD \\cup CONN$ and $KLD \\cup LS \\cup LS_{inter}$",
+    "aliases": [],
+    "evidence": [
+      "Although MCDN doesn't obtain the highest precision, it increases F1-score by 10.2% and 3% compared with the existing best systems $LS \\cup KLD \\cup CONN$ and $KLD \\cup LS \\cup LS_{inter}$. Furthermore, $KLD$ feature based SVM yields the highest precision on the Training set, though poor recall and F1-score, because it focuses on the substitutability of connectives while the parallel examples usually have the same connective that would be estimated as false negatives. It is remarkable that MCDN is more robust on the original Training set and Bootstrapped set while the feature-based linear SVM and neural network-based approaches presented a considerable difference and got gain even more than 20 on F1-score."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0119",
+    "doc_id": "doc_040",
+    "original_question": "What are the network's baseline features?",
+    "answer": "The features extracted from CNN.",
+    "aliases": [],
+    "evidence": [
+      "CNN can also be employed on the sarcasm datasets in order to identify sarcastic and non-sarcastic tweets. We term the features extracted from this network baseline features, the method as baseline method and the CNN architecture used in this baseline method as baseline CNN. Since the fully-connected layer has 100 neurons, we have 100 baseline features in our experiment. This method is termed baseline method as it directly aims to classify a sentence as sarcastic vs non-sarcastic. The baseline CNN extracts the inherent semantics from the sarcastic corpus by employing deep domain understanding. The process of using baseline features with other features extracted from the pre-trained model is described in Section SECREF24 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0120",
+    "doc_id": "doc_040",
+    "original_question": "What are the state of the art models?",
+    "answer": "BIBREF9; BIBREF8",
+    "aliases": [
+      "BIBREF9 , BIBREF8"
+    ],
+    "evidence": [
+      "To test the generalization capability of the proposed approach, we perform training on Dataset 1 and test on Dataset 3. The F1-score drops down dramatically to 33.05%. In order to understand this finding, we visualize each dataset using PCA (Figure FIGREF17 ). It depicts that, although Dataset 1 is mostly linearly separable, Dataset 3 is not. A linear kernel that performs well on Dataset 1 fails to provide good performance on Dataset 3. If we use RBF kernel, it overfits the data and produces worse results than what we get using linear kernel. Similar trends are seen in the performance of other two state-of-the-art approaches BIBREF9 , BIBREF8 . Thus, we decide to perform training on Dataset 3 and test on the Dataset 1. As expected better performance is obtained with F1-score 76.78%. However, the other two state-of-the-art approaches fail to perform well in this setting. While the method by BIBREF9 obtains F1-score of 47.32%, the approach by BIBREF8 achieves 53.02% F1-score when trained on Dataset 3 and tested on Dataset 1. Below, we discuss about this generalizability issue of the models developed or referred in this paper."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 40,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0122",
+    "doc_id": "doc_041",
+    "original_question": "What examples of the difficulties presented by the context-dependent nature of online aggression do they authors give?",
+    "answer": "detecting abusive language extremely laborious; it is difficult to build a large and reliable dataset",
+    "aliases": [],
+    "evidence": [
+      "The major reason of the failure in abusive language detection comes from its subjectivity and context-dependent characteristics BIBREF9 . For instance, a message can be regarded as harmless on its own, but when taking previous threads into account it may be seen as abusive, and vice versa. This aspect makes detecting abusive language extremely laborious even for human annotators; therefore it is difficult to build a large and reliable dataset BIBREF10 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0123",
+    "doc_id": "doc_041",
+    "original_question": "What learning models are used on the dataset?",
+    "answer": "Naïve Bayes (NB); Logistic Regression (LR); Support Vector Machine (SVM); Random Forests (RF); Gradient Boosted Trees (GBT); Convolutional Neural Networks (CNN); Recurrent Neural Networks (RNN)",
+    "aliases": [
+      "Naïve Bayes (NB); Logistic Regression (LR); Support Vector Machine (SVM); Random Forests (RF); Gradient Boosted Trees (GBT); CNN; RNN"
+    ],
+    "evidence": [
+      "We implement five feature engineering based machine learning classifiers that are most often used for abusive language detection. In data preprocessing, text sequences are converted into Bag Of Words (BOW) representations, and normalized with Term Frequency-Inverse Document Frequency (TF-IDF) values. We experiment with word-level features using n-grams ranging from 1 to 3, and character-level features from 3 to 8-grams. Each classifier is implemented with the following specifications:",
+      "Naïve Bayes (NB): Multinomial NB with additive smoothing constant 1",
+      "Logistic Regression (LR): Linear LR with L2 regularization constant 1 and limited-memory BFGS optimization",
+      "Support Vector Machine (SVM): Linear SVM with L2 regularization constant 1 and logistic loss function",
+      "Random Forests (RF): Averaging probabilistic predictions of 10 randomized decision trees",
+      "Gradient Boosted Trees (GBT): Tree boosting with learning rate 1 and logistic loss function",
+      "Along with traditional machine learning approaches, we investigate neural network based models to evaluate their efficacy within a larger dataset. In particular, we explore Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), and their variant models. A pre-trained GloVe BIBREF17 representation is used for word-level features."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0125",
+    "doc_id": "doc_042",
+    "original_question": "What contextual features are used?",
+    "answer": "The words that can indicate the characteristics of the neighbor words as contextual keywords and generate it from the automatically extracted contextual keywords.",
+    "aliases": [],
+    "evidence": [
+      "IOCs in cybersecurity articles are often described in a predictable way: being connected to a set of contextual keywords BIBREF16 , BIBREF1 . For example, a human user can infer that the word “ntdll.exe” is the name of a malicious file on the basis of the words “download” and “compromised” from the text shown in Fig. FIGREF1 . By analyzing the whole corpus, it is interesting that malicious file names tends to co-occur with words such as \"download\", \"malware\", \"malicious\", etc. In this work, we consider words that can indicate the characteristics of the neighbor words as contextual keywords and develop an approach to generate features from the automatically extracted contextual keywords."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0126",
+    "doc_id": "doc_042",
+    "original_question": "What is used a baseline?",
+    "answer": "As the baseline, we simply judge the input token as IOCs on the basis of the spelling features described in BIBREF12",
+    "aliases": [],
+    "evidence": [
+      "As shown in TABLE TABREF24 , we report the micro average of precision, recall and F1-score for all 11 types of labels for a baseline as well as the proposed model. As the baseline, we simply judge the input token as IOCs on the basis of the spelling features described in BIBREF12 . As presented in TABLE TABREF24 , the score obtained by the proposed model is clearly higher than the baseline. Here, as described in Section SECREF14 , the sizes of window and lower bounds of frequency for selecting contextual keywords are tuned as 4 and 7 throughout the evaluation of English dataset, and tuned as 3 and 4 throughout the evaluation of Chinese dataset. The number of extracted contextual keywords from the English dataset is 1,328, and from the Chinese dataset is 331."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0128",
+    "doc_id": "doc_043",
+    "original_question": "What methods are used to correct the brevity problem?",
+    "answer": "tuned word reward",
+    "aliases": [
+      "Length normalization; Google’s NMT correction; constant word reward",
+      "Length normalization; Google's NMT; constant word reward"
+    ],
+    "evidence": [
+      "The results of tuning the word reward, INLINEFORM0 , as described in Section SECREF6 , is shown in the second section of Tables TABREF10 , TABREF11 , and TABREF12 . In contrast to our baseline systems, our tuned word reward always fixes the brevity problem (length ratios are approximately 1.0), and generally fixes the beam problem. An optimized word reward score always leads to improvements in METEOR scores over any of the best baselines. Across all language pairs, reward and norm have close METEOR scores, though the reward method wins out slightly. BLEU scores for reward and norm also increase over the baseline in most cases, despite BLEU's inherent bias towards shorter sentences. Most notably, whereas the baseline Russian–English system lost more than 20 BLEU points when the beam was increased to 1000, our tuned reward score resulted in a BLEU gain over any baseline beam size. Whereas in our baseline systems, the length ratio decreases with larger beam sizes, our tuned word reward results in length ratios of nearly 1.0 across all language pairs, mitigating many of the issues of the brevity problem."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0129",
+    "doc_id": "doc_043",
+    "original_question": "How is a per-word reward tuned with the perceptron algorithm?",
+    "answer": "Optimal per-word reward is found using SGD, which in this case is the same as the perceptron algorithm",
+    "aliases": [
+      "hen the stochastic gradient descent update is just the familiar perceptron rule: INLINEFORM1"
+    ],
+    "evidence": [
+      "Alternatively, we can adopt a two-tiered model, familiar from phrase-based translation BIBREF4 , first training INLINEFORM0 and then training INLINEFORM1 while keeping the parameters of INLINEFORM2 fixed, possibly on a smaller dataset. A variety of methods, like minimum error rate training BIBREF14 , BIBREF5 , are possible, but keeping with the globally-normalized negative log-likelihood, we obtain, for the constant word reward, the gradient: INLINEFORM3",
+      "where INLINEFORM0 is the 1-best translation. Then the stochastic gradient descent update is just the familiar perceptron rule: INLINEFORM1",
+      "although below, we update on a batch of sentences rather than a single sentence. Since there is only one parameter to train, we can train it on a relatively small dataset."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0131",
+    "doc_id": "doc_044",
+    "original_question": "Are results reported only on English data?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "We used the IRA dataset that was released by Twitter after identifying the Russian trolls. The original dataset contains $3,841$ accounts, but we use a lower number of accounts and tweets after filtering them. We focus on accounts that use English as main language. In fact, our goal is to detect Russian accounts that mimic a regular US user. Then, we remove from these accounts non-English tweets, and maintain only tweets that were tweeted originally by them. Our final IRA accounts list contains 2,023 accounts.",
+      "Recent years have seen a large increase in the amount of disinformation and fake news spread on social media. False information was used to spread fear and anger among people, which in turn, provoked crimes in some countries. The US in the recent years experienced many similar cases during the presidential elections, such as the one commonly known as “Pizzagate\" . Later on, Twitter declared that they had detected a suspicious campaign originated in Russia by an organization named Internet Research Agency (IRA), and targeted the US to affect the results of the 2016 presidential elections. The desired goals behind these accounts are to spread fake and hateful news to further polarize the public opinion. Such attempts are not limited to Twitter, since Facebook announced in mid-2019 that they detected a similar attempt originating from UAE, Egypt and Saudi Arabia and targeting other countries such as Qatar, Palestine, Lebanon and Jordan. This attempt used Facebook pages, groups, and user accounts with fake identities to spread fake news supporting their ideological agendas. The automatic detection of such attempts is very challenging, since the true identity of these suspicious accounts is hidden by imitating the profiles of real persons from the targeted audience; in addition, sometimes they publish their suspicious idea in a vague way through their tweets' messages.",
+      "In this work, we identify online trolls in Twitter, namely IRA trolls, from a textual perspective. We study the effect of a set of text-based features and we propose a machine learning model to detect them. We aim to answer three research questions: RQ1. Does the thematic information improve the detection performance?, RQ2. Can we detect IRA trolls from only a textual perspective? and RQ3. How IRA campaign utilized the emotions to affect the public opinions?"
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0132",
+    "doc_id": "doc_044",
+    "original_question": "What type of model were the features used in?",
+    "answer": "character-based Bidirectional Gated Recurrent neural network",
+    "aliases": [
+      "Random Selection; Majority Class; bag-of-words; Tweet2vec BIBREF32",
+      "Logistic Regression classifier"
+    ],
+    "evidence": [
+      "In order to evaluate our feature set, we use Random Selection, Majority Class, and bag-of-words baselines. In the bag-of-words baseline, we aggregate all the tweets of a user into one document. A previous work BIBREF30 showed that IRA trolls were playing a hashtag game which is a popular word game played on Twitter, where users add a hashtag to their tweets and then answer an implied question BIBREF31. IRA trolls used this game in a similar way but focusing more on offending or attacking others; an example from IRA tweets: \"#OffendEveryoneIn4Words undocumented immigrants are ILLEGALS\". Thus, we use as a baseline Tweet2vec BIBREF32 which is a a character-based Bidirectional Gated Recurrent neural network reads tweets and predicts their hashtags. We aim to assess if the tweets hashtags can help identifying the IRA tweets. The model reads the tweets in a form of character one-hot encodings and uses them for training with their hashtags as labels. To train the model, we use our collected dataset which consists of $\\sim $3.7M tweets. To represent the tweets in this baseline, we use the decoded embedding produced by the model and we feed them to the Logistic Regression classifier."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0134",
+    "doc_id": "doc_045",
+    "original_question": "How do the backoff strategies work?",
+    "answer": "In pass-through, the recognizer passes on the possibly misspelled word, backoff to neutral word backs off to a word with similar distribution across classes and backoff to background model backs off to a more generic word recognition model trained with larger and less specialized corpus.",
+    "aliases": [
+      "Pass-through passes the possibly misspelled word as is, backoff to neutral word backs off to a word with similar distribution across classes and backoff to background model backs off to a more generic word recognition model trained with larger and less specialized corpus.",
+      "Backoff to \"a\" when an UNK-predicted word is encountered, backoff to a more generic word recognition model when the model predicts UNK"
+    ],
+    "evidence": [
+      "While BIBREF7 demonstrate strong word recognition performance, a drawback of their evaluation setup is that they only attack and evaluate on the subset of words that are a part of their training vocabulary. In such a setting, the word recognition performance is unreasonably dependent on the chosen vocabulary size. In principle, one can design models to predict (correctly) only a few chosen words, and ignore the remaining majority and still reach 100% accuracy. For the adversarial setting, rare and unseen words in the wild are particularly critical, as they provide opportunities for the attackers. A reliable word-recognizer should handle these cases gracefully. Below, we explore different ways to back off when the ScRNN predicts UNK (a frequent outcome for rare and unseen words):",
+      "Pass-through: word-recognizer passes on the (possibly misspelled) word as is.",
+      "Backoff to neutral word: Alternatively, noting that passing $\\colorbox {gray!20}{\\texttt {UNK}}$ -predicted words through unchanged exposes the downstream model to potentially corrupted text, we consider backing off to a neutral word like `a', which has a similar distribution across classes.",
+      "Backoff to background model: We also consider falling back upon a more generic word recognition model trained upon a larger, less-specialized corpus whenever the foreground word recognition model predicts UNK. Figure 1 depicts this scenario pictorially."
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0135",
+    "doc_id": "doc_045",
+    "original_question": "What does the \"sensitivity\" quantity denote?",
+    "answer": "the number of distinct word recognition outputs that an attacker can induce",
+    "aliases": [
+      "The expected number of unique outputs a word recognition system assigns to a set of adversarial perturbations",
+      "the number of distinct word recognition outputs that an attacker can induce, not just the number of words on which the model is “fooled”"
+    ],
+    "evidence": [
+      "In NLP, we often get such invariance for free, e.g., for a word-level model, most of the perturbations produced by our character-level adversary lead to an UNK at its input. If the model is robust to the presence of these UNK tokens, there is little room for an adversary to manipulate it. Character-level models, on the other hand, despite their superior performance in many tasks, do not enjoy such invariance. This characteristic invariance could be exploited by an attacker. Thus, to limit the number of different inputs to the classifier, we wish to reduce the number of distinct word recognition outputs that an attacker can induce, not just the number of words on which the model is “fooled”. We denote this property of a model as its sensitivity."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0137",
+    "doc_id": "doc_046",
+    "original_question": "Do they remove seasonality from the time series?",
+    "answer": "No",
+    "aliases": [],
+    "evidence": [
+      "Data Pre-Processing",
+      "Stock prices data collected is not complete understandably because of weekends and public holidays when the stock market does not function. The missing data is approximated using a simple technique by Goel BIBREF17 . Stock data usually follows a concave function. So, if the stock value on a day is x and the next value present is y with some missing in between. The first missing value is approximated to be (y+x)/2 and the same method is followed to fill all the gaps."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0138",
+    "doc_id": "doc_046",
+    "original_question": "What dataset is used to train the model?",
+    "answer": "2,50,000 tweets; Stock opening and closing prices of Microsoft from August 31st, 2015 to August 25th, 2016",
+    "aliases": [
+      "Collected tweets and opening and closing stock prices of Microsoft."
+    ],
+    "evidence": [
+      "A total of 2,50,000 tweets over a period of August 31st, 2015 to August 25th,2016 on Microsoft are extracted from twitter API BIBREF15 . Twitter4J is a java application which helps us to extract tweets from twitter. The tweets were collected using Twitter API and filtered using keywords like $ MSFT, # Microsoft, #Windows etc. Not only the opinion of public about the company's stock but also the opinions about products and services offered by the company would have a significant impact and are worth studying. Based on this principle, the keywords used for filtering are devised with extensive care and tweets are extracted in such a way that they represent the exact emotions of public about Microsoft over a period of time. The news on twitter about Microsoft and tweets regarding the product releases were also included. Stock opening and closing prices of Microsoft from August 31st, 2015 to August 25th, 2016 are obtained from Yahoo! Finance BIBREF16 ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0140",
+    "doc_id": "doc_047",
+    "original_question": "How much training data from the non-English language is used by the system?",
+    "answer": "No data. Pretrained model is used.",
+    "aliases": [],
+    "evidence": [
+      "Do multilingual models always need to be trained from scratch? Can we transfer linguistic knowledge learned by English pre-trained models to other languages? In this work, we develop a technique to rapidly transfer an existing pre-trained model from English to other languages in an energy efficient way BIBREF8. As the first step, we focus on building a bilingual language model (LM) of English and a target language. Starting from a pre-trained English LM, we learn the target language specific parameters (i.e., word embeddings), while keeping the encoder layers of the pre-trained English LM fixed. We then fine-tune both English and target model to obtain the bilingual LM. We apply our approach to autoencoding language models with masked language model objective and show the advantage of the proposed approach in zero-shot transfer. Our main contributions in this work are:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "abstractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0141",
+    "doc_id": "doc_047",
+    "original_question": "Is the system tested on low-resource languages?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "We evaluate our approach for six target languages: French (fr), Russian (ru), Arabic (ar), Chinese (zh), Hindi (hi), and Vietnamese (vi). These languages belong to four different language families. French, Russian, and Hindi are Indo-European languages, similar to English. Arabic, Chinese, and Vietnamese belong to Afro-Asiatic, Sino-Tibetan, and Austro-Asiatic family respectively. The choice of the six languages also reflects different training conditions depending on the amount of monolingual data. French and Russian, and Arabic can be regarded as high resource languages whereas Hindi has far less data and can be considered as low resource."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0143",
+    "doc_id": "doc_048",
+    "original_question": "According to the authors, why does the CNN model exhibit a higher level of explainability?",
+    "answer": "CNN model which additionally learns intermediate hidden layer representations and convolutional filters. Moreover the CNN model can take advantage of the semantic similarity encoded in the distributed word2vec representations",
+    "aliases": [],
+    "evidence": [
+      "Note that the BoW/SVM model being a linear predictor relying directly on word frequency statistics, it lacks expressive power in comparison to the CNN model which additionally learns intermediate hidden layer representations and convolutional filters. Moreover the CNN model can take advantage of the semantic similarity encoded in the distributed word2vec representations, while for the BoW/SVM model all words are “equidistant” in the bag-of-words semantic space. As our experiments will show, these limitations lead the BoW/SVM model to sometimes identify spurious words as relevant for the classification task. In analogy to the semantic extraction proposed in section \"Word Relevance and Vector-Based Document Representation\" for the CNN model, we can build vectors $d$ representing documents by leveraging the word relevances obtained with the BoW/SVM model. To this end, we introduce a binary vector $\\tilde{x} \\in \\mathbb {R}^{V} $ whose entries are equal to one when the corresponding word from the vocabulary is present in the document and zero otherwise (i.e. $\\tilde{x}$ is a binary bag-of-words representation of the document). Thereafter, we build the document summary vector $d$ component-wise, so that $d$ is just a vector of word relevances:"
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0144",
+    "doc_id": "doc_048",
+    "original_question": "Are the document vectors that the authors introduce evaluated in any way other than the new way the authors propose?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "In this section we describe how to evaluate and compare the outcomes of algorithms which assign relevance scores to words (such as LRP or SA) through intrinsic validation. Furthermore, we propose a measure of model explanatory power based on an extrinsic validation procedure. The latter will be used to analyze and compare the relevance decompositions or explanations obtained with the neural network and the BoW/SVM classifier. Both types of evaluations will be carried out in section \"Results\" ."
+    ],
+    "evidence_location": "text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0146",
+    "doc_id": "doc_049",
+    "original_question": "What are the supported natural commands?",
+    "answer": "Set/Change Destination; Set/Change Route; Go Faster; Go Slower; Stop; Park; Pull Over; Drop Off; Open Door; Other",
+    "aliases": [],
+    "evidence": [
+      "Our AV in-cabin data-set includes 30 hours of multimodal data collected from 30 passengers (15 female, 15 male) in 20 rides/sessions. 10 types of passenger intents are identified and annotated as: Set/Change Destination, Set/Change Route (including turn-by-turn instructions), Go Faster, Go Slower, Stop, Park, Pull Over, Drop Off, Open Door, and Other (turn music/radio on/off, open/close window/trunk, change AC/temp, show map, etc.). Relevant slots are identified and annotated as: Location, Position/Direction, Object, Time-Guidance, Person, Gesture/Gaze (this, that, over there, etc.), and None. In addition to utterance-level intent types and their slots, word-level intent keywords are annotated as Intent as well. We obtained 1260 unique utterances having commands to AMIE from our in-cabin data-set. We expanded this data-set via Amazon Mechanical Turk and ended up with 3347 utterances having intents. The annotations for intents and slots are obtained on the transcribed utterances by majority voting of 3 annotators."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0147",
+    "doc_id": "doc_049",
+    "original_question": "Did they compare against other systems?",
+    "answer": "Yes",
+    "aliases": [],
+    "evidence": [
+      "The slot extraction and intent keywords extraction results are given in Table TABREF1 and Table TABREF2 , respectively. Table TABREF3 summarizes the results of various approaches we investigated for utterance-level intent understanding. Table TABREF4 shows the intent-wise detection results for our AMIE scenarios with the best performing utterance-level intent recognizer."
+    ],
+    "evidence_location": "figure_or_table+text",
+    "answer_type": "yes_no",
+    "figure_table_evidence": [
+      "Table 3: Utterance-level Intent Recognition Results (10-fold CV)"
+    ],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0149",
+    "doc_id": "doc_050",
+    "original_question": "How did they analyze which topics, dialects and gender are most associated with tweets?",
+    "answer": "ascertain the distribution of: types of offensive language, genres where it is used, the dialects used, and the gender of users using such language",
+    "aliases": [],
+    "evidence": [
+      "Given the annotated tweets, we wanted to ascertain the distribution of: types of offensive language, genres where it is used, the dialects used, and the gender of users using such language.",
+      "Figure FIGREF13 shows the distribution of topics associated with offensive tweets. As the figure shows, sports and politics are most dominant for offensive language including vulgar and hate speech. As for dialect, we looked at MSA and four major dialects, namely Egyptian (EGY), Leventine (LEV), Maghrebi (MGR), and Gulf (GLF). Figure FIGREF14 shows that 71% of vulgar tweets were written in EGY followed by GLF, which accounted for 13% of vulgar tweets. MSA was not used in any of the vulgar tweets. As for offensive tweets in general, EGY and GLF were used in 36% and 35% of the offensive tweets respectively. Unlike the case of vulgar language where MSA was non-existent, 15% of the offensive tweets were in fact written in MSA. For hate speech, GLF and EGY were again dominant and MSA consistuted 21% of the tweets. This is consistent with findings for other languages such as English and Italian where vulgar language was more frequently associated with colloquial language BIBREF24, BIBREF25. Regarding the gender, Figure FIGREF15 shows that the vast majority of offensive tweets, including vulgar and hate speech, were authored by males. Female Twitter users accounted for 14% of offensive tweets in general and 6% and 9% of vulgar and hate speech respectively. Figure FIGREF16 shows a detailed categorization of hate speech types, where the top three include insulting groups based on their political ideology, origin, and sport affiliation. Religious hate speech appeared in only 15% of all hate speech tweets."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  },
+  {
+    "qid": "corpus1_q0150",
+    "doc_id": "doc_050",
+    "original_question": "How many tweets are in the dataset?",
+    "answer": "10,000 Arabic tweet dataset",
+    "aliases": [
+      "10,000"
+    ],
+    "evidence": [
+      "Disclaimer: Due to the nature of the paper, some examples contain highly offensive language and hate speech. They don't reflect the views of the authors in any way, and the point of the paper is to help fight such speech. Much recent interest has focused on the detection of offensive language and hate speech in online social media. Such language is often associated with undesirable online behaviors such as trolling, cyberbullying, online extremism, political polarization, and propaganda. Thus, offensive language detection is instrumental for a variety of application such as: quantifying polarization BIBREF0, BIBREF1, trolls and propaganda account detection BIBREF2, detecting the likelihood of hate crimes BIBREF3; and predicting conflict BIBREF4. In this paper, we describe our methodology for building a large dataset of Arabic offensive tweets. Given that roughly 1-2% of all Arabic tweets are offensive BIBREF5, targeted annotation is essential for efficiently building a large dataset. Since our methodology does not use a seed list of offensive words, it is not biased by topic, target, or dialect. Using our methodology, we tagged 10,000 Arabic tweet dataset for offensiveness, where offensive tweets account for roughly 19% of the tweets. Further, we labeled tweets as vulgar or hate speech. To date, this is the largest available dataset, which we plan to make publicly available along with annotation guidelines. We use this dataset to characterize Arabic offensive language to ascertain the topics, dialects, and users' gender that are most associated with the use of offensive language. Though we suspect that there are common features that span different languages and cultures, some characteristics of Arabic offensive language is language and culture specific. Thus, we conduct a thorough analysis of how Arabic users use offensive language. Next, we use the dataset to train strong Arabic offensive language classifiers using state-of-the-art representations and classification techniques. Specifically, we experiment with static and contextualized embeddings for representation along with a variety of classifiers such as a deep neural network classifier and Support Vector Machine (SVM)."
+    ],
+    "evidence_location": "text",
+    "answer_type": "extractive",
+    "figure_table_evidence": [],
+    "added_at_scale": 50,
+    "in_fixed_set": false
+  }
+]
