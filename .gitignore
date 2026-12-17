@@ -5,3 +5,7 @@ __pycache__/
 .cache/
 *.log
 .env
+
+# Recreated by scripts/chunk.py and scripts/embed.py
+chunks/
+vectors/

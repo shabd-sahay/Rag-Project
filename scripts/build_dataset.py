@@ -1,222 +1,302 @@
-"""Build the 5-corpus RAG evaluation dataset under dataset/.
+"""Step 1: build the dataset (5 corpora, 100 documents each) from public datasets.
 
-Each corpus: 100 documents in a fixed random order. At scale N the index holds
-documents 1..N. Every document has 3 QA pairs: 1 goes to train/ (for tuning
-prompts, chunk size, top-k) and 2 go to the test set reported per scale.
+Run:    python scripts/build_dataset.py     (deletes and rebuilds dataset/corpus*)
+Writes: dataset/
 
-Every question is prefixed with its document's name (no model involved), so the
-build is fully deterministic.
+The documents of a corpus have a fixed order. At scale 60, only documents 1 to 60 are used.
+Each document has 3 questions: 1 for practice (train) and 2 for the test.
+The random seed is fixed, so every run gives exactly the same dataset.
 """
 import json
 import random
 import re
 import shutil
-from collections import defaultdict
 from pathlib import Path
 
 from datasets import concatenate_datasets, load_dataset
 
-SEED = 42
-N_DOCS = 100
-QA_PER_DOC = 3
-SCALES = list(range(20, 101, 10))
-FIXED_SET_SCALE = 20
-MIXED_PER_SOURCE = 25
+RANDOM_SEED = 42
+DOCUMENTS_PER_CORPUS = 100
+QUESTIONS_PER_DOCUMENT = 3
+SCALES = [20, 30, 40, 50, 60, 70, 80, 90, 100]
+MIXED_DOCUMENTS_PER_SOURCE = 25
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "dataset"
+project_folder = Path(__file__).resolve().parent.parent
+dataset_folder = project_folder / "dataset"
 
 
-def qa(question, answer, aliases=(), evidence=(), answer_type="", evidence_location="text"):
+def save_json(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def make_question(question, answer, other_answers=(), evidence=(), answer_type="", evidence_location="text"):
+    """Put a question and its answer in the same format, whichever dataset it came from."""
     answer = str(answer).strip()
-    aliases = [a for a in dict.fromkeys(str(x).strip() for x in aliases) if a and a != answer]
+
+    aliases = []   # other accepted answers, without repeats
+    for other in other_answers:
+        other = str(other).strip()
+        if other and other != answer and other not in aliases:
+            aliases.append(other)
+
     return {
         "question": question.strip(),
         "answer": answer,
         "aliases": aliases,
-        "evidence": [e for e in evidence if e and e.strip()],
+        "evidence": [text for text in evidence if text and text.strip()],
         "evidence_location": evidence_location,
         "answer_type": answer_type,
     }
 
 
-def doc(source, source_id, title, text, qas):
-    return {"source": source, "source_id": source_id, "title": title.strip(), "text": text.strip(), "qas": qas}
+def make_document(source, source_id, title, text, questions):
+    return {
+        "source": source,
+        "source_id": source_id,
+        "title": title.strip(),
+        "text": text.strip(),
+        "questions": questions,
+    }
 
 
-# ---------------------------------------------------------------- QASPER
-def qasper_answer(ann):
-    if ann["unanswerable"]:
+# ---------- Corpus 1: research papers (QASPER) ----------
+
+def read_paper_answer(annotation):
+    """Return (answer, answer type), or None if the question has no answer in the paper."""
+    if annotation["unanswerable"]:
         return None
-    spans = [s.strip() for s in ann["extractive_spans"] if s.strip()]
+    spans = [span.strip() for span in annotation["extractive_spans"] if span.strip()]
     if spans:
         return "; ".join(spans), "extractive"
-    if ann["free_form_answer"].strip():
-        return ann["free_form_answer"].strip(), "abstractive"
-    if ann["yes_no"] is not None:
-        return ("Yes" if ann["yes_no"] else "No"), "yes_no"
+    if annotation["free_form_answer"].strip():
+        return annotation["free_form_answer"].strip(), "abstractive"
+    if annotation["yes_no"] is not None:
+        return ("Yes" if annotation["yes_no"] else "No"), "yes_no"
     return None
 
 
-def load_research():
-    splits = [load_dataset("allenai/qasper", split=s, revision="refs/convert/parquet")
-              for s in ("train", "validation", "test")]
-    docs = []
-    for ex in concatenate_datasets(splits):
-        qas = []
-        for question, answers in zip(ex["qas"]["question"], ex["qas"]["answers"]):
-            parsed = [(qasper_answer(a), a) for a in answers["answer"]]
-            parsed = [(p, a) for p, a in parsed if p]
-            if not parsed:
+def load_research_papers():
+    parts = [load_dataset("allenai/qasper", split=split, revision="refs/convert/parquet")
+             for split in ("train", "validation", "test")]
+    documents = []
+
+    for paper in concatenate_datasets(parts):
+        questions = []
+        for question, annotations in zip(paper["qas"]["question"], paper["qas"]["answers"]):
+            # Several people answered each question. Keep the ones who found an answer.
+            usable = []
+            for annotation in annotations["answer"]:
+                parsed = read_paper_answer(annotation)
+                if parsed:
+                    usable.append((parsed, annotation))
+            if not usable:
                 continue
-            (answer, kind), first = parsed[0]
-            # "FLOAT SELECTED: Table 3: ..." means the answer is inside a table/figure image,
-            # which is not part of the document text (only its caption is).
-            text_ev = [e for e in first["evidence"] if not e.startswith("FLOAT SELECTED")]
-            float_ev = [e.removeprefix("FLOAT SELECTED:").strip() for e in first["evidence"]
-                        if e.startswith("FLOAT SELECTED")]
-            location = "+".join(n for n, has in (("figure_or_table", float_ev), ("text", text_ev)) if has)
-            item = qa(question, answer, [p[0] for p, _ in parsed[1:]], text_ev, kind, location or "none")
-            item["figure_table_evidence"] = float_ev
-            qas.append(item)
-        if len(qas) < QA_PER_DOC:
+
+            (answer, answer_type), first_annotation = usable[0]
+            other_answers = [parsed[0] for parsed, _ in usable[1:]]
+
+            # "FLOAT SELECTED" means the answer is inside a table or figure image.
+            # Our documents only have the caption of it, so keep that evidence separate.
+            text_evidence = []
+            figure_evidence = []
+            for evidence in first_annotation["evidence"]:
+                if evidence.startswith("FLOAT SELECTED"):
+                    figure_evidence.append(evidence.removeprefix("FLOAT SELECTED:").strip())
+                else:
+                    text_evidence.append(evidence)
+
+            if figure_evidence and text_evidence:
+                location = "figure_or_table+text"
+            elif figure_evidence:
+                location = "figure_or_table"
+            elif text_evidence:
+                location = "text"
+            else:
+                location = "none"
+
+            item = make_question(question, answer, other_answers, text_evidence, answer_type, location)
+            item["figure_table_evidence"] = figure_evidence
+            questions.append(item)
+
+        if len(questions) < QUESTIONS_PER_DOCUMENT:
             continue
-        parts = [f"# {ex['title']}", "## Abstract", ex["abstract"]]
-        for name, paras in zip(ex["full_text"]["section_name"], ex["full_text"]["paragraphs"]):
-            parts.append(f"## {name or 'Section'}")
-            parts.extend(p for p in paras if p.strip())
-        captions = ex["figures_and_tables"].get("caption", [])
+
+        text_parts = [f"# {paper['title']}", "## Abstract", paper["abstract"]]
+        for section, paragraphs in zip(paper["full_text"]["section_name"], paper["full_text"]["paragraphs"]):
+            text_parts.append(f"## {section or 'Section'}")
+            text_parts.extend(paragraph for paragraph in paragraphs if paragraph.strip())
+        captions = paper["figures_and_tables"].get("caption", [])
         if captions:
-            parts.append("## Figure and table captions")
-            parts.extend(captions)
-        docs.append(doc("qasper", ex["id"], ex["title"], "\n\n".join(parts), qas))
-    return docs
+            text_parts.append("## Figure and table captions")
+            text_parts.extend(captions)
+
+        documents.append(make_document("qasper", paper["id"], paper["title"], "\n\n".join(text_parts), questions))
+    return documents
 
 
-# ----------------------------------------------------------- NarrativeQA
-def load_literature():
-    splits = [load_dataset("deepmind/narrativeqa", split=s) for s in ("test", "validation")]
-    cols = ["document.id", "document.kind", "document.summary.title", "document.summary.text",
-            "question.text", "answers"]
-    # Row access drops dotted column names on this datasets version, so read columns directly.
-    data = concatenate_datasets(splits).flatten().select_columns(cols).data.to_pydict()
-    by_doc = {}
-    for doc_id, kind, title, summary, question, answers in zip(*(data[c] for c in cols)):
-        if kind != "gutenberg":
+# ---------- Corpus 2: book summaries (NarrativeQA) ----------
+
+def load_book_summaries():
+    parts = [load_dataset("deepmind/narrativeqa", split=split) for split in ("test", "validation")]
+    columns = ["document.id", "document.kind", "document.summary.title", "document.summary.text",
+               "question.text", "answers"]
+    # Reading row by row loses the columns with dots in their names, so read whole columns.
+    data = concatenate_datasets(parts).flatten().select_columns(columns).data.to_pydict()
+
+    books = {}
+    for book_id, kind, title, summary, question, answers in zip(*(data[column] for column in columns)):
+        if kind != "gutenberg":   # the rest are movie scripts
             continue
-        d = by_doc.setdefault(doc_id, {"title": title, "summary": summary, "qas": []})
-        answers = [a["text"] for a in answers]
-        d["qas"].append(qa(question, answers[0], answers[1:], answer_type="abstractive",
-                           evidence_location="document"))
-    return [doc("narrativeqa", doc_id, d["title"], f"# {d['title']}\n\n{d['summary']}", d["qas"])
-            for doc_id, d in by_doc.items() if len(d["qas"]) >= QA_PER_DOC]
+        if book_id not in books:
+            books[book_id] = {"title": title, "summary": summary, "questions": []}
+        answer_texts = [answer["text"] for answer in answers]
+        books[book_id]["questions"].append(make_question(
+            question, answer_texts[0], answer_texts[1:],
+            answer_type="abstractive", evidence_location="document"))
+
+    documents = []
+    for book_id, book in books.items():
+        if len(book["questions"]) >= QUESTIONS_PER_DOCUMENT:
+            text = f"# {book['title']}\n\n{book['summary']}"
+            documents.append(make_document("narrativeqa", book_id, book["title"], text, book["questions"]))
+    return documents
 
 
-# ----------------------------------------------------------------- SQuAD
-def load_wikipedia():
-    splits = [load_dataset("rajpurkar/squad", split=s) for s in ("train", "validation")]
-    by_title = defaultdict(lambda: {"paragraphs": [], "qas": []})
-    for ex in concatenate_datasets(splits):
-        d = by_title[ex["title"]]
-        if ex["context"] not in d["paragraphs"]:
-            d["paragraphs"].append(ex["context"])
-        texts = ex["answers"]["text"]
-        d["qas"].append(qa(ex["question"], texts[0], texts[1:], [ex["context"]], "extractive"))
-    docs = []
-    for title, d in by_title.items():
+# ---------- Corpus 3: Wikipedia articles (SQuAD) ----------
+
+def load_wikipedia_articles():
+    parts = [load_dataset("rajpurkar/squad", split=split) for split in ("train", "validation")]
+
+    # SQuAD has one row per question. Collect the rows of the same article together.
+    articles = {}
+    for row in concatenate_datasets(parts):
+        article = articles.setdefault(row["title"], {"paragraphs": [], "questions": []})
+        if row["context"] not in article["paragraphs"]:
+            article["paragraphs"].append(row["context"])
+        answer_texts = row["answers"]["text"]
+        article["questions"].append(make_question(
+            row["question"], answer_texts[0], answer_texts[1:], [row["context"]], "extractive"))
+
+    documents = []
+    for title, article in articles.items():
         name = title.replace("_", " ")
-        text = f"# {name}\n\n" + "\n\n".join(d["paragraphs"])
-        docs.append(doc("squad", title, name, text, d["qas"]))
-    return docs
+        text = f"# {name}\n\n" + "\n\n".join(article["paragraphs"])
+        documents.append(make_document("squad", title, name, text, article["questions"]))
+    return documents
 
 
-# ----------------------------------------------------------------- FinQA
-def table_row_line(row):
-    return "| " + " | ".join(c.replace("\n", " ") for c in row) + " |"
+# ---------- Corpus 4: company annual reports (FinQA) ----------
+
+def row_to_text(row):
+    return "| " + " | ".join(cell.replace("\n", " ") for cell in row) + " |"
 
 
-def table_markdown(rows):
-    lines = [table_row_line(row) for row in rows]
+def table_to_text(table):
+    lines = [row_to_text(row) for row in table]
     if lines:
-        lines.insert(1, "|" + " --- |" * len(rows[0]))
+        lines.insert(1, "|" + " --- |" * len(table[0]))
     return "\n".join(lines)
 
 
-def norm(s):
-    return re.sub(r"\s+", " ", s).strip().lower()
+def simplify(text):
+    """Lowercase and single spaces, so small differences don't stop a match."""
+    return re.sub(r"\s+", " ", text).strip().lower()
 
 
-def finqa_evidence(evidence, page_text, table):
-    """Map each gold_evidence piece to text that appears verbatim in the document.
+def find_matching_row(sentence, rows, label_pattern):
+    """Find the table row a sentence talks about: its label must match, then most cells in common wins."""
+    best_row = None
+    best_score = 0
+    for row in rows:
+        label = simplify(row[0]) if row else ""
+        if not label or label_pattern.format(label) not in sentence:
+            continue
+        score = 1
+        for cell in row[1:]:
+            if simplify(cell) and simplify(cell) in sentence:
+                score += 1
+        if score > best_score:
+            best_row = row
+            best_score = score
+    return best_row
 
-    FinQA writes a table row as "[corner cell] the <row label> of <column header> is <value> ; ..."
-    and gives no row index. Column headers also appear in that sentence, so the header row is only
-    a fallback; data rows must match "the <row label> of", and cell values break ties between rows
-    with the same label. The row is stored as its markdown line, exactly as written into the document.
+
+def find_financial_evidence(evidence_list, page_text, table):
+    """Make the evidence match the exact text in our document.
+
+    FinQA describes a table row as a sentence ("the other main line of 2014 is 6943 ;").
+    That sentence is not in the document, so replace it with the real table row.
     """
-    def best_row(e, rows, pattern):
-        best, best_score = None, 0
-        for row in rows:
-            label = norm(row[0]) if row else ""
-            if not label or (pattern.format(label) not in e):
-                continue
-            score = 1 + sum(1 for c in row[1:] if norm(c) and norm(c) in e)
-            if score > best_score:
-                best, best_score = row, score
-        return best
-
-    out, where = [], set()
-    for ev in evidence:
-        if ev.strip() and ev.strip() in page_text:
-            out.append(ev.strip())
-            where.add("text")
+    found = []
+    locations = set()
+    for evidence in evidence_list:
+        evidence = evidence.strip()
+        if evidence and evidence in page_text:
+            found.append(evidence)
+            locations.add("text")
             continue
-        e = norm(ev)
-        best = best_row(e, table[1:], "the {} of") or best_row(e, table[:1], "{}")
-        if best is not None:
-            out.append(table_row_line(best))
-            where.add("table")
+
+        sentence = simplify(evidence)
+        # Try the data rows first. The header row is only a backup, because
+        # column names appear in every sentence.
+        row = find_matching_row(sentence, table[1:], "the {} of")
+        if row is None:
+            row = find_matching_row(sentence, table[:1], "{}")
+
+        if row is not None:
+            found.append(row_to_text(row))
+            locations.add("table")
         else:
-            out.append(ev.strip())
-            where.add("unmatched")
-    return list(dict.fromkeys(out)), "+".join(sorted(where)) or "none"
+            found.append(evidence)
+            locations.add("unmatched")
+
+    without_repeats = list(dict.fromkeys(found))
+    return without_repeats, "+".join(sorted(locations)) or "none"
 
 
-def load_financial():
-    # FinQA ids look like "ADI/2009/page_49.pdf-1": ticker / fiscal year / page - question number.
-    # All pages of one ticker-year form one document (an annual report).
-    splits = [load_dataset("dreamerdeo/finqa", split=s, revision="refs/convert/parquet")
-              for s in ("train", "validation", "test")]
-    reports = defaultdict(lambda: {"pages": {}, "qas": []})
-    for ex in concatenate_datasets(splits):
-        ticker, year, _ = ex["id"].split("/", 2)
-        page = ex["id"].rsplit("-", 1)[0]
-        r = reports[(ticker, year)]
-        page_text = "\n\n".join([" ".join(ex["pre_text"]), table_markdown(ex["table"]),
-                                 " ".join(ex["post_text"])])
-        if page not in r["pages"]:
-            r["pages"][page] = page_text
-        answer = str(ex["answer"]).strip()
-        kind = "numeric" if re.fullmatch(r"[-$\d.,% ()]+", answer) else "text"
-        evidence, location = finqa_evidence(ex["gold_evidence"], page_text, ex["table"])
-        r["qas"].append(qa(ex["question"], answer, evidence=evidence, answer_type=kind,
-                           evidence_location=location))
-    docs = []
-    for (ticker, year), r in reports.items():
-        answered = [q for q in r["qas"] if q["answer"]]
-        if len(answered) < QA_PER_DOC:
+def load_financial_reports():
+    parts = [load_dataset("dreamerdeo/finqa", split=split, revision="refs/convert/parquet")
+             for split in ("train", "validation", "test")]
+
+    # An id looks like "ADI/2009/page_49.pdf-1": company / year / page - question number.
+    # All pages of one company and year together make one document.
+    reports = {}
+    for row in concatenate_datasets(parts):
+        company, year, _ = row["id"].split("/", 2)
+        page = row["id"].rsplit("-", 1)[0]
+        report = reports.setdefault((company, year), {"pages": {}, "questions": []})
+
+        page_text = "\n\n".join([
+            " ".join(row["pre_text"]),
+            table_to_text(row["table"]),
+            " ".join(row["post_text"]),
+        ])
+        if page not in report["pages"]:
+            report["pages"][page] = page_text
+
+        answer = str(row["answer"]).strip()
+        is_number = re.fullmatch(r"[-$\d.,% ()]+", answer)
+        evidence, location = find_financial_evidence(row["gold_evidence"], page_text, row["table"])
+        report["questions"].append(make_question(
+            row["question"], answer, evidence=evidence,
+            answer_type="numeric" if is_number else "text", evidence_location=location))
+
+    documents = []
+    for (company, year), report in reports.items():
+        questions = [question for question in report["questions"] if question["answer"]]
+        if len(questions) < QUESTIONS_PER_DOCUMENT:
             continue
-        title = f"{ticker} {year} annual report"
-        text = "\n\n".join([f"# {title}"] + list(r["pages"].values()))
-        docs.append(doc("finqa", f"{ticker}/{year}", title, text, answered))
-    return docs
+        title = f"{company} {year} annual report"
+        text = "\n\n".join([f"# {title}"] + list(report["pages"].values()))
+        documents.append(make_document("finqa", f"{company}/{year}", title, text, questions))
+    return documents
 
 
-# ------------------------------------------------------ naming questions
-# The source questions were written by annotators looking at one known document, so many never say
-# which ("What datasets are used?"). Every question gets its document's name, uniformly across
-# corpora; the original wording is kept in the answer key as `original_question`.
-NAME_PHRASE = {
+# ---------- Writing a corpus to disk ----------
+
+# Many questions never say which document they are about ("What datasets are used?"),
+# so the document's name is added to every question. The answers files keep the original wording.
+DOCUMENT_NAME = {
     "qasper": 'the paper "{}"',
     "narrativeqa": 'the book "{}"',
     "squad": 'the Wikipedia article "{}"',
@@ -224,90 +304,114 @@ NAME_PHRASE = {
 }
 
 
-def with_document_name(question, d):
-    return f"About {NAME_PHRASE[d['source']].format(d['title'])}: {question}"
+def write_corpus(corpus_name, documents):
+    """Write one corpus folder and return a short summary of it."""
+    corpus_folder = dataset_folder / corpus_name
+    for subfolder in ("documents", "questions", "answers", "train"):
+        (corpus_folder / subfolder).mkdir(parents=True)
 
+    document_list = []
+    train_questions, train_answers = [], []
+    test_questions, test_answers = [], []
+    question_number = 0
 
-# -------------------------------------------------------------- writing
-def write_corpus(name, docs, rng):
-    root = OUT / name
-    for sub in ("documents", "questions", "answers", "train"):
-        (root / sub).mkdir(parents=True)
+    for position, document in enumerate(documents, start=1):
+        doc_id = f"doc_{position:03d}"
+        # The smallest scale that includes this document
+        first_scale = min(scale for scale in SCALES if position <= scale)
 
-    manifest, test_items, train_q, train_a = [], [], [], []
-    qn = 0
-    for i, d in enumerate(docs, start=1):
-        doc_id = f"doc_{i:03d}"
-        added_at = next(s for s in SCALES if i <= s)
-        (root / "documents" / f"{doc_id}.txt").write_text(d["text"] + "\n", encoding="utf-8")
-        manifest.append({"doc_id": doc_id, "title": d["title"], "source": d["source"],
-                         "source_id": d["source_id"], "position": i, "added_at_scale": added_at,
-                         "words": len(d["text"].split())})
-        picked = rng.sample(d["qas"], QA_PER_DOC)
-        for j, item in enumerate(picked):
-            qn += 1
-            qid = f"{name.split('_')[0]}_q{qn:04d}"
-            original = item["question"]
-            q = {"qid": qid, "doc_id": doc_id, "question": with_document_name(original, d)}
-            a = {"qid": qid, "doc_id": doc_id, "original_question": original,
-                 **{k: v for k, v in item.items() if k != "question"}}
-            if j == 0:
-                train_q.append(q)
-                train_a.append(a)
+        (corpus_folder / "documents" / f"{doc_id}.txt").write_text(document["text"] + "\n", encoding="utf-8")
+        document_list.append({
+            "doc_id": doc_id,
+            "title": document["title"],
+            "source": document["source"],
+            "source_id": document["source_id"],
+            "position": position,
+            "added_at_scale": first_scale,
+            "words": len(document["text"].split()),
+        })
+
+        name = DOCUMENT_NAME[document["source"]].format(document["title"])
+        picked = random.sample(document["questions"], QUESTIONS_PER_DOCUMENT)
+
+        for number, item in enumerate(picked):
+            question_number += 1
+            qid = f"{corpus_name.split('_')[0]}_q{question_number:04d}"
+            original_question = item["question"]
+            answer_fields = {key: value for key, value in item.items() if key != "question"}
+
+            question = {"qid": qid, "doc_id": doc_id, "question": f"About {name}: {original_question}"}
+            answer = {"qid": qid, "doc_id": doc_id, "original_question": original_question, **answer_fields}
+
+            if number == 0:   # first question is for practice, the other two are for the test
+                train_questions.append(question)
+                train_answers.append(answer)
             else:
-                test_items.append((i, added_at, q, a))
+                scale_info = {"added_at_scale": first_scale, "in_fixed_set": first_scale == SCALES[0]}
+                test_questions.append({**question, **scale_info})
+                test_answers.append({**answer, **scale_info})
 
-    dump = lambda path, obj: path.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    dump(root / "documents.json", manifest)
-    dump(root / "train" / "questions.json", train_q)
-    dump(root / "train" / "answers.json", train_a)
+    save_json(corpus_folder / "documents.json", document_list)
+    save_json(corpus_folder / "train" / "questions.json", train_questions)
+    save_json(corpus_folder / "train" / "answers.json", train_answers)
+
+    questions_at_scale = {}
     for scale in SCALES:
-        qs, ans = [], []
-        for pos, added_at, q, a in test_items:
-            if pos > scale:
-                continue
-            flags = {"added_at_scale": added_at, "in_fixed_set": added_at == FIXED_SET_SCALE}
-            qs.append({**q, **flags})
-            ans.append({**a, **flags})
-        dump(root / "questions" / f"scale_{scale:03d}.json", qs)
-        dump(root / "answers" / f"scale_{scale:03d}.json", ans)
+        questions = [question for question in test_questions if question["added_at_scale"] <= scale]
+        answers = [answer for answer in test_answers if answer["added_at_scale"] <= scale]
+        save_json(corpus_folder / "questions" / f"scale_{scale:03d}.json", questions)
+        save_json(corpus_folder / "answers" / f"scale_{scale:03d}.json", answers)
+        questions_at_scale[scale] = len(questions)
 
-    return {"documents": len(docs), "train_questions": len(train_q),
-            "test_questions_at_scale": {s: sum(1 for p, *_ in test_items if p <= s) for s in SCALES},
-            "sources": {s: sum(1 for d in docs if d["source"] == s) for s in sorted({d["source"] for d in docs})},
-            "avg_words_per_doc": round(sum(len(d["text"].split()) for d in docs) / len(docs))}
-
-
-def main():
-    rng = random.Random(SEED)
-    if OUT.exists():
-        for child in OUT.iterdir():
-            if child.is_dir() and child.name.startswith("corpus"):
-                shutil.rmtree(child)
-    OUT.mkdir(exist_ok=True)
-
-    loaders = [("corpus1_research", load_research), ("corpus2_literature", load_literature),
-               ("corpus3_wikipedia", load_wikipedia), ("corpus4_financial", load_financial)]
-    pools, summary = {}, {}
-    for name, loader in loaders:
-        print(f"Loading {name}...")
-        pool = loader()
-        rng.shuffle(pool)
-        if len(pool) < N_DOCS + MIXED_PER_SOURCE:
-            raise SystemExit(f"{name}: only {len(pool)} usable documents")
-        pools[name] = pool
-        summary[name] = write_corpus(name, pool[:N_DOCS], rng)
-        print(f"  {summary[name]}")
-
-    mixed = [d for pool in pools.values() for d in pool[N_DOCS:N_DOCS + MIXED_PER_SOURCE]]
-    rng.shuffle(mixed)
-    summary["corpus5_mixed"] = write_corpus("corpus5_mixed", mixed, rng)
-    print(f"  corpus5_mixed: {summary['corpus5_mixed']}")
-
-    (OUT / "dataset_summary.json").write_text(json.dumps(
-        {"seed": SEED, "scales": SCALES, "qa_per_doc": {"train": 1, "test": QA_PER_DOC - 1},
-         "corpora": summary}, indent=2) + "\n", encoding="utf-8")
+    sources = [document["source"] for document in documents]
+    total_words = sum(document["words"] for document in document_list)
+    return {
+        "documents": len(documents),
+        "train_questions": len(train_questions),
+        "test_questions_at_scale": questions_at_scale,
+        "sources": {source: sources.count(source) for source in sorted(set(sources))},
+        "avg_words_per_doc": round(total_words / len(documents)),
+    }
 
 
-if __name__ == "__main__":
-    main()
+# ---------- Build everything ----------
+
+random.seed(RANDOM_SEED)
+
+dataset_folder.mkdir(exist_ok=True)
+for old_corpus in dataset_folder.glob("corpus*"):
+    shutil.rmtree(old_corpus)
+
+loaders = {
+    "corpus1_research": load_research_papers,
+    "corpus2_literature": load_book_summaries,
+    "corpus3_wikipedia": load_wikipedia_articles,
+    "corpus4_financial": load_financial_reports,
+}
+corpus_summaries = {}
+mixed_documents = []
+
+for corpus_name, load_documents in loaders.items():
+    print(f"Loading {corpus_name}...")
+    documents = load_documents()
+    random.shuffle(documents)
+
+    documents_needed = DOCUMENTS_PER_CORPUS + MIXED_DOCUMENTS_PER_SOURCE
+    if len(documents) < documents_needed:
+        raise SystemExit(f"{corpus_name}: only {len(documents)} usable documents")
+
+    corpus_summaries[corpus_name] = write_corpus(corpus_name, documents[:DOCUMENTS_PER_CORPUS])
+    # The next 25 go to the mixed corpus, so no document is in both
+    mixed_documents.extend(documents[DOCUMENTS_PER_CORPUS:documents_needed])
+
+random.shuffle(mixed_documents)
+corpus_summaries["corpus5_mixed"] = write_corpus("corpus5_mixed", mixed_documents)
+
+summary = {
+    "seed": RANDOM_SEED,
+    "scales": SCALES,
+    "qa_per_doc": {"train": 1, "test": QUESTIONS_PER_DOCUMENT - 1},
+    "corpora": corpus_summaries,
+}
+save_json(dataset_folder / "dataset_summary.json", summary)
+print("Done")
