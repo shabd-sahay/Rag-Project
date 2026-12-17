@@ -1,0 +1,162 @@
+[
+  {
+    "qid": "corpus3_m01",
+    "doc_ids": [
+      "doc_001",
+      "doc_002"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Order of the British Empire\": Who can individuals derive precedence from? Part 2: About the Wikipedia article \"Greeks\": How much evidence of the link between the languages is currently available ?"
+  },
+  {
+    "qid": "corpus3_m02",
+    "doc_ids": [
+      "doc_002",
+      "doc_003"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Greeks\": How many people that are of Greek ascendancy live elsewhere than Greece ? Part 2: About the Wikipedia article \"North Carolina\": What did the KKK target with violence and terrorism at the polls?"
+  },
+  {
+    "qid": "corpus3_m03",
+    "doc_ids": [
+      "doc_003",
+      "doc_004"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"North Carolina\": What was the first museum in the country to be formed by legislature? Part 2: About the Wikipedia article \"Zinc\": At what temperature to zinc become brittle?"
+  },
+  {
+    "qid": "corpus3_m04",
+    "doc_ids": [
+      "doc_004",
+      "doc_005"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Zinc\": What is the boiling point of zinc? Part 2: About the Wikipedia article \"Muammar Gaddafi\": Along with Lamin Khalifah Fhimah, who was suspected of the attack on Pan Am Flight 103?"
+  },
+  {
+    "qid": "corpus3_m05",
+    "doc_ids": [
+      "doc_005",
+      "doc_006"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Muammar Gaddafi\": At what prison did extrajudicial executions occur according to HRW? Part 2: About the Wikipedia article \"Gregorian calendar\": If you need a date of four days less, what do you subtract from the Julian calendar?"
+  },
+  {
+    "qid": "corpus3_m06",
+    "doc_ids": [
+      "doc_006",
+      "doc_007"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Gregorian calendar\": When did England finally change the tax year to 6 April? Part 2: About the Wikipedia article \"Old English\": In what century did the Latin alphabet replace the runic system in Old English writing?"
+  },
+  {
+    "qid": "corpus3_m07",
+    "doc_ids": [
+      "doc_007",
+      "doc_008"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Old English\": From what language did Old English borrow some words? Part 2: About the Wikipedia article \"Tibet\": When was Kham incorporated into neighboring Chinese provinces?"
+  },
+  {
+    "qid": "corpus3_m08",
+    "doc_ids": [
+      "doc_008",
+      "doc_009"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Tibet\": How many shrines exist in the Potala Palace? Part 2: About the Wikipedia article \"Digestion\": What is one molecule of fat?"
+  },
+  {
+    "qid": "corpus3_m09",
+    "doc_ids": [
+      "doc_009",
+      "doc_010"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Digestion\": Where does protein digestion occur? Part 2: About the Wikipedia article \"Aspirated consonant\": Voiced aspirated consonants are what type?"
+  },
+  {
+    "qid": "corpus3_m10",
+    "doc_ids": [
+      "doc_010",
+      "doc_011"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Aspirated consonant\": What language has two-way distinctions between aspirated and voiced? Part 2: About the Wikipedia article \"United Nations Population Fund\": What is the topic of the fifth goal?"
+  },
+  {
+    "qid": "corpus3_m11",
+    "doc_ids": [
+      "doc_011",
+      "doc_012"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"United Nations Population Fund\": How much funding was blocked? Part 2: About the Wikipedia article \"Architecture\": What was most significant in architecture according to Ruskin?"
+  },
+  {
+    "qid": "corpus3_m12",
+    "doc_ids": [
+      "doc_012",
+      "doc_013"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Architecture\": Who was the new movement meant to suit the needs of? Part 2: About the Wikipedia article \"Heian period\": Tendai Buddhism suggested that enlightenment was accessible to who?"
+  },
+  {
+    "qid": "corpus3_m13",
+    "doc_ids": [
+      "doc_013",
+      "doc_014"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Heian period\": What famous poem with an unknown author was written during the Heian period? Part 2: About the Wikipedia article \"Sino-Tibetan relations during the Ming dynasty\": Who was Genghis Khan's successor?"
+  },
+  {
+    "qid": "corpus3_m14",
+    "doc_ids": [
+      "doc_014",
+      "doc_015"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Sino-Tibetan relations during the Ming dynasty\": When did the Kangxi Emperor occupy Lhasa? Part 2: About the Wikipedia article \"Orthodox Judaism\": What besides Modern Orthodox Judaism does Orthodox Judaism consist of?"
+  },
+  {
+    "qid": "corpus3_m15",
+    "doc_ids": [
+      "doc_015",
+      "doc_016"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Orthodox Judaism\": Why are the codes and responsa different in regards to details? Part 2: About the Wikipedia article \"Unicode\": what version of python can be used with UTF-32?"
+  },
+  {
+    "qid": "corpus3_m16",
+    "doc_ids": [
+      "doc_016",
+      "doc_017"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Unicode\": Traditional character encodings don't allow what type of computer processing? Part 2: About the Wikipedia article \"Religion in ancient Rome\": What pleas were rejected by the empire?"
+  },
+  {
+    "qid": "corpus3_m17",
+    "doc_ids": [
+      "doc_017",
+      "doc_018"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Religion in ancient Rome\": From whom was Rome asking for protection? Part 2: About the Wikipedia article \"Energy\": What is often determined by entropy considerations?"
+  },
+  {
+    "qid": "corpus3_m18",
+    "doc_ids": [
+      "doc_018",
+      "doc_019"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Energy\": What does any living organism rely on to be able to grow and reproduce? Part 2: About the Wikipedia article \"Queen Victoria\": The Dutchesses brother Leopold was the King of what country?"
+  },
+  {
+    "qid": "corpus3_m19",
+    "doc_ids": [
+      "doc_019",
+      "doc_020"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Queen Victoria\": What languages did Victoria take lessons in? Part 2: About the Wikipedia article \"Hokkien\": During what dynasty did the Xiamen dialect develope?"
+  },
+  {
+    "qid": "corpus3_m20",
+    "doc_ids": [
+      "doc_020",
+      "doc_001"
+    ],
+    "question": "Answer both parts. Part 1: About the Wikipedia article \"Hokkien\": Chinese spoken in Wu was influenced by Chinese spoken where? Part 2: About the Wikipedia article \"Order of the British Empire\": What kind of medal was replaced in 1974?"
+  }
+]

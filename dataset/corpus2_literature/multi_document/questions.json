@@ -1,0 +1,162 @@
+[
+  {
+    "qid": "corpus2_m01",
+    "doc_ids": [
+      "doc_001",
+      "doc_002"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Lothair (novel)\": What church does Lothair almost join? Part 2: About the book \"Boon (novel)\": Which view of Henry James is attacked?"
+  },
+  {
+    "qid": "corpus2_m02",
+    "doc_ids": [
+      "doc_002",
+      "doc_003"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Boon (novel)\": What were the two humorous symbolic tales entitled? Part 2: About the book \"Thuvia, Maid of Mars\": Who is Thuvia promised to?"
+  },
+  {
+    "qid": "corpus2_m03",
+    "doc_ids": [
+      "doc_003",
+      "doc_004"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Thuvia, Maid of Mars\": Who kidnapped Thuvia? Part 2: About the book \"Ruth (novel)\": What does Mr. Benson stop Ruth from doing?"
+  },
+  {
+    "qid": "corpus2_m04",
+    "doc_ids": [
+      "doc_004",
+      "doc_005"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Ruth (novel)\": What job does Ruth do for Mr. Bradshaw? Part 2: About the book \"The Playboy of the Western World\": What does Christy attempt to do for the second time?"
+  },
+  {
+    "qid": "corpus2_m05",
+    "doc_ids": [
+      "doc_005",
+      "doc_006"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Playboy of the Western World\": With whom does Pegeen fall in love? Part 2: About the book \"Moll Flanders\": How many men does Moll con before she turns to a life of theft?"
+  },
+  {
+    "qid": "corpus2_m06",
+    "doc_ids": [
+      "doc_006",
+      "doc_007"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Moll Flanders\": What does Moll do to land a husband? Part 2: About the book \"He Walked Around the Horses\": Who was killed during the battle of Quebec?"
+  },
+  {
+    "qid": "corpus2_m07",
+    "doc_ids": [
+      "doc_007",
+      "doc_008"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"He Walked Around the Horses\": In the alternate universe, which colony was Bathurst Lt Governor of? Part 2: About the book \"Justice (play)\": What does Frome beg of the jury?"
+  },
+  {
+    "qid": "corpus2_m08",
+    "doc_ids": [
+      "doc_008",
+      "doc_009"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Justice (play)\": Why was Falder worried about Ruth? Part 2: About the book \"L'Œuvre\": What is Sandoz's occupation?"
+  },
+  {
+    "qid": "corpus2_m09",
+    "doc_ids": [
+      "doc_009",
+      "doc_010"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"L'Œuvre\": Why is there an outcry in the artistic community? Part 2: About the book \"The Man Who Fell to Earth (novel)\": What is the current population of Anthea?"
+  },
+  {
+    "qid": "corpus2_m10",
+    "doc_ids": [
+      "doc_010",
+      "doc_011"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Man Who Fell to Earth (novel)\": What is the purpose of Thomas Jerome Newton constructing a spaceship on Earth? Part 2: About the book \"Romola\": What gave Romola a new meaning in life?"
+  },
+  {
+    "qid": "corpus2_m11",
+    "doc_ids": [
+      "doc_011",
+      "doc_012"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Romola\": What does Fra Luca warn Romola about? Part 2: About the book \"Tancred (novel)\": Where is Tancred from?"
+  },
+  {
+    "qid": "corpus2_m12",
+    "doc_ids": [
+      "doc_012",
+      "doc_013"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Tancred (novel)\": Who masterminded the kidnapping of Tancred? Part 2: About the book \"Rilla of Ingleside\": Where does  Dog Monday wait?"
+  },
+  {
+    "qid": "corpus2_m13",
+    "doc_ids": [
+      "doc_013",
+      "doc_014"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Rilla of Ingleside\": What illness did  Rilla's brother Walter have? Part 2: About the book \"The Lady, or the Tiger?\": What is the outcome of a trail for someone deemed innocent?"
+  },
+  {
+    "qid": "corpus2_m14",
+    "doc_ids": [
+      "doc_014",
+      "doc_015"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Lady, or the Tiger?\": Why has the prisoner been brought to trial? Part 2: About the book \"The Cossacks (novel)\": Whom is Maryanka engaged to when Dmitri Olenin meets her?"
+  },
+  {
+    "qid": "corpus2_m15",
+    "doc_ids": [
+      "doc_015",
+      "doc_016"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Cossacks (novel)\": What is Olenin on a quest to find? Part 2: About the book \"Pellucidar (novel)\": Who is David's captive?"
+  },
+  {
+    "qid": "corpus2_m16",
+    "doc_ids": [
+      "doc_016",
+      "doc_017"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Pellucidar (novel)\": What does David name the unknown location? Part 2: About the book \"The Spoilers (Beach novel)\": Why are Roy Glenister and Dextry headed to the Alaska Territory?"
+  },
+  {
+    "qid": "corpus2_m17",
+    "doc_ids": [
+      "doc_017",
+      "doc_018"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Spoilers (Beach novel)\": Why did Cherry Malotte move to the Alaskan Territory? Part 2: About the book \"The Pilot and His Wife\": Who is loved in return?"
+  },
+  {
+    "qid": "corpus2_m18",
+    "doc_ids": [
+      "doc_018",
+      "doc_019"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Pilot and His Wife\": Why doesn't Elisabeth marry Salve early on in the story? Part 2: About the book \"The Condition of the Working Class in England\": How many children in Carlisle (out of 1,000) died before the age of five after the introduction of mills?"
+  },
+  {
+    "qid": "corpus2_m19",
+    "doc_ids": [
+      "doc_019",
+      "doc_020"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"The Condition of the Working Class in England\": Where did Engles go that made his thinking even more radiacal? Part 2: About the book \"Youth (Conrad short story)\": Why does the crew decline the steamer's help?"
+  },
+  {
+    "qid": "corpus2_m20",
+    "doc_ids": [
+      "doc_020",
+      "doc_001"
+    ],
+    "question": "Answer both parts. Part 1: About the book \"Youth (Conrad short story)\": From where to where was the Judea supposed to transport 600 tons of coal? Part 2: About the book \"Lothair (novel)\": What is the country that the nobleman Lothair is from?"
+  }
+]

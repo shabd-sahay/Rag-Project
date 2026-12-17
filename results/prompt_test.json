@@ -1,0 +1,162 @@
+[
+  {
+    "corpus": "corpus1_research",
+    "qid": "corpus1_q0244",
+    "question": "About the paper \"End-to-End Multi-View Networks for Text Classification\": what state of the accuracy did they obtain?",
+    "correct_answer": "51.5",
+    "document_found": true,
+    "top_chunks": [
+      "doc_082_c001",
+      "doc_082_c013",
+      "doc_082_c003",
+      "doc_082_c011",
+      "doc_082_c002"
+    ],
+    "normal_answer": "new state-of-the-art",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus1_research",
+    "qid": "corpus1_q0043",
+    "question": "About the paper \"Different Absorption from the Same Sharing: Sifted Multi-task Learning for Fake News Detection\": Do they report results only on English data?",
+    "correct_answer": "Yes",
+    "document_found": true,
+    "top_chunks": [
+      "doc_015_c001",
+      "doc_015_c026",
+      "doc_015_c004",
+      "doc_015_c023",
+      "doc_015_c027"
+    ],
+    "normal_answer": "NOT IN DOCUMENTS",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus2_literature",
+    "qid": "corpus2_q0010",
+    "question": "About the book \"Ruth (novel)\": Who does Ruth meet who is attracted to her at the ball?",
+    "correct_answer": "Henry Bellingham",
+    "document_found": true,
+    "top_chunks": [
+      "doc_004_c001",
+      "doc_004_c006",
+      "doc_004_c002",
+      "doc_059_c001",
+      "doc_040_c002"
+    ],
+    "normal_answer": "Henry Bellingham",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus2_literature",
+    "qid": "corpus2_q0283",
+    "question": "About the book \"Peter Pan in Kensington Gardens\": How does Peter get down the Serpentine?",
+    "correct_answer": "a small boat made from a thrush's nest",
+    "document_found": true,
+    "top_chunks": [
+      "doc_095_c001",
+      "doc_095_c002",
+      "doc_095_c003",
+      "doc_073_c003",
+      "doc_032_c002"
+    ],
+    "normal_answer": "builds a child-sized thrush's nest that he can use as a boat",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus3_wikipedia",
+    "qid": "corpus3_q0106",
+    "question": "About the Wikipedia article \"Royal assent\": With what bill in Canada did granting assent by writing become effective?",
+    "correct_answer": "Royal Assent Act 2002",
+    "document_found": true,
+    "top_chunks": [
+      "doc_036_c024",
+      "doc_036_c001",
+      "doc_036_c015",
+      "doc_036_c010",
+      "doc_036_c023"
+    ],
+    "normal_answer": "Royal Assent Act 2002",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus3_wikipedia",
+    "qid": "corpus3_q0094",
+    "question": "About the Wikipedia article \"Beyoncé\": How old was Beyonce when she went to her first Michael Jackson concert as a kid?",
+    "correct_answer": "five",
+    "document_found": true,
+    "top_chunks": [
+      "doc_032_c001",
+      "doc_032_c004",
+      "doc_032_c003",
+      "doc_032_c027",
+      "doc_032_c035"
+    ],
+    "normal_answer": "5",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus4_financial",
+    "qid": "corpus4_q0085",
+    "question": "About the PKG 2005 annual report: ( in millions ) for 2004 and 2003 what were total net sales?",
+    "correct_answer": "3625.6",
+    "document_found": true,
+    "top_chunks": [
+      "doc_029_c001",
+      "doc_064_c017",
+      "doc_067_c040",
+      "doc_064_c021",
+      "doc_039_c003"
+    ],
+    "normal_answer": "3625.6",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus4_financial",
+    "qid": "corpus4_q0052",
+    "question": "About the ETFC 2014 annual report: what was the ratio of the s&p index to the e*trade financial corporation cumulative total return to a holder of the company 2019s common stock compared as of 2014",
+    "correct_answer": "1.5",
+    "document_found": true,
+    "top_chunks": [
+      "doc_018_c008",
+      "doc_098_c001",
+      "doc_015_c001",
+      "doc_091_c001",
+      "doc_023_c006"
+    ],
+    "normal_answer": "2.05",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus5_mixed",
+    "qid": "corpus5_q0283",
+    "question": "About the book \"The Outlaw of Torn\": Who was Frenchman de Vac?",
+    "correct_answer": "The King's past fencing master.",
+    "document_found": true,
+    "top_chunks": [
+      "doc_095_c001",
+      "doc_095_c002",
+      "doc_025_c004",
+      "doc_024_c001",
+      "doc_004_c001"
+    ],
+    "normal_answer": "de Vac was Norman's father.",
+    "removed_answer": "NOT IN DOCUMENTS"
+  },
+  {
+    "corpus": "corpus5_mixed",
+    "qid": "corpus5_q0040",
+    "question": "About the paper \"HotelRec: a Novel Very Large-Scale Hotel Recommendation Dataset\": How did they obtain the dataset?",
+    "correct_answer": "The authors crawled all areas listed an TripAdvisor's SiteIndex and gathered all links related to hotels. Using Selenium, they put a time gap between opening each page, to mimic human behaviour and avoid having their scraper being detected. They discarded pages without a review and for pages with a review, they collected the review's profile, the overall rating, the summary, the written text and subratings, where given.",
+    "document_found": true,
+    "top_chunks": [
+      "doc_014_c001",
+      "doc_014_c019",
+      "doc_014_c005",
+      "doc_014_c003",
+      "doc_014_c004"
+    ],
+    "normal_answer": "based on TripAdvisor",
+    "removed_answer": "NOT IN DOCUMENTS"
+  }
+]

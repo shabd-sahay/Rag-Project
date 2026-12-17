@@ -1,0 +1,750 @@
+[
+  {
+    "qid": "corpus2_m01",
+    "doc_ids": [
+      "doc_001",
+      "doc_002"
+    ],
+    "original_question": "Answer both parts. Part 1: What church does Lothair almost join? Part 2: Which view of Henry James is attacked?",
+    "parts": [
+      {
+        "qid": "corpus2_q0002",
+        "doc_id": "doc_001",
+        "original_question": "What church does Lothair almost join?",
+        "answer": "The Catholic Church",
+        "aliases": [
+          "the Catholic Church"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0006",
+        "doc_id": "doc_002",
+        "original_question": "Which view of Henry James is attacked?",
+        "answer": "That a novel must have unity.",
+        "aliases": [
+          "That novels should have unity"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m02",
+    "doc_ids": [
+      "doc_002",
+      "doc_003"
+    ],
+    "original_question": "Answer both parts. Part 1: What were the two humorous symbolic tales entitled? Part 2: Who is Thuvia promised to?",
+    "parts": [
+      {
+        "qid": "corpus2_q0005",
+        "doc_id": "doc_002",
+        "original_question": "What were the two humorous symbolic tales entitled?",
+        "answer": "The wild Assess of the Devil and The Last Trump",
+        "aliases": [
+          "The Wild Asses of the Devil and The Last Trump"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0009",
+        "doc_id": "doc_003",
+        "original_question": "Who is Thuvia promised to?",
+        "answer": "Kulan Tith",
+        "aliases": [
+          "kulan tith"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m03",
+    "doc_ids": [
+      "doc_003",
+      "doc_004"
+    ],
+    "original_question": "Answer both parts. Part 1: Who kidnapped Thuvia? Part 2: What does Mr. Benson stop Ruth from doing?",
+    "parts": [
+      {
+        "qid": "corpus2_q0008",
+        "doc_id": "doc_003",
+        "original_question": "Who kidnapped Thuvia?",
+        "answer": "The Dusar",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0012",
+        "doc_id": "doc_004",
+        "original_question": "What does Mr. Benson stop Ruth from doing?",
+        "answer": "Taking her life by suicide",
+        "aliases": [
+          "committing suicide"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m04",
+    "doc_ids": [
+      "doc_004",
+      "doc_005"
+    ],
+    "original_question": "Answer both parts. Part 1: What job does Ruth do for Mr. Bradshaw? Part 2: What does Christy attempt to do for the second time?",
+    "parts": [
+      {
+        "qid": "corpus2_q0011",
+        "doc_id": "doc_004",
+        "original_question": "What job does Ruth do for Mr. Bradshaw?",
+        "answer": "She works as a governess for his children",
+        "aliases": [
+          "Governess to his children."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0015",
+        "doc_id": "doc_005",
+        "original_question": "What does Christy attempt to do for the second time?",
+        "answer": "Kill his father.",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m05",
+    "doc_ids": [
+      "doc_005",
+      "doc_006"
+    ],
+    "original_question": "Answer both parts. Part 1: With whom does Pegeen fall in love? Part 2: How many men does Moll con before she turns to a life of theft?",
+    "parts": [
+      {
+        "qid": "corpus2_q0014",
+        "doc_id": "doc_005",
+        "original_question": "With whom does Pegeen fall in love?",
+        "answer": "Christy Mahon.",
+        "aliases": [
+          "Christy"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0018",
+        "doc_id": "doc_006",
+        "original_question": "How many men does Moll con before she turns to a life of theft?",
+        "answer": "3",
+        "aliases": [
+          "4."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m06",
+    "doc_ids": [
+      "doc_006",
+      "doc_007"
+    ],
+    "original_question": "Answer both parts. Part 1: What does Moll do to land a husband? Part 2: Who was killed during the battle of Quebec?",
+    "parts": [
+      {
+        "qid": "corpus2_q0017",
+        "doc_id": "doc_006",
+        "original_question": "What does Moll do to land a husband?",
+        "answer": "Pass herself off as a rich widow",
+        "aliases": [
+          "Passes herself off as a fortuned widow."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0021",
+        "doc_id": "doc_007",
+        "original_question": "Who was killed during the battle of Quebec?",
+        "answer": "Benedict Arnold",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m07",
+    "doc_ids": [
+      "doc_007",
+      "doc_008"
+    ],
+    "original_question": "Answer both parts. Part 1: In the alternate universe, which colony was Bathurst Lt Governor of? Part 2: What does Frome beg of the jury?",
+    "parts": [
+      {
+        "qid": "corpus2_q0020",
+        "doc_id": "doc_007",
+        "original_question": "In the alternate universe, which colony was Bathurst Lt Governor of?",
+        "answer": "Crown Colony",
+        "aliases": [
+          "the Crown Colony of Georgia"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0024",
+        "doc_id": "doc_008",
+        "original_question": "What does Frome beg of the jury?",
+        "answer": "The man's innocence.",
+        "aliases": [
+          "Compassion"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m08",
+    "doc_ids": [
+      "doc_008",
+      "doc_009"
+    ],
+    "original_question": "Answer both parts. Part 1: Why was Falder worried about Ruth? Part 2: What is Sandoz's occupation?",
+    "parts": [
+      {
+        "qid": "corpus2_q0023",
+        "doc_id": "doc_008",
+        "original_question": "Why was Falder worried about Ruth?",
+        "answer": "Her husband abused her",
+        "aliases": [
+          "Because of he drunkard husband."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0027",
+        "doc_id": "doc_009",
+        "original_question": "What is Sandoz's occupation?",
+        "answer": "Novelist",
+        "aliases": [
+          "novelist"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m09",
+    "doc_ids": [
+      "doc_009",
+      "doc_010"
+    ],
+    "original_question": "Answer both parts. Part 1: Why is there an outcry in the artistic community? Part 2: What is the current population of Anthea?",
+    "parts": [
+      {
+        "qid": "corpus2_q0026",
+        "doc_id": "doc_009",
+        "original_question": "Why is there an outcry in the artistic community?",
+        "answer": "The sidelining of new artists in favor of popular ones for",
+        "aliases": [
+          "Because new artists are being sidelined in favor of established, traditional artists."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0030",
+        "doc_id": "doc_010",
+        "original_question": "What is the current population of Anthea?",
+        "answer": "Less than 300",
+        "aliases": [
+          "less than 300"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m10",
+    "doc_ids": [
+      "doc_010",
+      "doc_011"
+    ],
+    "original_question": "Answer both parts. Part 1: What is the purpose of Thomas Jerome Newton constructing a spaceship on Earth? Part 2: What gave Romola a new meaning in life?",
+    "parts": [
+      {
+        "qid": "corpus2_q0029",
+        "doc_id": "doc_010",
+        "original_question": "What is the purpose of Thomas Jerome Newton constructing a spaceship on Earth?",
+        "answer": "To bring others from his home planet of Anthea back to Earth",
+        "aliases": [
+          "so that he can ferry the remaining Antheans to Earth"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0033",
+        "doc_id": "doc_011",
+        "original_question": "What gave Romola a new meaning in life?",
+        "answer": "Helping people in a village affected by the Plague.",
+        "aliases": [
+          "helping the sick survivors"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m11",
+    "doc_ids": [
+      "doc_011",
+      "doc_012"
+    ],
+    "original_question": "Answer both parts. Part 1: What does Fra Luca warn Romola about? Part 2: Where is Tancred from?",
+    "parts": [
+      {
+        "qid": "corpus2_q0032",
+        "doc_id": "doc_011",
+        "original_question": "What does Fra Luca warn Romola about?",
+        "answer": "He warns Romola of a vision about a marriage between her and a mysterious stranger and that the stranger will bring pain to her father and herself.",
+        "aliases": [
+          "the stranger she marries will cause her and her father pain"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0036",
+        "doc_id": "doc_012",
+        "original_question": "Where is Tancred from?",
+        "answer": "London",
+        "aliases": [
+          "England"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m12",
+    "doc_ids": [
+      "doc_012",
+      "doc_013"
+    ],
+    "original_question": "Answer both parts. Part 1: Who masterminded the kidnapping of Tancred? Part 2: Where does  Dog Monday wait?",
+    "parts": [
+      {
+        "qid": "corpus2_q0035",
+        "doc_id": "doc_012",
+        "original_question": "Who masterminded the kidnapping of Tancred?",
+        "answer": "Fakredeen",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0039",
+        "doc_id": "doc_013",
+        "original_question": "Where does  Dog Monday wait?",
+        "answer": "The Glen train station",
+        "aliases": [
+          "At the Glen train station."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m13",
+    "doc_ids": [
+      "doc_013",
+      "doc_014"
+    ],
+    "original_question": "Answer both parts. Part 1: What illness did  Rilla's brother Walter have? Part 2: What is the outcome of a trail for someone deemed innocent?",
+    "parts": [
+      {
+        "qid": "corpus2_q0038",
+        "doc_id": "doc_013",
+        "original_question": "What illness did  Rilla's brother Walter have?",
+        "answer": "Typhoid fever",
+        "aliases": [
+          "typhoid"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0042",
+        "doc_id": "doc_014",
+        "original_question": "What is the outcome of a trail for someone deemed innocent?",
+        "answer": "marraige",
+        "aliases": [
+          "Marriage"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m14",
+    "doc_ids": [
+      "doc_014",
+      "doc_015"
+    ],
+    "original_question": "Answer both parts. Part 1: Why has the prisoner been brought to trial? Part 2: Whom is Maryanka engaged to when Dmitri Olenin meets her?",
+    "parts": [
+      {
+        "qid": "corpus2_q0041",
+        "doc_id": "doc_014",
+        "original_question": "Why has the prisoner been brought to trial?",
+        "answer": "The prisoner and the king's daughter were having a love affair.",
+        "aliases": [
+          "because he was the lover of the princess"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0045",
+        "doc_id": "doc_015",
+        "original_question": "Whom is Maryanka engaged to when Dmitri Olenin meets her?",
+        "answer": "Lukashka",
+        "aliases": [
+          "Luka"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m15",
+    "doc_ids": [
+      "doc_015",
+      "doc_016"
+    ],
+    "original_question": "Answer both parts. Part 1: What is Olenin on a quest to find? Part 2: Who is David's captive?",
+    "parts": [
+      {
+        "qid": "corpus2_q0044",
+        "doc_id": "doc_015",
+        "original_question": "What is Olenin on a quest to find?",
+        "answer": "His completeness",
+        "aliases": [
+          "Completeness"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0048",
+        "doc_id": "doc_016",
+        "original_question": "Who is David's captive?",
+        "answer": "A reptilian Mahar",
+        "aliases": [
+          "A Mahar"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m16",
+    "doc_ids": [
+      "doc_016",
+      "doc_017"
+    ],
+    "original_question": "Answer both parts. Part 1: What does David name the unknown location? Part 2: Why are Roy Glenister and Dextry headed to the Alaska Territory?",
+    "parts": [
+      {
+        "qid": "corpus2_q0047",
+        "doc_id": "doc_016",
+        "original_question": "What does David name the unknown location?",
+        "answer": "Greenwich",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0051",
+        "doc_id": "doc_017",
+        "original_question": "Why are Roy Glenister and Dextry headed to the Alaska Territory?",
+        "answer": "They want to protect their gold claim that they discovered while mining in the previous season.",
+        "aliases": [
+          "To mine gold"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m17",
+    "doc_ids": [
+      "doc_017",
+      "doc_018"
+    ],
+    "original_question": "Answer both parts. Part 1: Why did Cherry Malotte move to the Alaskan Territory? Part 2: Who is loved in return?",
+    "parts": [
+      {
+        "qid": "corpus2_q0050",
+        "doc_id": "doc_017",
+        "original_question": "Why did Cherry Malotte move to the Alaskan Territory?",
+        "answer": "Cherry was in love with Roy Glenister.",
+        "aliases": [
+          "she's in love with Glenister who brought her there"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0054",
+        "doc_id": "doc_018",
+        "original_question": "Who is loved in return?",
+        "answer": "Elisabeth is.",
+        "aliases": [
+          "Salve Kristiansen"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m18",
+    "doc_ids": [
+      "doc_018",
+      "doc_019"
+    ],
+    "original_question": "Answer both parts. Part 1: Why doesn't Elisabeth marry Salve early on in the story? Part 2: How many children in Carlisle (out of 1,000) died before the age of five after the introduction of mills?",
+    "parts": [
+      {
+        "qid": "corpus2_q0053",
+        "doc_id": "doc_018",
+        "original_question": "Why doesn't Elisabeth marry Salve early on in the story?",
+        "answer": "Elisabeth is also attracted to a young officer who wants to marry her",
+        "aliases": [
+          "She is attracted to an officer."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0057",
+        "doc_id": "doc_019",
+        "original_question": "How many children in Carlisle (out of 1,000) died before the age of five after the introduction of mills?",
+        "answer": "4,738",
+        "aliases": [
+          "4,408"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m19",
+    "doc_ids": [
+      "doc_019",
+      "doc_020"
+    ],
+    "original_question": "Answer both parts. Part 1: Where did Engles go that made his thinking even more radiacal? Part 2: Why does the crew decline the steamer's help?",
+    "parts": [
+      {
+        "qid": "corpus2_q0056",
+        "doc_id": "doc_019",
+        "original_question": "Where did Engles go that made his thinking even more radiacal?",
+        "answer": "England",
+        "aliases": [],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0060",
+        "doc_id": "doc_020",
+        "original_question": "Why does the crew decline the steamer's help?",
+        "answer": "Its speed is fueling the flames.",
+        "aliases": [
+          "It travels too fast and increases the flames."
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  },
+  {
+    "qid": "corpus2_m20",
+    "doc_ids": [
+      "doc_020",
+      "doc_001"
+    ],
+    "original_question": "Answer both parts. Part 1: From where to where was the Judea supposed to transport 600 tons of coal? Part 2: What is the country that the nobleman Lothair is from?",
+    "parts": [
+      {
+        "qid": "corpus2_q0059",
+        "doc_id": "doc_020",
+        "original_question": "From where to where was the Judea supposed to transport 600 tons of coal?",
+        "answer": "From England to Thailand.",
+        "aliases": [
+          "From England to Thailand"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      },
+      {
+        "qid": "corpus2_q0003",
+        "doc_id": "doc_001",
+        "original_question": "What is the country that the nobleman Lothair is from?",
+        "answer": "Lothair is from Scottland.",
+        "aliases": [
+          "Scotland"
+        ],
+        "evidence": [],
+        "evidence_location": "document",
+        "answer_type": "abstractive",
+        "added_at_scale": 20,
+        "in_fixed_set": true
+      }
+    ]
+  }
+]

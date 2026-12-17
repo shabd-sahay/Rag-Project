@@ -1,6 +1,8 @@
 # Evaluation protocol
 
-These rules were written before any results were produced.
+The retrieval rules were written before any results were produced. The answer rules and the
+multi-document rules were written after the retrieval results and a small prompt test on practice
+questions, but before any test question was answered.
 
 ## Retrieval
 
@@ -9,3 +11,30 @@ These rules were written before any results were produced.
 3. **Which questions?** I use the same 40 questions per corpus at every scale (20 to 100 documents), because then any drop in score comes from the added documents, not from different questions.
 4. **What are the train questions for?** Only for practice: choosing settings such as chunk size and prompt. They are never in the final results.
 5. **Known weakness:** a chunk can come from the correct document but not contain the answer, so hit-rate can look too good.
+
+## Answers: is it correct?
+
+Decided by comparing keywords, with no model involved.
+
+1. Both answers are made lowercase. Punctuation and small words ("the", "of") are removed.
+2. **Numbers must match exactly, with no rounding.** Only the format is ignored: `$3,625.6` equals `3625.6`, and `five` equals `5`. If the correct answer is 1.5, then 1.49 is wrong.
+3. At least half of the other keywords of the correct answer must appear in the model's answer.
+4. Yes/no answers must match exactly.
+5. If a question has several accepted answers, matching any one is enough.
+6. **Known weakness:** correct answers in the financial data are often rounded, so a right calculation can be marked wrong. Keywords can also miss a right answer written in different words.
+
+## Answers: is it supported?
+
+1. **Faithful:** the 5 chunks support everything in the answer.
+2. **Hallucination:** the model answered, but the chunks do not support it.
+3. **Abstained:** it replied `NOT IN DOCUMENTS`. This is not correct, but it is not a hallucination. It is counted separately.
+4. **Who decides?** A judge model, because an answer can be correct without being supported by the chunks. I check 40 to 50 answers by hand and report how often I agree with the judge.
+
+## Multi-document questions
+
+1. Each one joins two of the 40 fixed questions, from two different documents. There are 20 per corpus, and each fixed question is used once.
+2. Both documents are among the first 20, so every question can be answered at every scale.
+3. They are reported separately and never mixed with the single-document scores.
+4. **Hit:** both documents are in the top 5 chunks. I also report how often only one was found.
+5. **Correct:** both parts are correct.
+6. **Known weakness:** these are two-part questions, not true comparisons between documents.
