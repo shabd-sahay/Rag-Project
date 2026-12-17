@@ -38,3 +38,14 @@ Decided by comparing keywords, with no model involved.
 4. **Hit:** both documents are in the top 5 chunks. I also report how often only one was found.
 5. **Correct:** both parts are correct.
 6. **Known weakness:** these are two-part questions, not true comparisons between documents.
+
+## Before and after the search fixes
+
+These rules were written after the first results, to measure two fixes fairly.
+
+1. **Fix 1:** the document's title is added to every chunk before making its vector.
+2. **Fix 2:** a two-part question is searched one part at a time: 3 chunks for part 1 and 2 for part 2.
+3. Everything else stays the same: documents, questions, chunks, number of chunks, models and prompt.
+4. The setup was chosen by comparing 8 options on the practice questions. Searching each part separately had also been tried once on the test questions before that, so its test result is not a fully independent check.
+5. **Answer text found:** for every evidence passage of a question, at least half of its 5-word sequences appear in the top 5 chunks. Questions without an evidence passage are left out. This is stricter than a hit, because it checks the passage and not only the document. It is approximate.
+6. **Known weakness:** the system finds the two parts because the question says "Part 1" and "Part 2". Real users do not write like that.
