@@ -128,6 +128,22 @@ The dataset is already in `dataset/`, so you can start at step 2.
 
 Files in `scripts/` ending in `_model.py` are helpers used by the others; you don't run them.
 
+## Try it in the browser
+
+```bash
+python app.py
+```
+
+Then open http://127.0.0.1:7860. Pick a library (and how many documents it holds) and the search
+version, then ask a question or click an example. You'll see the answer, the 5 chunks it's based on,
+and, if you tick the box, the judge's decision. Ollama must be running, and step 2 (`chunk.py`) and
+step 3 (`embed.py`) must have been run first.
+
+The app uses the same chunks, vectors, models and prompts as the experiment, so it gives the
+same answers.
+
+![The web app](results/app_screenshot.png)
+
 ## Limits
 
 - The questions name their document (`About the paper "X": ...`). This makes the search easier than with real users' questions.
