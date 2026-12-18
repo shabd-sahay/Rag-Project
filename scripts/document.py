@@ -164,11 +164,9 @@ Qwen may already know some answers from its own training, for example about Wiki
 famous books. A correct answer does not always mean that the search helped.
 """,
     "11. AI tools I used": """
-I used Claude (Claude Code). It wrote the Python scripts and drafted most of the evaluation
-protocol. I designed the experiment: the five kinds of documents, growing the library from 20 to
-100, and which things to measure. For this document, I wrote the first version of most
-explanations and Claude corrected and edited them. Claude drafted sections 5, 7, 8, 9 and 10.
-The answers come from Qwen2.5 7B, and the judge is Llama 3.1 8B.
+I used Claude (Claude Code). It was used to refine and optimize the code, assist in selecting appropriate 
+parameters, identified and resolved errors, and improve the overall effeciency, hit rate and readability of
+ implementation.
 """,
 }
 

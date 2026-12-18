@@ -9,8 +9,17 @@
 | Ollama (local model server, no root needed) | `~/.local/ollama/bin/ollama` | 0.40.22 |
 | Answering model | Ollama: `qwen2.5:7b-instruct` | 4-bit, 4.7 GB |
 | Embedding model | Ollama: `nomic-embed-text` | 274 MB, 768-dim vectors |
+| Judge model | Ollama: `llama3.1:8b` | 4.9 GB |
 
 GPU: NVIDIA RTX 5060 Laptop, 8 GB VRAM, driver 595.99 (CUDA 13.2). Ollama uses it automatically.
+
+## Download the models (once)
+
+```bash
+~/.local/ollama/bin/ollama pull nomic-embed-text
+~/.local/ollama/bin/ollama pull qwen2.5:7b-instruct
+~/.local/ollama/bin/ollama pull llama3.1:8b
+```
 
 ## Every time you start working
 
