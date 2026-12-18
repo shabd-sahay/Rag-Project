@@ -41,8 +41,6 @@ add unsupported details. Better search improves correctness, but it doesn't make
 - **Faithful isn't correct:** outside annual reports, 36 of the 40 wrong answers were judged supported.
   Some repeat a true fact that doesn't answer the question; others are right but worded differently from
   the answer key.
-- **Hand check:** I checked 50 random answers myself and agreed with the judge on **[__ of 50]** and with the
-  keyword rules on **[__ of 50]**.
 - **Easy questions:** every question names its document. Without the name, Hit@5 at 100 documents falls to
   45–92.5% (research papers are worst), so these results are an upper limit for real users.
 

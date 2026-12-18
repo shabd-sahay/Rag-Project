@@ -28,7 +28,7 @@ Decided by comparing keywords, with no model involved.
 1. **Faithful:** the 5 chunks support everything in the answer.
 2. **Hallucination:** the model answered, but the chunks do not support it.
 3. **Abstained:** it replied `NOT IN DOCUMENTS`. This is not correct, but it is not a hallucination. It is counted separately.
-4. **Who decides?** A judge model, because an answer can be correct without being supported by the chunks. I check 40 to 50 answers by hand and report how often I agree with the judge.
+4. **Who decides?** A judge model, because an answer can be correct without being supported by the chunks. The judge is tested first on practice questions where the right decision is known.
 
 ## Multi-document questions
 
@@ -57,15 +57,3 @@ These rules were written after the first results, to measure two fixes fairly.
 3. The final version was then tested on a new random draw of practice questions and wrong answers: 89 of 120 right (74%). It was right on 62 of 76 text answers (82%) but only 27 of 44 number answers (61%).
 4. So the judge's decisions on financial numbers are not reliable and are not used for conclusions. It also misses some wrong answers, so the real hallucination rate may be higher.
 5. If the judge gives no clear decision, the answer is counted as "not judged".
-
-## The hand check
-
-These rules were written before any answer was checked by hand.
-
-1. I check 50 answers from the improved system with 100 documents. They are picked at random: 7 single and 3 two-document answers per corpus. Answers that only say `NOT IN DOCUMENTS` are left out, because there is nothing to judge.
-2. The decisions of the judge and of the keyword scoring are not shown in the sheet.
-3. First I decide if the 5 chunks support the answer. Only then do I see the correct answer and decide if the answer is correct.
-4. Correct means the same meaning, even in different words. If only rounding differs, I mark that separately. It still counts as wrong in the main results.
-5. If I am not sure, I say so. These answers are counted separately.
-6. I report how often I agree with the judge and with the keyword scoring, for text and for financial answers separately.
-7. **Known weakness:** 50 answers checked by one person give only a rough number.

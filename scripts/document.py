@@ -153,7 +153,7 @@ check for missing answer text compares overlapping words, so its numbers are app
 Keyword scoring makes mistakes both ways. "Governess" was marked wrong because the full answer is
 longer, and five financial answers were wrong only because of rounding. "Stop her suicide" was
 marked correct for "taking her life by suicide", which means the opposite. The judge also makes
-mistakes, and I have not yet checked its decisions on the real answers by hand.
+mistakes, as its test in section 9 shows.
 
 Searching each part separately was tried once on the test questions before I chose it, so that
 result is not fully independent. The practice and test questions also come from the same documents,

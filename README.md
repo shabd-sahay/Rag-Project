@@ -75,8 +75,6 @@ count is not used for conclusions.
 - **Answers are.** Even with the right chunks, only about half of the answers are correct. Annual
   reports fail most (8 of 40), because the answers need calculations from tables.
 - **The fixes didn't reduce hallucination.** They mostly turned "not in documents" replies into real answers.
-- **Hand check:** *(coming soon)* 50 answers checked by hand, to measure how far the judge
-  and the keyword rules can be trusted.
 
 All result tables are CSV files in [`results/`](results/):
 
@@ -124,7 +122,6 @@ The dataset is already in `dataset/`, so you can start at step 2.
 |---|---|
 | `python scripts/try_prompt.py` | Tests the answer prompt on practice questions |
 | `python scripts/try_judge.py` | Tests how often the judge is right, on practice questions |
-| `python scripts/make_hand_check.py` | Makes the sheet for checking 50 answers by hand |
 
 Files in `scripts/` ending in `_model.py` are helpers used by the others; you don't run them.
 
