@@ -107,16 +107,40 @@ def answer_question(corpus, library_size, search, question, use_judge):
     return result, show_chunks(top, titles)
 
 
+# Questions whose answer is not in the library. Qwen may know some of these answers itself,
+# but it must reply NOT IN DOCUMENTS because the sources don't contain them.
+NOT_IN_DOCUMENTS_EXAMPLES = {
+    "corpus1_research": 'About the paper "Attention Is All You Need": How many attention heads does the base Transformer use?',
+    "corpus2_literature": 'About the book "Harry Potter and the Philosopher\'s Stone": What is the name of Harry\'s owl?',
+    "corpus3_wikipedia": 'About the Wikipedia article "Python (programming language)": Who created Python?',
+    "corpus4_financial": "About the Tesla 2023 annual report: How many cars did Tesla deliver in 2023?",
+    "corpus5_mixed": 'About the book "The Adventure of the Devil\'s Foot": What is the ISBN of the first edition?',
+}
+
+
 def example_questions():
-    """Two practice questions per corpus, plus one two-part question. Practice questions are never in the results."""
+    """For every library: two one-document questions, one two-document question, and one
+    question that should get NOT IN DOCUMENTS. The one-document questions are practice
+    questions, which are never in the results."""
     examples = []
-    for corpus in CORPUS_NAMES:
+    for corpus, name in CORPUS_NAMES.items():
         practice = load_json(project_folder / "dataset" / corpus / "train" / "questions.json")
+        two_document = load_json(project_folder / "dataset" / corpus / "multi_document" / "questions.json")
         for item in practice[:2]:
-            examples.append([corpus, item["question"]])
-    two_part = load_json(project_folder / "dataset" / "corpus5_mixed" / "multi_document" / "questions.json")
-    examples.append(["corpus5_mixed", two_part[0]["question"]])
+            examples.append(["One document", name, item["question"]])
+        examples.append(["Two documents", name, two_document[0]["question"]])
+        examples.append(["Not in the documents", name, NOT_IN_DOCUMENTS_EXAMPLES[corpus]])
     return examples
+
+
+EXAMPLES = example_questions()
+CORPUS_BY_NAME = {name: corpus for corpus, name in CORPUS_NAMES.items()}
+
+
+def use_example(event: gr.SelectData):
+    """When an example row is clicked, put its library and question in the form."""
+    question_type, name, question = EXAMPLES[event.index[0]]
+    return CORPUS_BY_NAME[name], question
 
 
 with gr.Blocks(title="RAG Answer Quality Lab") as app:
@@ -138,10 +162,15 @@ with gr.Blocks(title="RAG Answer Quality Lab") as app:
     with gr.Accordion("The 5 chunks the answer is based on", open=False):
         chunks_output = gr.Markdown()
 
-    gr.Examples(example_questions(), inputs=[corpus_choice, question_box], label="Example questions")
+    gr.Markdown("### Example questions\nClick a row to use it. **One document:** the answer is in one document. "
+                "**Two documents:** a two-part question, each part about a different document. "
+                "**Not in the documents:** the answer isn't in the library, so the right reply is `NOT IN DOCUMENTS`.")
+    example_table = gr.Dataframe(EXAMPLES, headers=["Type", "Library", "Question"], interactive=False,
+                                 wrap=True, column_widths=["16%", "14%", "70%"], max_height=900, show_label=False)
 
     inputs = [corpus_choice, size_choice, search_choice, question_box, judge_choice]
     ask_button.click(answer_question, inputs, [answer_output, chunks_output])
     question_box.submit(answer_question, inputs, [answer_output, chunks_output])
+    example_table.select(use_example, None, [corpus_choice, question_box])
 
 app.launch(server_name="127.0.0.1", server_port=7860)
