@@ -9,9 +9,9 @@ plus an evaluation that measures:
 
 Everything runs locally on one laptop GPU (8 GB). Nothing is trained or fine-tuned.
 
-**Write-up of what failed and why:** [WRITEUP.md](WRITEUP.md) (one page)
-**Full report (13 pages):** [results/project_document.pdf](results/project_document.pdf)
-**Evaluation rules, written before the results:** [EVAL_PROTOCOL.md](EVAL_PROTOCOL.md)
+- **Write-up of what failed and why:** [WRITEUP.md](WRITEUP.md) (one page)
+- **Full report (13 pages):** [results/project_document.pdf](results/project_document.pdf)
+- **Evaluation rules:** [EVAL_PROTOCOL.md](EVAL_PROTOCOL.md)
 
 ## The experiment
 
