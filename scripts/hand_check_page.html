@@ -15,6 +15,15 @@
   button:disabled { opacity: 0.4; cursor: default; }
   textarea { font: inherit; width: 100%; box-sizing: border-box; }
   .top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .how-to { background: #eef4ff; border-color: #b9cdf3; }
+  .how-to ol { margin: 6px 0 0 0; padding-left: 22px; }
+  /* The decision panel stays at the bottom of the screen while you read the chunks */
+  .panel { position: sticky; bottom: 0; background: #fff; border: 2px solid #1f5fbf; border-radius: 8px;
+           padding: 10px 16px; box-shadow: 0 -4px 14px rgba(0,0,0,0.12); max-height: 55vh; overflow-y: auto; }
+  .panel .step { margin: 4px 0 8px 0; }
+  .panel .correct-answer-text { white-space: pre-wrap; font-weight: 600; background: #f3f7ee; padding: 4px 8px; border-radius: 4px; }
+  .panel-bottom { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .panel-bottom textarea { flex: 1; min-width: 200px; }
 </style>
 </head>
 <body>
@@ -22,6 +31,16 @@
   <strong id="position"></strong>
   <span id="progress"></span>
   <button id="download">Download my answers (CSV)</button>
+</div>
+
+<div class="box how-to">
+  <strong>What to do</strong> (50 answers, about 1–2 hours; your clicks are saved, so you can stop and come back)
+  <ol>
+    <li>Read the <strong>question</strong> and <strong>the system's answer</strong> below.</li>
+    <li>Look through the <strong>5 chunks</strong> for the information. Yellow words help you find it.</li>
+    <li>In the blue panel at the bottom, click <strong>Step 1</strong>. Then the correct answer appears; click <strong>Step 2</strong>.</li>
+    <li>Click <strong>Next →</strong>. When all 50 are done, click <strong>Download my answers (CSV)</strong> at the top.</li>
+  </ol>
 </div>
 
 <details class="box">
@@ -49,21 +68,20 @@
 
 <div id="chunks"></div>
 
-<div class="box">
-  <strong>1. Do the chunks support the answer?</strong><br>
-  <span id="support-buttons"></span>
+<div class="panel">
+  <div class="step"><strong>Step 1. Do the 5 chunks support the system's answer?</strong><br><span id="support-buttons"></span></div>
+  <div class="step" id="correct-box">
+    <strong>Step 2. Is the system's answer correct?</strong> The correct answer is:
+    <div id="correct-answer" class="correct-answer-text"></div>
+    <span id="correct-buttons"></span>
+  </div>
+  <div class="panel-bottom">
+    <button id="back">← Back</button>
+    <button id="next">Next →</button>
+    <textarea id="note" rows="1" placeholder="Note (optional)"></textarea>
+    <button id="next-open">Go to first unfinished</button>
+  </div>
 </div>
-<div class="box" id="correct-box">
-  <div class="label">Correct answer</div><div id="correct-answer" class="answer"></div>
-  <p><strong>2. Is the answer correct?</strong><br><span id="correct-buttons"></span></p>
-</div>
-<div class="box">
-  <div class="label">Note (optional)</div><textarea id="note" rows="2"></textarea>
-</div>
-
-<button id="back">← Back</button>
-<button id="next">Next →</button>
-<button id="next-open">Go to first unfinished</button>
 
 <script>
 const items = ITEMS_GO_HERE;
